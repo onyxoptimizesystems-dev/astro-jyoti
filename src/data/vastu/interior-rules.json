@@ -1,0 +1,1350 @@
+[
+ {
+  "code": "VASTU-INT-BED-001",
+  "type": "bed",
+  "when": {
+   "zone": [
+    "SW"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Bed in the south-west of the room — stable and restful.",
+  "textHi": "पलंग कमरे के नैऋत्य में — स्थिर व सुखद।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-BED-002",
+  "type": "bed",
+  "when": {
+   "zone": [
+    "S",
+    "W"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Bed in the south or west of the room is good.",
+  "textHi": "पलंग दक्षिण या पश्चिम में शुभ।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-BED-003",
+  "type": "bed",
+  "when": {
+   "zone": [
+    "NE",
+    "C"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Bed in the north-east or centre of the room disturbs sleep.",
+  "textHi": "पलंग ईशान या मध्य में — नींद में बाधा।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-BED-010",
+  "type": "bed",
+  "when": {
+   "facing": [
+    "S"
+   ]
+  },
+  "effect": "good",
+  "severity": 4,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Head towards the south — the magnetic field flows head to foot; sound sleep.",
+  "textHi": "सिर दक्षिण में — चुंबकीय प्रवाह अनुकूल, अच्छी नींद।",
+  "page": 5
+ },
+ {
+  "code": "VASTU-INT-BED-011",
+  "type": "bed",
+  "when": {
+   "facing": [
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Head towards the east is also good.",
+  "textHi": "सिर पूर्व में — शुभ।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-BED-012",
+  "type": "bed",
+  "when": {
+   "facing": [
+    "N"
+   ]
+  },
+  "effect": "bad",
+  "severity": 5,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Head towards the north — the book says it strains the mind and spoils sleep.",
+  "textHi": "सिर उत्तर में — मस्तिष्क में तनाव, शांत निद्रा नहीं।",
+  "page": 5
+ },
+ {
+  "code": "VASTU-INT-BED-013",
+  "type": "bed",
+  "when": {
+   "facing": [
+    "NE",
+    "NW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Head towards the north-east or north-west is not advised.",
+  "textHi": "सिर ईशान या वायव्य में — उचित नहीं।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-WARD-001",
+  "type": "wardrobe",
+  "when": {
+   "zone": [
+    "SW",
+    "S",
+    "W"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Wardrobe in the south-west, south or west of the room — heavy things belong here.",
+  "textHi": "अलमारी नैऋत्य, दक्षिण या पश्चिम में — उचित।",
+  "page": 4
+ },
+ {
+  "code": "VASTU-INT-WARD-002",
+  "type": "wardrobe",
+  "when": {
+   "zone": [
+    "NE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Heavy wardrobe in the north-east of the room — keep this corner light.",
+  "textHi": "ईशान में भारी अलमारी — यह कोना हल्का रहे।",
+  "page": 68
+ },
+ {
+  "code": "VASTU-INT-SHOW-001",
+  "type": "showcase",
+  "when": {
+   "zone": [
+    "NE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Showcase / cupboard in the north-east — allowed anywhere except here.",
+  "textHi": "शो-केस ईशान में — ईशान को छोड़ कहीं भी रखें।",
+  "page": 68
+ },
+ {
+  "code": "VASTU-INT-MIRR-001",
+  "type": "dressing_mirror",
+  "when": {
+   "wall": [
+    "N",
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-wall",
+  "text": "Mirror on the north or east wall — correct.",
+  "textHi": "दर्पण उत्तरी या पूर्वी दीवार पर — उचित।",
+  "page": 58
+ },
+ {
+  "code": "VASTU-INT-MIRR-002",
+  "type": "dressing_mirror",
+  "when": {
+   "wall": [
+    "S",
+    "W",
+    "SW",
+    "SE",
+    "NW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-wall",
+  "text": "Mirror on the south or west wall — all mirrors should be on the east or north walls.",
+  "textHi": "दर्पण दक्षिण/पश्चिम दीवार पर — सभी दर्पण पूर्वी व उत्तरी दीवारों पर हों।",
+  "page": 58
+ },
+ {
+  "code": "VASTU-INT-CLOCK-001",
+  "type": "wall_clock",
+  "when": {
+   "wall": [
+    "E",
+    "W",
+    "N"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-wall",
+  "text": "Clock on the east, west or north wall — correct.",
+  "textHi": "घड़ी पूर्व, पश्चिम या उत्तर की दीवार पर — उचित।",
+  "page": 57
+ },
+ {
+  "code": "VASTU-INT-CLOCK-002",
+  "type": "wall_clock",
+  "when": {
+   "wall": [
+    "S"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-wall",
+  "text": "Clock on the south wall — hang clocks on the east, west or north walls.",
+  "textHi": "घड़ी दक्षिण दीवार पर — पूर्व, पश्चिम या उत्तर में लगाएं।",
+  "page": 57
+ },
+ {
+  "code": "VASTU-INT-ANC-001",
+  "type": "ancestor_photo",
+  "when": {
+   "roomType": [
+    "pooja_room"
+   ]
+  },
+  "effect": "bad",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-room",
+  "text": "Ancestors' photo in the prayer room with the deities — keep them apart.",
+  "textHi": "पूजा कक्ष में देवता के साथ पूर्वजों का चित्र — इससे बचें।",
+  "page": 35
+ },
+ {
+  "code": "VASTU-INT-ANC-002",
+  "type": "ancestor_photo",
+  "when": {
+   "zone": [
+    "SW"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Ancestors' photo in the south-west — correct.",
+  "textHi": "पूर्वजों के चित्र नैऋत्य कोण में — उचित।",
+  "page": 57
+ },
+ {
+  "code": "VASTU-INT-ANC-003",
+  "type": "ancestor_photo",
+  "when": {
+   "zone": [
+    "S",
+    "W"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Ancestors' photo on the south or west — allowed.",
+  "textHi": "पूर्वजों के चित्र पश्चिम या दक्षिण में — ठीक।",
+  "page": 36
+ },
+ {
+  "code": "VASTU-INT-ANC-004",
+  "type": "ancestor_photo",
+  "when": {
+   "zone": [
+    "NE",
+    "N",
+    "E"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Ancestors' photo on the north / east — the book places them in the south-west.",
+  "textHi": "पूर्वजों के चित्र उत्तर/पूर्व में — नैऋत्य में लगाएं।",
+  "page": 57
+ },
+ {
+  "code": "VASTU-INT-DESK-001",
+  "type": "study_desk",
+  "when": {
+   "facing": [
+    "N",
+    "E",
+    "NE"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Studying facing north or east helps focus.",
+  "textHi": "उत्तर या पूर्व मुख पढ़ाई — एकाग्रता।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-DESK-002",
+  "type": "study_desk",
+  "when": {
+   "facing": [
+    "S",
+    "SW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Studying facing south is not advised.",
+  "textHi": "दक्षिण मुख पढ़ाई उचित नहीं।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-OFFD-001",
+  "type": "office_desk",
+  "when": {
+   "facing": [
+    "N"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Facing north for business talks — memory and judgement sharpen (keep the cheque book on your right).",
+  "textHi": "उत्तर मुख व्यापारिक चर्चा — लाभकारी; चेकबुक दाहिनी ओर रखें।",
+  "page": 5
+ },
+ {
+  "code": "VASTU-INT-OFFD-002",
+  "type": "office_desk",
+  "when": {
+   "facing": [
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Working facing east is good.",
+  "textHi": "पूर्व मुख कार्य — शुभ।",
+  "page": 68
+ },
+ {
+  "code": "VASTU-INT-OFFD-003",
+  "type": "office_desk",
+  "when": {
+   "facing": [
+    "S",
+    "W",
+    "SW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Working facing south or west is not advised.",
+  "textHi": "दक्षिण/पश्चिम मुख कार्य उचित नहीं।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-OFFD-010",
+  "type": "office_desk",
+  "when": {
+   "zone": [
+    "SW"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Owner's desk in the south-west of the room — command and stability.",
+  "textHi": "मालिक की मेज नैऋत्य में — स्थिरता।",
+  "page": 68
+ },
+ {
+  "code": "VASTU-INT-OFFD-011",
+  "type": "office_desk",
+  "when": {
+   "zone": [
+    "NW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Sitting in the north-west to do business — the book says never.",
+  "textHi": "वायव्य कोण में बैठ कर व्यापार न करें।",
+  "page": 62
+ },
+ {
+  "code": "VASTU-INT-SOFA-001",
+  "type": "sofa",
+  "when": {
+   "wall": [
+    "W",
+    "S"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-wall",
+  "text": "Sofa against the west or south wall — as the book advises.",
+  "textHi": "सोफा पश्चिमी या दक्षिणी दीवार के सहारे — उचित।",
+  "page": 51
+ },
+ {
+  "code": "VASTU-INT-SOFA-002",
+  "type": "sofa",
+  "when": {
+   "wall": [
+    "E",
+    "N"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-wall",
+  "text": "Sofa against the east or north wall — move it, or keep it 6 inches off the wall.",
+  "textHi": "सोफा पूर्वी/उत्तरी दीवार से सटा — दीवार से 6 इंच दूर रखें।",
+  "page": 51
+ },
+ {
+  "code": "VASTU-INT-SOFA-010",
+  "type": "sofa",
+  "when": {
+   "facing": [
+    "N",
+    "E",
+    "NE"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Sitting facing north or east is favourable.",
+  "textHi": "उत्तर या पूर्व मुख बैठना शुभ।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-TV-001",
+  "type": "tv_unit",
+  "when": {
+   "zone": [
+    "SE"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "TV in the south-east (Agni kon) — correct; sit 7–8 ft away.",
+  "textHi": "टी.वी. अग्नि कोण में — उचित; 7–8 फुट दूर से देखें।",
+  "page": 59
+ },
+ {
+  "code": "VASTU-INT-TV-002",
+  "type": "tv_unit",
+  "when": {
+   "zone": [
+    "NE",
+    "N",
+    "C"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "TV here — the book keeps the TV in the south-east of the room.",
+  "textHi": "टी.वी. को कमरे के अग्नि कोण में रखें।",
+  "page": 59
+ },
+ {
+  "code": "VASTU-INT-DINE-001",
+  "type": "dining_table",
+  "when": {
+   "zone": [
+    "W",
+    "S",
+    "C"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Dining table in the west, south or middle of the room is suitable.",
+  "textHi": "भोजन मेज पश्चिम, दक्षिण या मध्य में उचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-DINE-002",
+  "type": "dining_table",
+  "when": {
+   "zone": [
+    "NE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Dining table in the north-east corner is not advised.",
+  "textHi": "भोजन मेज ईशान कोने में उचित नहीं।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-STOVE-001",
+  "type": "cooking_stove",
+  "when": {
+   "zone": [
+    "SE"
+   ]
+  },
+  "effect": "good",
+  "severity": 4,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Stove in the south-east (Agni) of the kitchen — ideal.",
+  "textHi": "चूल्हा रसोई के आग्नेय कोने में — उत्तम।",
+  "page": 37
+ },
+ {
+  "code": "VASTU-INT-STOVE-002",
+  "type": "cooking_stove",
+  "when": {
+   "zone": [
+    "NE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 5,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Stove in the north-east of the kitchen — a major defect.",
+  "textHi": "चूल्हा ईशान में — बड़ा दोष।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-STOVE-003",
+  "type": "cooking_stove",
+  "when": {
+   "zone": [
+    "N",
+    "SW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Stove in the north or south-west of the kitchen — move it to the south-east.",
+  "textHi": "चूल्हा उत्तर या नैऋत्य में — आग्नेय में रखें।",
+  "page": 37
+ },
+ {
+  "code": "VASTU-INT-STOVE-010",
+  "type": "cooking_stove",
+  "when": {
+   "facing": [
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 4,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Cooking while facing east — as the book advises.",
+  "textHi": "पकाने वाले का मुंह पूर्व की ओर — उचित।",
+  "page": 37
+ },
+ {
+  "code": "VASTU-INT-STOVE-011",
+  "type": "cooking_stove",
+  "when": {
+   "facing": [
+    "S",
+    "W",
+    "N",
+    "SW",
+    "NW",
+    "SE",
+    "NE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "The cook should face east — turn the stove so you face east.",
+  "textHi": "पकाने वाले का मुंह पूर्व की ओर हो।",
+  "page": 38
+ },
+ {
+  "code": "VASTU-INT-STOVE-020",
+  "type": "cooking_stove",
+  "when": {
+   "near": "kitchen_sink"
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-near-kitchen_sink",
+  "text": "Stove right next to the sink — fire and water clash.",
+  "textHi": "चूल्हा सिंक के पास — अग्नि व जल का बैर।",
+  "page": 76
+ },
+ {
+  "code": "VASTU-INT-SINK-001",
+  "type": "kitchen_sink",
+  "when": {
+   "zone": [
+    "NE",
+    "N",
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Sink in the north-east, north or east — water belongs here.",
+  "textHi": "सिंक ईशान, उत्तर या पूर्व में — उचित।",
+  "page": 26
+ },
+ {
+  "code": "VASTU-INT-SINK-002",
+  "type": "kitchen_sink",
+  "when": {
+   "zone": [
+    "SE",
+    "SW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Sink in the south-east or south-west.",
+  "textHi": "सिंक आग्नेय या नैऋत्य में — अनुचित।",
+  "page": 26
+ },
+ {
+  "code": "VASTU-INT-FRDG-001",
+  "type": "refrigerator",
+  "when": {
+   "zone": [
+    "SW",
+    "S",
+    "W",
+    "NW"
+   ]
+  },
+  "effect": "good",
+  "severity": 1,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Refrigerator in the south-west, south, west or north-west is suitable.",
+  "textHi": "फ्रिज नैऋत्य, दक्षिण, पश्चिम या वायव्य में उचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-FRDG-002",
+  "type": "refrigerator",
+  "when": {
+   "zone": [
+    "NE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Refrigerator in the north-east of the kitchen.",
+  "textHi": "फ्रिज ईशान में — अनुचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-PURI-001",
+  "type": "water_purifier",
+  "when": {
+   "zone": [
+    "NE",
+    "N",
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Drinking water in the north-east, north or east — ideal.",
+  "textHi": "पीने का पानी ईशान, उत्तर या पूर्व में — उत्तम।",
+  "page": 26
+ },
+ {
+  "code": "VASTU-INT-PURI-002",
+  "type": "water_purifier",
+  "when": {
+   "zone": [
+    "SE",
+    "SW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Drinking water in the south-east or south-west.",
+  "textHi": "पीने का पानी आग्नेय या नैऋत्य में — अनुचित।",
+  "page": 26
+ },
+ {
+  "code": "VASTU-INT-WC-001",
+  "type": "toilet_seat",
+  "when": {
+   "zone": [
+    "SW",
+    "S"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "WC in the south-west / south of the toilet — as the book advises.",
+  "textHi": "कमोड नैऋत्य या दक्षिण में — उत्तम।",
+  "page": 39
+ },
+ {
+  "code": "VASTU-INT-WC-002",
+  "type": "toilet_seat",
+  "when": {
+   "zone": [
+    "NE",
+    "C"
+   ]
+  },
+  "effect": "bad",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "WC in the north-east or centre of the bathroom.",
+  "textHi": "कमोड ईशान या मध्य में — अनुचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-WC-010",
+  "type": "toilet_seat",
+  "when": {
+   "facing": [
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Facing east on the toilet seat — the book says it prevents gas and constipation.",
+  "textHi": "शौचालय में मुंह पूर्व की ओर — गैस, कब्ज की शिकायत नहीं।",
+  "page": 39
+ },
+ {
+  "code": "VASTU-INT-WC-011",
+  "type": "toilet_seat",
+  "when": {
+   "facing": [
+    "N",
+    "NE"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Facing north / north-east on the toilet seat — good.",
+  "textHi": "कमोड पर मुंह उत्तर/ईशान — उचित।",
+  "page": 39
+ },
+ {
+  "code": "VASTU-INT-WC-012",
+  "type": "toilet_seat",
+  "when": {
+   "facing": [
+    "S",
+    "W",
+    "SW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Facing south or west on the toilet seat — the book links it to many ailments.",
+  "textHi": "दक्षिण या पश्चिम मुख बैठने से अनेक बीमारियां।",
+  "page": 39
+ },
+ {
+  "code": "VASTU-INT-SHWR-001",
+  "type": "shower",
+  "when": {
+   "facing": [
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Bathing while facing east — very good.",
+  "textHi": "स्नान करते समय मुंह पूर्व — बहुत उत्तम।",
+  "page": 39
+ },
+ {
+  "code": "VASTU-INT-SHWR-002",
+  "type": "shower",
+  "when": {
+   "zone": [
+    "N",
+    "E",
+    "NE"
+   ]
+  },
+  "effect": "good",
+  "severity": 1,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Shower / bathing area in the north, east or north-east.",
+  "textHi": "स्नान स्थल उत्तर, पूर्व या ईशान में — उचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-SHWR-003",
+  "type": "shower",
+  "when": {
+   "zone": [
+    "SW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 1,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Shower in the south-west of the bathroom.",
+  "textHi": "स्नान स्थल नैऋत्य में — अनुचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-BASIN-001",
+  "type": "wash_basin",
+  "when": {
+   "zone": [
+    "N",
+    "E",
+    "NE"
+   ]
+  },
+  "effect": "good",
+  "severity": 1,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Wash basin in the north, east or north-east.",
+  "textHi": "वॉश बेसिन उत्तर, पूर्व या ईशान में — उचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-BASIN-002",
+  "type": "wash_basin",
+  "when": {
+   "zone": [
+    "S",
+    "SW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 1,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Wash basin in the south or south-west.",
+  "textHi": "वॉश बेसिन दक्षिण या नैऋत्य में — अनुचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-GEYS-001",
+  "type": "geyser",
+  "when": {
+   "zone": [
+    "SE"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Geyser in the south-east (fire corner).",
+  "textHi": "गीज़र आग्नेय में — उचित।",
+  "page": 86
+ },
+ {
+  "code": "VASTU-INT-GEYS-002",
+  "type": "geyser",
+  "when": {
+   "zone": [
+    "NE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Geyser in the north-east of the bathroom.",
+  "textHi": "गीज़र ईशान में — अनुचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-WASH-001",
+  "type": "washing_machine",
+  "when": {
+   "zone": [
+    "NW",
+    "SE"
+   ]
+  },
+  "effect": "good",
+  "severity": 1,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Washing machine in the north-west or south-east.",
+  "textHi": "वॉशिंग मशीन वायव्य या आग्नेय में — उचित।",
+  "page": 86
+ },
+ {
+  "code": "VASTU-INT-WASH-002",
+  "type": "washing_machine",
+  "when": {
+   "zone": [
+    "NE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Washing machine in the north-east.",
+  "textHi": "वॉशिंग मशीन ईशान में — अनुचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-MAND-001",
+  "type": "mandir",
+  "when": {
+   "roomType": [
+    "kitchen"
+   ]
+  },
+  "effect": "bad",
+  "severity": 4,
+  "priority": 6,
+  "conflictKey": "interior-room",
+  "text": "Mandir inside the kitchen — the book says not to; give it its own place.",
+  "textHi": "रसोई में पूजा घर — नहीं होना चाहिए।",
+  "page": 35
+ },
+ {
+  "code": "VASTU-INT-MAND-002",
+  "type": "mandir",
+  "when": {
+   "zone": [
+    "NE"
+   ]
+  },
+  "effect": "good",
+  "severity": 4,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Mandir in the north-east (Ishan) of the room — ideal.",
+  "textHi": "मंदिर कमरे के ईशान में — उत्तम।",
+  "page": 34
+ },
+ {
+  "code": "VASTU-INT-MAND-003",
+  "type": "mandir",
+  "when": {
+   "zone": [
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Mandir in the east of the room — ideal.",
+  "textHi": "मंदिर कमरे के पूर्व में — उत्तम।",
+  "page": 34
+ },
+ {
+  "code": "VASTU-INT-MAND-004",
+  "type": "mandir",
+  "when": {
+   "zone": [
+    "S",
+    "SW",
+    "W"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Mandir in the south / west of the room — place it in the east or north-east.",
+  "textHi": "मंदिर दक्षिण/पश्चिम में — पूर्व या ईशान में रखें।",
+  "page": 34
+ },
+ {
+  "code": "VASTU-INT-MAND-010",
+  "type": "mandir",
+  "when": {
+   "facing": [
+    "E",
+    "NE"
+   ]
+  },
+  "effect": "good",
+  "severity": 4,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Praying while facing east or north-east — as the book advises.",
+  "textHi": "पूजा करते समय मुंह पूर्व या ईशान की ओर — उचित।",
+  "page": 34
+ },
+ {
+  "code": "VASTU-INT-MAND-011",
+  "type": "mandir",
+  "when": {
+   "facing": [
+    "W",
+    "SW",
+    "S"
+   ]
+  },
+  "effect": "bad",
+  "severity": 3,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Praying while facing west / south — turn so that you face east or north-east.",
+  "textHi": "पूजा करते समय मुंह पश्चिम/दक्षिण — पूर्व या ईशान की ओर करें।",
+  "page": 34
+ },
+ {
+  "code": "VASTU-INT-LOCK-001",
+  "type": "cash_locker",
+  "when": {
+   "zone": [
+    "N"
+   ]
+  },
+  "effect": "good",
+  "severity": 4,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Safe in the north — Kubera, the treasurer of the gods, keeps it full.",
+  "textHi": "तिजोरी उत्तर दिशा में — कुबेर कोष खाली नहीं होने देते।",
+  "page": 75
+ },
+ {
+  "code": "VASTU-INT-LOCK-002",
+  "type": "cash_locker",
+  "when": {
+   "zone": [
+    "NE",
+    "SE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-placement",
+  "text": "Safe in the north-east or south-east — keep valuables in the north.",
+  "textHi": "तिजोरी ईशान/आग्नेय में — उत्तर में रखें।",
+  "page": 75
+ },
+ {
+  "code": "VASTU-INT-LOCK-010",
+  "type": "cash_locker",
+  "when": {
+   "facing": [
+    "N"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Safe door opening to the north (Kubera).",
+  "textHi": "तिजोरी का द्वार उत्तर की ओर — शुभ।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-LOCK-011",
+  "type": "cash_locker",
+  "when": {
+   "facing": [
+    "S"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Safe door opening to the south.",
+  "textHi": "तिजोरी का द्वार दक्षिण की ओर — अनुचित।",
+  "page": "general"
+ },
+ {
+  "code": "VASTU-INT-CASH-001",
+  "type": "cash_counter",
+  "when": {
+   "entranceSide": [
+    "E"
+   ],
+   "zone": [
+    "SE",
+    "SW"
+   ],
+   "facing": [
+    "N",
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 8,
+  "conflictKey": "interior-seat",
+  "text": "East-facing shop: owner in the south-east / south-west facing north or east — correct (cash box on the left).",
+  "textHi": "पूर्वमुखी दुकान: आग्नेय/नैऋत्य में उत्तर या पूर्व मुख बैठें, गल्ला बायें।",
+  "page": 62
+ },
+ {
+  "code": "VASTU-INT-CASH-002",
+  "type": "cash_counter",
+  "when": {
+   "entranceSide": [
+    "S"
+   ],
+   "zone": [
+    "SW"
+   ],
+   "facing": [
+    "E",
+    "N"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 8,
+  "conflictKey": "interior-seat",
+  "text": "South-facing shop: owner in the south-west facing east (safe on the right) or north (safe on the left).",
+  "textHi": "दक्षिणमुखी दुकान: नैऋत्य में पूर्व मुख (तिजोरी दायें) या उत्तर मुख (बायें)।",
+  "page": 63
+ },
+ {
+  "code": "VASTU-INT-CASH-003",
+  "type": "cash_counter",
+  "when": {
+   "entranceSide": [
+    "S"
+   ],
+   "zone": [
+    "SE",
+    "NW",
+    "NE"
+   ]
+  },
+  "effect": "bad",
+  "severity": 3,
+  "priority": 7,
+  "conflictKey": "interior-seat",
+  "text": "South-facing shop: do not sit in the south-east, north-west or north-east to do business.",
+  "textHi": "दक्षिण सिंह द्वार वाली दुकान में आग्नेय, वायव्य, ईशान में बैठ कर व्यापार न करें।",
+  "page": 63
+ },
+ {
+  "code": "VASTU-INT-CASH-004",
+  "type": "cash_counter",
+  "when": {
+   "entranceSide": [
+    "W"
+   ],
+   "zone": [
+    "SW"
+   ],
+   "facing": [
+    "N",
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 8,
+  "conflictKey": "interior-seat",
+  "text": "West-facing shop: owner in the south-west facing north (cash on the left) or east (safe on the right).",
+  "textHi": "पश्चिमी द्वार वाली दुकान: नैऋत्य में उत्तर मुख (गल्ला बायें) या पूर्व मुख (दायें)।",
+  "page": 63
+ },
+ {
+  "code": "VASTU-INT-CASH-005",
+  "type": "cash_counter",
+  "when": {
+   "entranceSide": [
+    "N"
+   ],
+   "zone": [
+    "NW"
+   ],
+   "facing": [
+    "N",
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 3,
+  "priority": 8,
+  "conflictKey": "interior-seat",
+  "text": "North-facing shop: owner in the north-west against the west wall, facing north or east.",
+  "textHi": "उत्तरी द्वार वाली दुकान: वायव्य में पश्चिम दीवार से लगे चबूतरे पर बैठें।",
+  "page": 64
+ },
+ {
+  "code": "VASTU-INT-CASH-006",
+  "type": "cash_counter",
+  "when": {
+   "entranceSide": [
+    "E"
+   ],
+   "zone": [
+    "NW"
+   ]
+  },
+  "effect": "bad",
+  "severity": 4,
+  "priority": 7,
+  "conflictKey": "interior-seat",
+  "text": "East-facing shop: never sit in the north-west.",
+  "textHi": "पूर्वमुखी दुकान: वायव्य कोण में कभी न बैठें।",
+  "page": 62
+ },
+ {
+  "code": "VASTU-INT-CASH-010",
+  "type": "cash_counter",
+  "when": {
+   "facing": [
+    "N",
+    "E"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Sitting at the cash counter facing north or east is favourable.",
+  "textHi": "गल्ले पर उत्तर या पूर्व मुख बैठना शुभ।",
+  "page": 62
+ },
+ {
+  "code": "VASTU-INT-CASH-011",
+  "type": "cash_counter",
+  "when": {
+   "facing": [
+    "S",
+    "W"
+   ]
+  },
+  "effect": "bad",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-facing",
+  "text": "Sitting at the cash counter facing south or west.",
+  "textHi": "गल्ले पर दक्षिण या पश्चिम मुख — अनुचित।",
+  "page": 62
+ },
+ {
+  "code": "VASTU-INT-SCALE-001",
+  "type": "weighing_scale",
+  "when": {
+   "wall": [
+    "W",
+    "S"
+   ]
+  },
+  "effect": "good",
+  "severity": 2,
+  "priority": 6,
+  "conflictKey": "interior-wall",
+  "text": "Weighing scale toward the west or south wall — correct.",
+  "textHi": "तराजू पश्चिम या दक्षिण दीवार की ओर — उचित।",
+  "page": 68
+ },
+ {
+  "code": "VASTU-INT-SCALE-002",
+  "type": "weighing_scale",
+  "when": {
+   "wall": [
+    "E",
+    "N"
+   ]
+  },
+  "effect": "bad",
+  "severity": 1,
+  "priority": 6,
+  "conflictKey": "interior-wall",
+  "text": "Weighing scale on the east or north wall — keep it toward the west or south.",
+  "textHi": "तराजू पूर्व/उत्तर दीवार पर — पश्चिम या दक्षिण की ओर रखें।",
+  "page": 68
+ }
+]

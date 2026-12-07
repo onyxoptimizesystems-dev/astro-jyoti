@@ -1,0 +1,1502 @@
+[
+ {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "year": 2024,
+  "age": 30,
+  "pravesh": "2024-08-16T17:40:13.229Z",
+  "praveshLocal": "2024-08-16 23:10",
+  "dayReturn": false,
+  "lagnaSign": "Mesha",
+  "muntha": {
+   "signNumber": 11,
+   "sign": "Kumbha",
+   "house": 11,
+   "lord": "Sa",
+   "lordName": "Saturn"
+  },
+  "planets": [
+   {
+    "code": "As",
+    "name": "Ascendant",
+    "longitude": 23.738005,
+    "signNumber": 1,
+    "sign": "Mesha",
+    "house": 1,
+    "degree": "23°44′17″",
+    "nakshatra": "Bharani",
+    "nakshatraPada": 4,
+    "nakshatraLord": "Venus",
+    "navamsaSign": 8,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Su",
+    "name": "Sun",
+    "longitude": 120.137096,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 5,
+    "degree": "00°08′14″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 1,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "own"
+   },
+   {
+    "code": "Mo",
+    "name": "Moon",
+    "longitude": 259.312554,
+    "signNumber": 9,
+    "sign": "Dhanu",
+    "house": 9,
+    "degree": "19°18′45″",
+    "nakshatra": "Purva Ashadha",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Venus",
+    "navamsaSign": 6,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Ma",
+    "name": "Mars",
+    "longitude": 53.833996,
+    "signNumber": 2,
+    "sign": "Vrishabha",
+    "house": 2,
+    "degree": "23°50′02″",
+    "nakshatra": "Mrigashira",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Mars",
+    "navamsaSign": 5,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Me",
+    "name": "Mercury",
+    "longitude": 124.395035,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 5,
+    "degree": "04°23′42″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 2,
+    "retrograde": true,
+    "combust": true,
+    "vargottama": false,
+    "dignity": "friendly"
+   },
+   {
+    "code": "Ju",
+    "name": "Jupiter",
+    "longitude": 52.791594,
+    "signNumber": 2,
+    "sign": "Vrishabha",
+    "house": 2,
+    "degree": "22°47′30″",
+    "nakshatra": "Rohini",
+    "nakshatraPada": 4,
+    "nakshatraLord": "Moon",
+    "navamsaSign": 4,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Ve",
+    "name": "Venus",
+    "longitude": 140.084756,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 5,
+    "degree": "20°05′05″",
+    "nakshatra": "Purva Phalguni",
+    "nakshatraPada": 3,
+    "nakshatraLord": "Venus",
+    "navamsaSign": 7,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Sa",
+    "name": "Saturn",
+    "longitude": 323.470353,
+    "signNumber": 11,
+    "sign": "Kumbha",
+    "house": 11,
+    "degree": "23°28′13″",
+    "nakshatra": "Purva Bhadrapada",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Jupiter",
+    "navamsaSign": 2,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "own"
+   },
+   {
+    "code": "Ra",
+    "name": "Rahu",
+    "longitude": 344.564938,
+    "signNumber": 12,
+    "sign": "Meena",
+    "house": 12,
+    "degree": "14°33′54″",
+    "nakshatra": "Uttara Bhadrapada",
+    "nakshatraPada": 4,
+    "nakshatraLord": "Saturn",
+    "navamsaSign": 8,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Ke",
+    "name": "Ketu",
+    "longitude": 164.564938,
+    "signNumber": 6,
+    "sign": "Kanya",
+    "house": 6,
+    "degree": "14°33′54″",
+    "nakshatra": "Hasta",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Moon",
+    "navamsaSign": 2,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   }
+  ],
+  "chart": {
+   "ascSign": 1,
+   "ascSignName": "Mesha",
+   "houseSigns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 5,
+     "retrograde": false,
+     "house": 5
+    },
+    {
+     "code": "Mo",
+     "sign": 9,
+     "retrograde": false,
+     "house": 9
+    },
+    {
+     "code": "Ma",
+     "sign": 2,
+     "retrograde": false,
+     "house": 2
+    },
+    {
+     "code": "Me",
+     "sign": 5,
+     "retrograde": true,
+     "house": 5
+    },
+    {
+     "code": "Ju",
+     "sign": 2,
+     "retrograde": false,
+     "house": 2
+    },
+    {
+     "code": "Ve",
+     "sign": 5,
+     "retrograde": false,
+     "house": 5
+    },
+    {
+     "code": "Sa",
+     "sign": 11,
+     "retrograde": true,
+     "house": 11
+    },
+    {
+     "code": "Ra",
+     "sign": 12,
+     "retrograde": true,
+     "house": 12
+    },
+    {
+     "code": "Ke",
+     "sign": 6,
+     "retrograde": true,
+     "house": 6
+    }
+   ]
+  },
+  "officers": [
+   {
+    "role": "Muntha lord",
+    "graha": "Sa",
+    "grahaName": "Saturn",
+    "basis": "Lord of Kumbha"
+   },
+   {
+    "role": "Birth lagna lord",
+    "graha": "Su",
+    "grahaName": "Sun",
+    "basis": "Lord of Simha"
+   },
+   {
+    "role": "Year lagna lord",
+    "graha": "Ma",
+    "grahaName": "Mars",
+    "basis": "Lord of Mesha"
+   },
+   {
+    "role": "Tri-rashi lord",
+    "graha": "Ju",
+    "grahaName": "Jupiter",
+    "basis": "Mesha lagna, night return"
+   },
+   {
+    "role": "Ratri lord",
+    "graha": "Ju",
+    "grahaName": "Jupiter",
+    "basis": "Lord of the Moon's sign, Dhanu"
+   }
+  ],
+  "notes": [
+   "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
+   "Muntha moves one sign a year from the birth lagna.",
+   "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ]
+ },
+ {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "year": 2025,
+  "age": 31,
+  "pravesh": "2025-08-16T23:48:06.320Z",
+  "praveshLocal": "2025-08-17 05:18",
+  "dayReturn": false,
+  "lagnaSign": "Karka",
+  "muntha": {
+   "signNumber": 12,
+   "sign": "Meena",
+   "house": 9,
+   "lord": "Ju",
+   "lordName": "Jupiter"
+  },
+  "planets": [
+   {
+    "code": "As",
+    "name": "Ascendant",
+    "longitude": 110.377506,
+    "signNumber": 4,
+    "sign": "Karka",
+    "house": 1,
+    "degree": "20°22′39″",
+    "nakshatra": "Ashlesha",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Mercury",
+    "navamsaSign": 10,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Su",
+    "name": "Sun",
+    "longitude": 120.137096,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 2,
+    "degree": "00°08′14″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 1,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "own"
+   },
+   {
+    "code": "Mo",
+    "name": "Moon",
+    "longitude": 40.387047,
+    "signNumber": 2,
+    "sign": "Vrishabha",
+    "house": 11,
+    "degree": "10°23′13″",
+    "nakshatra": "Rohini",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Moon",
+    "navamsaSign": 1,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "exalted"
+   },
+   {
+    "code": "Ma",
+    "name": "Mars",
+    "longitude": 162.071473,
+    "signNumber": 6,
+    "sign": "Kanya",
+    "house": 3,
+    "degree": "12°04′17″",
+    "nakshatra": "Hasta",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Moon",
+    "navamsaSign": 1,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Me",
+    "name": "Mercury",
+    "longitude": 101.933431,
+    "signNumber": 4,
+    "sign": "Karka",
+    "house": 1,
+    "degree": "11°56′00″",
+    "nakshatra": "Pushya",
+    "nakshatraPada": 3,
+    "nakshatraLord": "Saturn",
+    "navamsaSign": 7,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Ju",
+    "name": "Jupiter",
+    "longitude": 80.806217,
+    "signNumber": 3,
+    "sign": "Mithuna",
+    "house": 12,
+    "degree": "20°48′22″",
+    "nakshatra": "Punarvasu",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Jupiter",
+    "navamsaSign": 1,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Ve",
+    "name": "Venus",
+    "longitude": 85.458887,
+    "signNumber": 3,
+    "sign": "Mithuna",
+    "house": 12,
+    "degree": "25°27′32″",
+    "nakshatra": "Punarvasu",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Jupiter",
+    "navamsaSign": 2,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "friendly"
+   },
+   {
+    "code": "Sa",
+    "name": "Saturn",
+    "longitude": 336.736822,
+    "signNumber": 12,
+    "sign": "Meena",
+    "house": 9,
+    "degree": "06°44′13″",
+    "nakshatra": "Uttara Bhadrapada",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Saturn",
+    "navamsaSign": 6,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Ra",
+    "name": "Rahu",
+    "longitude": 325.209325,
+    "signNumber": 11,
+    "sign": "Kumbha",
+    "house": 8,
+    "degree": "25°12′34″",
+    "nakshatra": "Purva Bhadrapada",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Jupiter",
+    "navamsaSign": 2,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Ke",
+    "name": "Ketu",
+    "longitude": 145.209325,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 2,
+    "degree": "25°12′34″",
+    "nakshatra": "Purva Phalguni",
+    "nakshatraPada": 4,
+    "nakshatraLord": "Venus",
+    "navamsaSign": 8,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   }
+  ],
+  "chart": {
+   "ascSign": 4,
+   "ascSignName": "Karka",
+   "houseSigns": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 5,
+     "retrograde": false,
+     "house": 2
+    },
+    {
+     "code": "Mo",
+     "sign": 2,
+     "retrograde": false,
+     "house": 11
+    },
+    {
+     "code": "Ma",
+     "sign": 6,
+     "retrograde": false,
+     "house": 3
+    },
+    {
+     "code": "Me",
+     "sign": 4,
+     "retrograde": false,
+     "house": 1
+    },
+    {
+     "code": "Ju",
+     "sign": 3,
+     "retrograde": false,
+     "house": 12
+    },
+    {
+     "code": "Ve",
+     "sign": 3,
+     "retrograde": false,
+     "house": 12
+    },
+    {
+     "code": "Sa",
+     "sign": 12,
+     "retrograde": true,
+     "house": 9
+    },
+    {
+     "code": "Ra",
+     "sign": 11,
+     "retrograde": true,
+     "house": 8
+    },
+    {
+     "code": "Ke",
+     "sign": 5,
+     "retrograde": true,
+     "house": 2
+    }
+   ]
+  },
+  "officers": [
+   {
+    "role": "Muntha lord",
+    "graha": "Ju",
+    "grahaName": "Jupiter",
+    "basis": "Lord of Meena"
+   },
+   {
+    "role": "Birth lagna lord",
+    "graha": "Su",
+    "grahaName": "Sun",
+    "basis": "Lord of Simha"
+   },
+   {
+    "role": "Year lagna lord",
+    "graha": "Mo",
+    "grahaName": "Moon",
+    "basis": "Lord of Karka"
+   },
+   {
+    "role": "Tri-rashi lord",
+    "graha": "Ma",
+    "grahaName": "Mars",
+    "basis": "Karka lagna, night return"
+   },
+   {
+    "role": "Ratri lord",
+    "graha": "Ve",
+    "grahaName": "Venus",
+    "basis": "Lord of the Moon's sign, Vrishabha"
+   }
+  ],
+  "notes": [
+   "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
+   "Muntha moves one sign a year from the birth lagna.",
+   "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ]
+ },
+ {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "year": 2026,
+  "age": 32,
+  "pravesh": "2026-08-17T05:54:27.460Z",
+  "praveshLocal": "2026-08-17 11:24",
+  "dayReturn": true,
+  "lagnaSign": "Tula",
+  "muntha": {
+   "signNumber": 1,
+   "sign": "Mesha",
+   "house": 7,
+   "lord": "Ma",
+   "lordName": "Mars"
+  },
+  "planets": [
+   {
+    "code": "As",
+    "name": "Ascendant",
+    "longitude": 191.190798,
+    "signNumber": 7,
+    "sign": "Tula",
+    "house": 1,
+    "degree": "11°11′27″",
+    "nakshatra": "Swati",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Rahu",
+    "navamsaSign": 10,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Su",
+    "name": "Sun",
+    "longitude": 120.137096,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 11,
+    "degree": "00°08′14″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 1,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "own"
+   },
+   {
+    "code": "Mo",
+    "name": "Moon",
+    "longitude": 177.384042,
+    "signNumber": 6,
+    "sign": "Kanya",
+    "house": 12,
+    "degree": "27°23′03″",
+    "nakshatra": "Chitra",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Mars",
+    "navamsaSign": 6,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": true,
+    "dignity": "friendly"
+   },
+   {
+    "code": "Ma",
+    "name": "Mars",
+    "longitude": 69.650373,
+    "signNumber": 3,
+    "sign": "Mithuna",
+    "house": 9,
+    "degree": "09°39′01″",
+    "nakshatra": "Ardra",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Rahu",
+    "navamsaSign": 9,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Me",
+    "name": "Mercury",
+    "longitude": 109.337223,
+    "signNumber": 4,
+    "sign": "Karka",
+    "house": 10,
+    "degree": "19°20′14″",
+    "nakshatra": "Ashlesha",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Mercury",
+    "navamsaSign": 9,
+    "retrograde": false,
+    "combust": true,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Ju",
+    "name": "Jupiter",
+    "longitude": 106.305398,
+    "signNumber": 4,
+    "sign": "Karka",
+    "house": 10,
+    "degree": "16°18′19″",
+    "nakshatra": "Pushya",
+    "nakshatraPada": 4,
+    "nakshatraLord": "Saturn",
+    "navamsaSign": 8,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "exalted"
+   },
+   {
+    "code": "Ve",
+    "name": "Venus",
+    "longitude": 165.992175,
+    "signNumber": 6,
+    "sign": "Kanya",
+    "house": 12,
+    "degree": "15°59′32″",
+    "nakshatra": "Hasta",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Moon",
+    "navamsaSign": 2,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "debilitated"
+   },
+   {
+    "code": "Sa",
+    "name": "Saturn",
+    "longitude": 350.129192,
+    "signNumber": 12,
+    "sign": "Meena",
+    "house": 6,
+    "degree": "20°07′45″",
+    "nakshatra": "Revati",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Mercury",
+    "navamsaSign": 10,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Ra",
+    "name": "Rahu",
+    "longitude": 305.853769,
+    "signNumber": 11,
+    "sign": "Kumbha",
+    "house": 5,
+    "degree": "05°51′14″",
+    "nakshatra": "Dhanishta",
+    "nakshatraPada": 4,
+    "nakshatraLord": "Mars",
+    "navamsaSign": 8,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Ke",
+    "name": "Ketu",
+    "longitude": 125.853769,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 11,
+    "degree": "05°51′14″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 2,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   }
+  ],
+  "chart": {
+   "ascSign": 7,
+   "ascSignName": "Tula",
+   "houseSigns": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 5,
+     "retrograde": false,
+     "house": 11
+    },
+    {
+     "code": "Mo",
+     "sign": 6,
+     "retrograde": false,
+     "house": 12
+    },
+    {
+     "code": "Ma",
+     "sign": 3,
+     "retrograde": false,
+     "house": 9
+    },
+    {
+     "code": "Me",
+     "sign": 4,
+     "retrograde": false,
+     "house": 10
+    },
+    {
+     "code": "Ju",
+     "sign": 4,
+     "retrograde": false,
+     "house": 10
+    },
+    {
+     "code": "Ve",
+     "sign": 6,
+     "retrograde": false,
+     "house": 12
+    },
+    {
+     "code": "Sa",
+     "sign": 12,
+     "retrograde": true,
+     "house": 6
+    },
+    {
+     "code": "Ra",
+     "sign": 11,
+     "retrograde": true,
+     "house": 5
+    },
+    {
+     "code": "Ke",
+     "sign": 5,
+     "retrograde": true,
+     "house": 11
+    }
+   ]
+  },
+  "officers": [
+   {
+    "role": "Muntha lord",
+    "graha": "Ma",
+    "grahaName": "Mars",
+    "basis": "Lord of Mesha"
+   },
+   {
+    "role": "Birth lagna lord",
+    "graha": "Su",
+    "grahaName": "Sun",
+    "basis": "Lord of Simha"
+   },
+   {
+    "role": "Year lagna lord",
+    "graha": "Ve",
+    "grahaName": "Venus",
+    "basis": "Lord of Tula"
+   },
+   {
+    "role": "Tri-rashi lord",
+    "graha": "Me",
+    "grahaName": "Mercury",
+    "basis": "Tula lagna, day return"
+   },
+   {
+    "role": "Din lord",
+    "graha": "Su",
+    "grahaName": "Sun",
+    "basis": "Lord of the Sun's sign, Simha"
+   }
+  ],
+  "notes": [
+   "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
+   "Muntha moves one sign a year from the birth lagna.",
+   "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ]
+ },
+ {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "year": 2027,
+  "age": 33,
+  "pravesh": "2027-08-17T12:08:50.768Z",
+  "praveshLocal": "2027-08-17 17:38",
+  "dayReturn": true,
+  "lagnaSign": "Makara",
+  "muntha": {
+   "signNumber": 2,
+   "sign": "Vrishabha",
+   "house": 5,
+   "lord": "Ve",
+   "lordName": "Venus"
+  },
+  "planets": [
+   {
+    "code": "As",
+    "name": "Ascendant",
+    "longitude": 276.556574,
+    "signNumber": 10,
+    "sign": "Makara",
+    "house": 1,
+    "degree": "06°33′24″",
+    "nakshatra": "Uttara Ashadha",
+    "nakshatraPada": 3,
+    "nakshatraLord": "Sun",
+    "navamsaSign": 11,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Su",
+    "name": "Sun",
+    "longitude": 120.137096,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 8,
+    "degree": "00°08′14″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 1,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "own"
+   },
+   {
+    "code": "Mo",
+    "name": "Moon",
+    "longitude": 302.26107,
+    "signNumber": 11,
+    "sign": "Kumbha",
+    "house": 2,
+    "degree": "02°15′40″",
+    "nakshatra": "Dhanishta",
+    "nakshatraPada": 3,
+    "nakshatraLord": "Mars",
+    "navamsaSign": 7,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Ma",
+    "name": "Mars",
+    "longitude": 175.763539,
+    "signNumber": 6,
+    "sign": "Kanya",
+    "house": 9,
+    "degree": "25°45′49″",
+    "nakshatra": "Chitra",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Mars",
+    "navamsaSign": 5,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Me",
+    "name": "Mercury",
+    "longitude": 126.349748,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 8,
+    "degree": "06°20′59″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 2,
+    "retrograde": false,
+    "combust": true,
+    "vargottama": false,
+    "dignity": "friendly"
+   },
+   {
+    "code": "Ju",
+    "name": "Jupiter",
+    "longitude": 130.455732,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 8,
+    "degree": "10°27′21″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 4,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 4,
+    "retrograde": false,
+    "combust": true,
+    "vargottama": false,
+    "dignity": "friendly"
+   },
+   {
+    "code": "Ve",
+    "name": "Venus",
+    "longitude": 121.652824,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 8,
+    "degree": "01°39′10″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 1,
+    "retrograde": false,
+    "combust": true,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Sa",
+    "name": "Saturn",
+    "longitude": 3.578819,
+    "signNumber": 1,
+    "sign": "Mesha",
+    "house": 4,
+    "degree": "03°34′44″",
+    "nakshatra": "Ashwini",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 2,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "debilitated"
+   },
+   {
+    "code": "Ra",
+    "name": "Rahu",
+    "longitude": 286.497917,
+    "signNumber": 10,
+    "sign": "Makara",
+    "house": 1,
+    "degree": "16°29′53″",
+    "nakshatra": "Shravana",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Moon",
+    "navamsaSign": 2,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Ke",
+    "name": "Ketu",
+    "longitude": 106.497917,
+    "signNumber": 4,
+    "sign": "Karka",
+    "house": 7,
+    "degree": "16°29′53″",
+    "nakshatra": "Pushya",
+    "nakshatraPada": 4,
+    "nakshatraLord": "Saturn",
+    "navamsaSign": 8,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   }
+  ],
+  "chart": {
+   "ascSign": 10,
+   "ascSignName": "Makara",
+   "houseSigns": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 5,
+     "retrograde": false,
+     "house": 8
+    },
+    {
+     "code": "Mo",
+     "sign": 11,
+     "retrograde": false,
+     "house": 2
+    },
+    {
+     "code": "Ma",
+     "sign": 6,
+     "retrograde": false,
+     "house": 9
+    },
+    {
+     "code": "Me",
+     "sign": 5,
+     "retrograde": false,
+     "house": 8
+    },
+    {
+     "code": "Ju",
+     "sign": 5,
+     "retrograde": false,
+     "house": 8
+    },
+    {
+     "code": "Ve",
+     "sign": 5,
+     "retrograde": false,
+     "house": 8
+    },
+    {
+     "code": "Sa",
+     "sign": 1,
+     "retrograde": true,
+     "house": 4
+    },
+    {
+     "code": "Ra",
+     "sign": 10,
+     "retrograde": true,
+     "house": 1
+    },
+    {
+     "code": "Ke",
+     "sign": 4,
+     "retrograde": true,
+     "house": 7
+    }
+   ]
+  },
+  "officers": [
+   {
+    "role": "Muntha lord",
+    "graha": "Ve",
+    "grahaName": "Venus",
+    "basis": "Lord of Vrishabha"
+   },
+   {
+    "role": "Birth lagna lord",
+    "graha": "Su",
+    "grahaName": "Sun",
+    "basis": "Lord of Simha"
+   },
+   {
+    "role": "Year lagna lord",
+    "graha": "Sa",
+    "grahaName": "Saturn",
+    "basis": "Lord of Makara"
+   },
+   {
+    "role": "Tri-rashi lord",
+    "graha": "Ma",
+    "grahaName": "Mars",
+    "basis": "Makara lagna, day return"
+   },
+   {
+    "role": "Din lord",
+    "graha": "Su",
+    "grahaName": "Sun",
+    "basis": "Lord of the Sun's sign, Simha"
+   }
+  ],
+  "notes": [
+   "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
+   "Muntha moves one sign a year from the birth lagna.",
+   "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ]
+ },
+ {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "year": 2028,
+  "age": 34,
+  "pravesh": "2028-08-16T18:24:04.609Z",
+  "praveshLocal": "2028-08-16 23:54",
+  "dayReturn": false,
+  "lagnaSign": "Vrishabha",
+  "muntha": {
+   "signNumber": 3,
+   "sign": "Mithuna",
+   "house": 2,
+   "lord": "Me",
+   "lordName": "Mercury"
+  },
+  "planets": [
+   {
+    "code": "As",
+    "name": "Ascendant",
+    "longitude": 36.168462,
+    "signNumber": 2,
+    "sign": "Vrishabha",
+    "house": 1,
+    "degree": "06°10′06″",
+    "nakshatra": "Krittika",
+    "nakshatraPada": 3,
+    "nakshatraLord": "Sun",
+    "navamsaSign": 11,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Su",
+    "name": "Sun",
+    "longitude": 120.137096,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 4,
+    "degree": "00°08′14″",
+    "nakshatra": "Magha",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Ketu",
+    "navamsaSign": 1,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "own"
+   },
+   {
+    "code": "Mo",
+    "name": "Moon",
+    "longitude": 70.027056,
+    "signNumber": 3,
+    "sign": "Mithuna",
+    "house": 2,
+    "degree": "10°01′37″",
+    "nakshatra": "Ardra",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Rahu",
+    "navamsaSign": 10,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "friendly"
+   },
+   {
+    "code": "Ma",
+    "name": "Mars",
+    "longitude": 83.6244,
+    "signNumber": 3,
+    "sign": "Mithuna",
+    "house": 2,
+    "degree": "23°37′28″",
+    "nakshatra": "Punarvasu",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Jupiter",
+    "navamsaSign": 2,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Me",
+    "name": "Mercury",
+    "longitude": 140.165608,
+    "signNumber": 5,
+    "sign": "Simha",
+    "house": 4,
+    "degree": "20°09′56″",
+    "nakshatra": "Purva Phalguni",
+    "nakshatraPada": 3,
+    "nakshatraLord": "Venus",
+    "navamsaSign": 7,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "friendly"
+   },
+   {
+    "code": "Ju",
+    "name": "Jupiter",
+    "longitude": 154.25942,
+    "signNumber": 6,
+    "sign": "Kanya",
+    "house": 5,
+    "degree": "04°15′34″",
+    "nakshatra": "Uttara Phalguni",
+    "nakshatraPada": 3,
+    "nakshatraLord": "Sun",
+    "navamsaSign": 11,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "enemy"
+   },
+   {
+    "code": "Ve",
+    "name": "Venus",
+    "longitude": 74.551344,
+    "signNumber": 3,
+    "sign": "Mithuna",
+    "house": 2,
+    "degree": "14°33′05″",
+    "nakshatra": "Ardra",
+    "nakshatraPada": 3,
+    "nakshatraLord": "Rahu",
+    "navamsaSign": 11,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "friendly"
+   },
+   {
+    "code": "Sa",
+    "name": "Saturn",
+    "longitude": 17.016004,
+    "signNumber": 1,
+    "sign": "Mesha",
+    "house": 12,
+    "degree": "17°00′58″",
+    "nakshatra": "Bharani",
+    "nakshatraPada": 2,
+    "nakshatraLord": "Venus",
+    "navamsaSign": 6,
+    "retrograde": false,
+    "combust": false,
+    "vargottama": false,
+    "dignity": "debilitated"
+   },
+   {
+    "code": "Ra",
+    "name": "Rahu",
+    "longitude": 267.142035,
+    "signNumber": 9,
+    "sign": "Dhanu",
+    "house": 8,
+    "degree": "27°08′31″",
+    "nakshatra": "Uttara Ashadha",
+    "nakshatraPada": 1,
+    "nakshatraLord": "Sun",
+    "navamsaSign": 9,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": true,
+    "dignity": "neutral"
+   },
+   {
+    "code": "Ke",
+    "name": "Ketu",
+    "longitude": 87.142035,
+    "signNumber": 3,
+    "sign": "Mithuna",
+    "house": 2,
+    "degree": "27°08′31″",
+    "nakshatra": "Punarvasu",
+    "nakshatraPada": 3,
+    "nakshatraLord": "Jupiter",
+    "navamsaSign": 3,
+    "retrograde": true,
+    "combust": false,
+    "vargottama": true,
+    "dignity": "neutral"
+   }
+  ],
+  "chart": {
+   "ascSign": 2,
+   "ascSignName": "Vrishabha",
+   "houseSigns": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 5,
+     "retrograde": false,
+     "house": 4
+    },
+    {
+     "code": "Mo",
+     "sign": 3,
+     "retrograde": false,
+     "house": 2
+    },
+    {
+     "code": "Ma",
+     "sign": 3,
+     "retrograde": false,
+     "house": 2
+    },
+    {
+     "code": "Me",
+     "sign": 5,
+     "retrograde": false,
+     "house": 4
+    },
+    {
+     "code": "Ju",
+     "sign": 6,
+     "retrograde": false,
+     "house": 5
+    },
+    {
+     "code": "Ve",
+     "sign": 3,
+     "retrograde": false,
+     "house": 2
+    },
+    {
+     "code": "Sa",
+     "sign": 1,
+     "retrograde": false,
+     "house": 12
+    },
+    {
+     "code": "Ra",
+     "sign": 9,
+     "retrograde": true,
+     "house": 8
+    },
+    {
+     "code": "Ke",
+     "sign": 3,
+     "retrograde": true,
+     "house": 2
+    }
+   ]
+  },
+  "officers": [
+   {
+    "role": "Muntha lord",
+    "graha": "Me",
+    "grahaName": "Mercury",
+    "basis": "Lord of Mithuna"
+   },
+   {
+    "role": "Birth lagna lord",
+    "graha": "Su",
+    "grahaName": "Sun",
+    "basis": "Lord of Simha"
+   },
+   {
+    "role": "Year lagna lord",
+    "graha": "Ve",
+    "grahaName": "Venus",
+    "basis": "Lord of Vrishabha"
+   },
+   {
+    "role": "Tri-rashi lord",
+    "graha": "Mo",
+    "grahaName": "Moon",
+    "basis": "Vrishabha lagna, night return"
+   },
+   {
+    "role": "Ratri lord",
+    "graha": "Me",
+    "grahaName": "Mercury",
+    "basis": "Lord of the Moon's sign, Mithuna"
+   }
+  ],
+  "notes": [
+   "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
+   "Muntha moves one sign a year from the birth lagna.",
+   "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ]
+ }
+]

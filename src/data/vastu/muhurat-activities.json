@@ -1,0 +1,61 @@
+[
+ {
+  "key": "bhoomi_pujan",
+  "title": "Bhoomi pujan & digging",
+  "titleHi": "भूमि पूजन व खुदाई",
+  "summary": "Worship the land and start digging on a day the earth is “awake”.",
+  "summaryHi": "भूमि पूजन करें और उस दिन खुदाई शुरू करें जब भूमि “जाग्रत” हो।",
+  "tips": [
+   "Begin digging in the north-east corner after the puja.",
+   "Do the puja in the morning and avoid Rahu Kaal."
+  ],
+  "tipsHi": [
+   "पूजा के बाद ईशान कोण से खुदाई शुरू करें।",
+   "पूजा सुबह करें और राहु काल से बचें।"
+  ],
+  "source": {
+   "book": "Saral Vastu Shastra (Hindi)",
+   "pages": "88–91"
+  }
+ },
+ {
+  "key": "foundation",
+  "title": "Foundation (shilanyas)",
+  "titleHi": "नींव (शिलान्यास)",
+  "summary": "Lay the foundation stone on Wednesday, Thursday or Friday under a steady nakshatra.",
+  "summaryHi": "बुध, गुरु या शुक्रवार को स्थिर नक्षत्र में नींव का पत्थर रखें।",
+  "tips": [
+   "A fixed or dual ascendant with Jupiter, Venus, Sun and Moon strong is ideal — ask a priest to fix the exact lagna.",
+   "Lay the first stone in the north-east (or south-west, as your tradition prefers)."
+  ],
+  "tipsHi": [
+   "स्थिर या द्विस्वभाव लग्न व बलवान गुरु, शुक्र, सूर्य व चंद्र उत्तम हैं — सटीक लग्न किसी पंडित से निकलवाएं।",
+   "पहला पत्थर ईशान (या परंपरा अनुसार नैऋत्य) में रखें।"
+  ],
+  "source": {
+   "book": "Saral Vastu Shastra (Hindi)",
+   "pages": "91–93"
+  }
+ },
+ {
+  "key": "griha_pravesh",
+  "title": "Griha pravesh",
+  "titleHi": "गृह प्रवेश",
+  "summary": "Move into the new home in a favourable month and nakshatra.",
+  "summaryHi": "शुभ मास व नक्षत्र में नए घर में प्रवेश करें।",
+  "tips": [
+   "Enter with a full water kalash, flowers, a lamp and durva grass.",
+   "Vedic chanting and the sound of the conch at the door are auspicious.",
+   "Do a Vastu shanti puja before living in the house."
+  ],
+  "tipsHi": [
+   "जल पूर्ण कलश, पुष्प, दीप व दूर्वा लेकर प्रवेश करें।",
+   "द्वार पर वेद पाठ व शंख ध्वनि शुभ है।",
+   "रहने से पहले वास्तु शांति पूजा करें।"
+  ],
+  "source": {
+   "book": "Saral Vastu Shastra (Hindi)",
+   "pages": "94–96"
+  }
+ }
+]

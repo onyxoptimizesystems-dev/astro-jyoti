@@ -1,0 +1,85 @@
+{
+  "numberMax": 108,
+  "ashtamangalaMax": 8,
+  "letterGroups": [
+    {
+      "label": "Vowels (a, i, u, e, o)",
+      "letters": [
+        "अ",
+        "आ",
+        "इ",
+        "ई",
+        "उ",
+        "ऊ",
+        "ऋ",
+        "ए",
+        "ऐ",
+        "ओ",
+        "औ"
+      ]
+    },
+    {
+      "label": "k, kh, g, gh",
+      "letters": [
+        "क",
+        "ख",
+        "ग",
+        "घ",
+        "ङ"
+      ]
+    },
+    {
+      "label": "ch, chh, j, jh",
+      "letters": [
+        "च",
+        "छ",
+        "ज",
+        "झ",
+        "ञ"
+      ]
+    },
+    {
+      "label": "Hard t, th, d, dh, n",
+      "letters": [
+        "ट",
+        "ठ",
+        "ड",
+        "ढ",
+        "ण"
+      ]
+    },
+    {
+      "label": "Soft t, th, d, dh, n",
+      "letters": [
+        "त",
+        "थ",
+        "द",
+        "ध",
+        "न"
+      ]
+    },
+    {
+      "label": "p, ph/f, b, bh, m",
+      "letters": [
+        "प",
+        "फ",
+        "ब",
+        "भ",
+        "म"
+      ]
+    },
+    {
+      "label": "y, r, l, v, sh, s, h",
+      "letters": [
+        "य",
+        "र",
+        "ल",
+        "व",
+        "श",
+        "ष",
+        "स",
+        "ह"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4425 @@
+{
+ "profileId": "bp_self",
+ "name": "Aarav Sharma",
+ "lagnaSign": "Simha",
+ "moonSign": "Dhanu",
+ "nakshatra": "Mula",
+ "ayanamsa": 23.781965,
+ "planets": [
+  {
+   "code": "As",
+   "name": "Ascendant",
+   "longitude": 128.236685,
+   "signNumber": 5,
+   "sign": "Simha",
+   "house": 1,
+   "degree": "08°14′12″",
+   "nakshatra": "Magha",
+   "nakshatraPada": 3,
+   "nakshatraLord": "Ketu",
+   "navamsaSign": 3,
+   "retrograde": false,
+   "combust": false,
+   "vargottama": false,
+   "dignity": "neutral"
+  },
+  {
+   "code": "Su",
+   "name": "Sun",
+   "longitude": 120.137096,
+   "signNumber": 5,
+   "sign": "Simha",
+   "house": 1,
+   "degree": "00°08′14″",
+   "nakshatra": "Magha",
+   "nakshatraPada": 1,
+   "nakshatraLord": "Ketu",
+   "navamsaSign": 1,
+   "retrograde": false,
+   "combust": false,
+   "vargottama": false,
+   "dignity": "own"
+  },
+  {
+   "code": "Mo",
+   "name": "Moon",
+   "longitude": 246.717837,
+   "signNumber": 9,
+   "sign": "Dhanu",
+   "house": 5,
+   "degree": "06°43′04″",
+   "nakshatra": "Mula",
+   "nakshatraPada": 3,
+   "nakshatraLord": "Ketu",
+   "navamsaSign": 3,
+   "retrograde": false,
+   "combust": false,
+   "vargottama": false,
+   "dignity": "neutral"
+  },
+  {
+   "code": "Ma",
+   "name": "Mars",
+   "longitude": 66.375433,
+   "signNumber": 3,
+   "sign": "Mithuna",
+   "house": 11,
+   "degree": "06°22′32″",
+   "nakshatra": "Mrigashira",
+   "nakshatraPada": 4,
+   "nakshatraLord": "Mars",
+   "navamsaSign": 8,
+   "retrograde": false,
+   "combust": false,
+   "vargottama": false,
+   "dignity": "enemy"
+  },
+  {
+   "code": "Me",
+   "name": "Mercury",
+   "longitude": 124.299939,
+   "signNumber": 5,
+   "sign": "Simha",
+   "house": 1,
+   "degree": "04°18′00″",
+   "nakshatra": "Magha",
+   "nakshatraPada": 2,
+   "nakshatraLord": "Ketu",
+   "navamsaSign": 2,
+   "retrograde": false,
+   "combust": true,
+   "vargottama": false,
+   "dignity": "friendly"
+  },
+  {
+   "code": "Ju",
+   "name": "Jupiter",
+   "longitude": 193.955478,
+   "signNumber": 7,
+   "sign": "Tula",
+   "house": 3,
+   "degree": "13°57′20″",
+   "nakshatra": "Swati",
+   "nakshatraPada": 3,
+   "nakshatraLord": "Rahu",
+   "navamsaSign": 11,
+   "retrograde": false,
+   "combust": false,
+   "vargottama": false,
+   "dignity": "enemy"
+  },
+  {
+   "code": "Ve",
+   "name": "Venus",
+   "longitude": 165.961432,
+   "signNumber": 6,
+   "sign": "Kanya",
+   "house": 2,
+   "degree": "15°57′41″",
+   "nakshatra": "Hasta",
+   "nakshatraPada": 2,
+   "nakshatraLord": "Moon",
+   "navamsaSign": 2,
+   "retrograde": false,
+   "combust": false,
+   "vargottama": false,
+   "dignity": "debilitated"
+  },
+  {
+   "code": "Sa",
+   "name": "Saturn",
+   "longitude": 316.391154,
+   "signNumber": 11,
+   "sign": "Kumbha",
+   "house": 7,
+   "degree": "16°23′28″",
+   "nakshatra": "Shatabhisha",
+   "nakshatraPada": 3,
+   "nakshatraLord": "Rahu",
+   "navamsaSign": 11,
+   "retrograde": true,
+   "combust": false,
+   "vargottama": true,
+   "dignity": "own"
+  },
+  {
+   "code": "Ra",
+   "name": "Rahu",
+   "longitude": 205.234733,
+   "signNumber": 7,
+   "sign": "Tula",
+   "house": 3,
+   "degree": "25°14′05″",
+   "nakshatra": "Vishakha",
+   "nakshatraPada": 2,
+   "nakshatraLord": "Jupiter",
+   "navamsaSign": 2,
+   "retrograde": true,
+   "combust": false,
+   "vargottama": false,
+   "dignity": "neutral"
+  },
+  {
+   "code": "Ke",
+   "name": "Ketu",
+   "longitude": 25.234733,
+   "signNumber": 1,
+   "sign": "Mesha",
+   "house": 9,
+   "degree": "25°14′05″",
+   "nakshatra": "Bharani",
+   "nakshatraPada": 4,
+   "nakshatraLord": "Venus",
+   "navamsaSign": 8,
+   "retrograde": true,
+   "combust": false,
+   "vargottama": false,
+   "dignity": "neutral"
+  }
+ ],
+ "charts": {
+  "lagna": {
+   "ascSign": 5,
+   "ascSignName": "Simha",
+   "houseSigns": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 5,
+     "retrograde": false,
+     "house": 1
+    },
+    {
+     "code": "Mo",
+     "sign": 9,
+     "retrograde": false,
+     "house": 5
+    },
+    {
+     "code": "Ma",
+     "sign": 3,
+     "retrograde": false,
+     "house": 11
+    },
+    {
+     "code": "Me",
+     "sign": 5,
+     "retrograde": false,
+     "house": 1
+    },
+    {
+     "code": "Ju",
+     "sign": 7,
+     "retrograde": false,
+     "house": 3
+    },
+    {
+     "code": "Ve",
+     "sign": 6,
+     "retrograde": false,
+     "house": 2
+    },
+    {
+     "code": "Sa",
+     "sign": 11,
+     "retrograde": true,
+     "house": 7
+    },
+    {
+     "code": "Ra",
+     "sign": 7,
+     "retrograde": true,
+     "house": 3
+    },
+    {
+     "code": "Ke",
+     "sign": 1,
+     "retrograde": true,
+     "house": 9
+    }
+   ]
+  },
+  "moon": {
+   "ascSign": 9,
+   "ascSignName": "Dhanu",
+   "houseSigns": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 5,
+     "retrograde": false,
+     "house": 9
+    },
+    {
+     "code": "Mo",
+     "sign": 9,
+     "retrograde": false,
+     "house": 1
+    },
+    {
+     "code": "Ma",
+     "sign": 3,
+     "retrograde": false,
+     "house": 7
+    },
+    {
+     "code": "Me",
+     "sign": 5,
+     "retrograde": false,
+     "house": 9
+    },
+    {
+     "code": "Ju",
+     "sign": 7,
+     "retrograde": false,
+     "house": 11
+    },
+    {
+     "code": "Ve",
+     "sign": 6,
+     "retrograde": false,
+     "house": 10
+    },
+    {
+     "code": "Sa",
+     "sign": 11,
+     "retrograde": true,
+     "house": 3
+    },
+    {
+     "code": "Ra",
+     "sign": 7,
+     "retrograde": true,
+     "house": 11
+    },
+    {
+     "code": "Ke",
+     "sign": 1,
+     "retrograde": true,
+     "house": 5
+    }
+   ]
+  },
+  "navamsa": {
+   "ascSign": 3,
+   "ascSignName": "Mithuna",
+   "houseSigns": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 1,
+     "retrograde": false,
+     "house": 11
+    },
+    {
+     "code": "Mo",
+     "sign": 3,
+     "retrograde": false,
+     "house": 1
+    },
+    {
+     "code": "Ma",
+     "sign": 8,
+     "retrograde": false,
+     "house": 6
+    },
+    {
+     "code": "Me",
+     "sign": 2,
+     "retrograde": false,
+     "house": 12
+    },
+    {
+     "code": "Ju",
+     "sign": 11,
+     "retrograde": false,
+     "house": 9
+    },
+    {
+     "code": "Ve",
+     "sign": 2,
+     "retrograde": false,
+     "house": 12
+    },
+    {
+     "code": "Sa",
+     "sign": 11,
+     "retrograde": true,
+     "house": 9
+    },
+    {
+     "code": "Ra",
+     "sign": 2,
+     "retrograde": true,
+     "house": 12
+    },
+    {
+     "code": "Ke",
+     "sign": 8,
+     "retrograde": true,
+     "house": 6
+    }
+   ]
+  },
+  "lalKitab": {
+   "ascSign": 1,
+   "ascSignName": "Mesha",
+   "houseSigns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 5,
+     "retrograde": false,
+     "house": 5
+    },
+    {
+     "code": "Mo",
+     "sign": 9,
+     "retrograde": false,
+     "house": 9
+    },
+    {
+     "code": "Ma",
+     "sign": 3,
+     "retrograde": false,
+     "house": 3
+    },
+    {
+     "code": "Me",
+     "sign": 5,
+     "retrograde": false,
+     "house": 5
+    },
+    {
+     "code": "Ju",
+     "sign": 7,
+     "retrograde": false,
+     "house": 7
+    },
+    {
+     "code": "Ve",
+     "sign": 6,
+     "retrograde": false,
+     "house": 6
+    },
+    {
+     "code": "Sa",
+     "sign": 11,
+     "retrograde": true,
+     "house": 11
+    },
+    {
+     "code": "Ra",
+     "sign": 7,
+     "retrograde": true,
+     "house": 7
+    },
+    {
+     "code": "Ke",
+     "sign": 1,
+     "retrograde": true,
+     "house": 1
+    }
+   ]
+  }
+ },
+ "panchang": {
+  "weekday": "Wednesday",
+  "vara": "Budhavara",
+  "tithiNumber": 11,
+  "paksha": "Shukla",
+  "tithi": "Shukla Ekadashi",
+  "nakshatra": "Mula",
+  "nakshatraPada": 3,
+  "yoga": "Vishkumbha",
+  "karana": "Vishti (Bhadra)",
+  "sunrise": "05:59",
+  "sunset": "19:02",
+  "amantaMonth": "Shravana",
+  "purnimantaMonth": "Shravana",
+  "vikramSamvat": 2051,
+  "shakaSamvat": 1916
+ },
+ "avakhada": {
+  "varna": "Kshatriya",
+  "vashya": "Manava",
+  "yoni": "Shwan (dog)",
+  "gana": "Rakshasa",
+  "nadi": "Adi",
+  "sign": "Dhanu",
+  "signLord": "Jupiter",
+  "nakshatra": "Mula",
+  "nakshatraLord": "Ketu",
+  "charan": 3,
+  "tithi": "Shukla Ekadashi",
+  "yoga": "Vishkumbha",
+  "karana": "Vishti (Bhadra)",
+  "yunja": "Antya",
+  "tatva": "Agni (fire)",
+  "nameAlphabet": "Bha",
+  "paya": "Rajat (silver)"
+ },
+ "ghatak": {
+  "month": "Shravana",
+  "tithi": "Bhadra (2, 7, 12)",
+  "day": "Friday",
+  "nakshatra": "Bharani",
+  "yoga": "Vajra",
+  "karana": "Taitila",
+  "prahar": 1,
+  "moonSign": "Meena"
+ },
+ "friendship": {
+  "grahas": [
+   "Su",
+   "Mo",
+   "Ma",
+   "Me",
+   "Ju",
+   "Ve",
+   "Sa"
+  ],
+  "natural": [
+   [
+    null,
+    "friend",
+    "friend",
+    "neutral",
+    "friend",
+    "enemy",
+    "enemy"
+   ],
+   [
+    "friend",
+    null,
+    "neutral",
+    "friend",
+    "neutral",
+    "neutral",
+    "neutral"
+   ],
+   [
+    "friend",
+    "friend",
+    null,
+    "enemy",
+    "friend",
+    "neutral",
+    "neutral"
+   ],
+   [
+    "friend",
+    "enemy",
+    "neutral",
+    null,
+    "neutral",
+    "friend",
+    "neutral"
+   ],
+   [
+    "friend",
+    "friend",
+    "friend",
+    "enemy",
+    null,
+    "enemy",
+    "neutral"
+   ],
+   [
+    "enemy",
+    "enemy",
+    "neutral",
+    "friend",
+    "neutral",
+    null,
+    "friend"
+   ],
+   [
+    "enemy",
+    "enemy",
+    "enemy",
+    "friend",
+    "neutral",
+    "friend",
+    null
+   ]
+  ],
+  "temporary": [
+   [
+    null,
+    "enemy",
+    "friend",
+    "enemy",
+    "friend",
+    "friend",
+    "enemy"
+   ],
+   [
+    "enemy",
+    null,
+    "enemy",
+    "enemy",
+    "friend",
+    "friend",
+    "friend"
+   ],
+   [
+    "friend",
+    "enemy",
+    null,
+    "friend",
+    "enemy",
+    "friend",
+    "enemy"
+   ],
+   [
+    "enemy",
+    "enemy",
+    "friend",
+    null,
+    "friend",
+    "friend",
+    "enemy"
+   ],
+   [
+    "friend",
+    "friend",
+    "enemy",
+    "friend",
+    null,
+    "friend",
+    "enemy"
+   ],
+   [
+    "friend",
+    "friend",
+    "friend",
+    "friend",
+    "friend",
+    null,
+    "enemy"
+   ],
+   [
+    "enemy",
+    "friend",
+    "enemy",
+    "enemy",
+    "enemy",
+    "enemy",
+    null
+   ]
+  ],
+  "compound": [
+   [
+    null,
+    "neutral",
+    "great-friend",
+    "enemy",
+    "great-friend",
+    "neutral",
+    "great-enemy"
+   ],
+   [
+    "neutral",
+    null,
+    "enemy",
+    "neutral",
+    "friend",
+    "friend",
+    "friend"
+   ],
+   [
+    "great-friend",
+    "neutral",
+    null,
+    "neutral",
+    "neutral",
+    "friend",
+    "enemy"
+   ],
+   [
+    "neutral",
+    "great-enemy",
+    "friend",
+    null,
+    "friend",
+    "great-friend",
+    "enemy"
+   ],
+   [
+    "great-friend",
+    "great-friend",
+    "neutral",
+    "neutral",
+    null,
+    "neutral",
+    "enemy"
+   ],
+   [
+    "neutral",
+    "neutral",
+    "friend",
+    "great-friend",
+    "friend",
+    null,
+    "neutral"
+   ],
+   [
+    "great-enemy",
+    "neutral",
+    "great-enemy",
+    "neutral",
+    "enemy",
+    "neutral",
+    null
+   ]
+  ]
+ },
+ "bhavas": [
+  {
+   "house": 1,
+   "start": {
+    "longitude": 113.0057,
+    "sign": "Karka",
+    "degree": "23°00′20″"
+   },
+   "middle": {
+    "longitude": 128.2367,
+    "sign": "Simha",
+    "degree": "08°14′12″"
+   },
+   "end": {
+    "longitude": 143.0057,
+    "sign": "Simha",
+    "degree": "23°00′20″"
+   }
+  },
+  {
+   "house": 2,
+   "start": {
+    "longitude": 143.0057,
+    "sign": "Simha",
+    "degree": "23°00′20″"
+   },
+   "middle": {
+    "longitude": 157.7747,
+    "sign": "Kanya",
+    "degree": "07°46′29″"
+   },
+   "end": {
+    "longitude": 172.5437,
+    "sign": "Kanya",
+    "degree": "22°32′37″"
+   }
+  },
+  {
+   "house": 3,
+   "start": {
+    "longitude": 172.5437,
+    "sign": "Kanya",
+    "degree": "22°32′37″"
+   },
+   "middle": {
+    "longitude": 187.3127,
+    "sign": "Tula",
+    "degree": "07°18′46″"
+   },
+   "end": {
+    "longitude": 202.0817,
+    "sign": "Tula",
+    "degree": "22°04′54″"
+   }
+  },
+  {
+   "house": 4,
+   "start": {
+    "longitude": 202.0817,
+    "sign": "Tula",
+    "degree": "22°04′54″"
+   },
+   "middle": {
+    "longitude": 216.8507,
+    "sign": "Vrishchika",
+    "degree": "06°51′02″"
+   },
+   "end": {
+    "longitude": 232.0817,
+    "sign": "Vrishchika",
+    "degree": "22°04′54″"
+   }
+  },
+  {
+   "house": 5,
+   "start": {
+    "longitude": 232.0817,
+    "sign": "Vrishchika",
+    "degree": "22°04′54″"
+   },
+   "middle": {
+    "longitude": 247.3127,
+    "sign": "Dhanu",
+    "degree": "07°18′46″"
+   },
+   "end": {
+    "longitude": 262.5437,
+    "sign": "Dhanu",
+    "degree": "22°32′37″"
+   }
+  },
+  {
+   "house": 6,
+   "start": {
+    "longitude": 262.5437,
+    "sign": "Dhanu",
+    "degree": "22°32′37″"
+   },
+   "middle": {
+    "longitude": 277.7747,
+    "sign": "Makara",
+    "degree": "07°46′29″"
+   },
+   "end": {
+    "longitude": 293.0057,
+    "sign": "Makara",
+    "degree": "23°00′20″"
+   }
+  },
+  {
+   "house": 7,
+   "start": {
+    "longitude": 293.0057,
+    "sign": "Makara",
+    "degree": "23°00′20″"
+   },
+   "middle": {
+    "longitude": 308.2367,
+    "sign": "Kumbha",
+    "degree": "08°14′12″"
+   },
+   "end": {
+    "longitude": 323.0057,
+    "sign": "Kumbha",
+    "degree": "23°00′20″"
+   }
+  },
+  {
+   "house": 8,
+   "start": {
+    "longitude": 323.0057,
+    "sign": "Kumbha",
+    "degree": "23°00′20″"
+   },
+   "middle": {
+    "longitude": 337.7747,
+    "sign": "Meena",
+    "degree": "07°46′29″"
+   },
+   "end": {
+    "longitude": 352.5437,
+    "sign": "Meena",
+    "degree": "22°32′37″"
+   }
+  },
+  {
+   "house": 9,
+   "start": {
+    "longitude": 352.5437,
+    "sign": "Meena",
+    "degree": "22°32′37″"
+   },
+   "middle": {
+    "longitude": 7.3127,
+    "sign": "Mesha",
+    "degree": "07°18′46″"
+   },
+   "end": {
+    "longitude": 22.0817,
+    "sign": "Mesha",
+    "degree": "22°04′54″"
+   }
+  },
+  {
+   "house": 10,
+   "start": {
+    "longitude": 22.0817,
+    "sign": "Mesha",
+    "degree": "22°04′54″"
+   },
+   "middle": {
+    "longitude": 36.8507,
+    "sign": "Vrishabha",
+    "degree": "06°51′02″"
+   },
+   "end": {
+    "longitude": 52.0817,
+    "sign": "Vrishabha",
+    "degree": "22°04′54″"
+   }
+  },
+  {
+   "house": 11,
+   "start": {
+    "longitude": 52.0817,
+    "sign": "Vrishabha",
+    "degree": "22°04′54″"
+   },
+   "middle": {
+    "longitude": 67.3127,
+    "sign": "Mithuna",
+    "degree": "07°18′46″"
+   },
+   "end": {
+    "longitude": 82.5437,
+    "sign": "Mithuna",
+    "degree": "22°32′37″"
+   }
+  },
+  {
+   "house": 12,
+   "start": {
+    "longitude": 82.5437,
+    "sign": "Mithuna",
+    "degree": "22°32′37″"
+   },
+   "middle": {
+    "longitude": 97.7747,
+    "sign": "Karka",
+    "degree": "07°46′29″"
+   },
+   "end": {
+    "longitude": 113.0057,
+    "sign": "Karka",
+    "degree": "23°00′20″"
+   }
+  }
+ ],
+ "chalit": {
+  "ascSign": 5,
+  "ascSignName": "Simha",
+  "houseSigns": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "placements": [
+   {
+    "code": "Su",
+    "sign": 5,
+    "house": 1,
+    "retrograde": false
+   },
+   {
+    "code": "Mo",
+    "sign": 9,
+    "house": 5,
+    "retrograde": false
+   },
+   {
+    "code": "Ma",
+    "sign": 3,
+    "house": 11,
+    "retrograde": false
+   },
+   {
+    "code": "Me",
+    "sign": 5,
+    "house": 1,
+    "retrograde": false
+   },
+   {
+    "code": "Ju",
+    "sign": 7,
+    "house": 3,
+    "retrograde": false
+   },
+   {
+    "code": "Ve",
+    "sign": 6,
+    "house": 2,
+    "retrograde": false
+   },
+   {
+    "code": "Sa",
+    "sign": 11,
+    "house": 7,
+    "retrograde": true
+   },
+   {
+    "code": "Ra",
+    "sign": 7,
+    "house": 4,
+    "retrograde": true
+   },
+   {
+    "code": "Ke",
+    "sign": 1,
+    "house": 10,
+    "retrograde": true
+   }
+  ]
+ },
+ "vargas": [
+  {
+   "code": "D1",
+   "name": "Rashi",
+   "signifies": "Body and the whole life",
+   "chart": {
+    "ascSign": 5,
+    "ascSignName": "Simha",
+    "houseSigns": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Mo",
+      "sign": 9,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Ma",
+      "sign": 3,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Me",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Ju",
+      "sign": 7,
+      "retrograde": false,
+      "house": 3
+     },
+     {
+      "code": "Ve",
+      "sign": 6,
+      "retrograde": false,
+      "house": 2
+     },
+     {
+      "code": "Sa",
+      "sign": 11,
+      "retrograde": true,
+      "house": 7
+     },
+     {
+      "code": "Ra",
+      "sign": 7,
+      "retrograde": true,
+      "house": 3
+     },
+     {
+      "code": "Ke",
+      "sign": 1,
+      "retrograde": true,
+      "house": 9
+     }
+    ]
+   }
+  },
+  {
+   "code": "D2",
+   "name": "Hora",
+   "signifies": "Wealth",
+   "chart": {
+    "ascSign": 5,
+    "ascSignName": "Simha",
+    "houseSigns": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Mo",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Ma",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Me",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Ju",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Ve",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Sa",
+      "sign": 4,
+      "retrograde": true,
+      "house": 12
+     },
+     {
+      "code": "Ra",
+      "sign": 4,
+      "retrograde": true,
+      "house": 12
+     },
+     {
+      "code": "Ke",
+      "sign": 4,
+      "retrograde": true,
+      "house": 12
+     }
+    ]
+   }
+  },
+  {
+   "code": "D3",
+   "name": "Drekkana",
+   "signifies": "Siblings and courage",
+   "chart": {
+    "ascSign": 5,
+    "ascSignName": "Simha",
+    "houseSigns": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Mo",
+      "sign": 9,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Ma",
+      "sign": 3,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Me",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Ju",
+      "sign": 11,
+      "retrograde": false,
+      "house": 7
+     },
+     {
+      "code": "Ve",
+      "sign": 10,
+      "retrograde": false,
+      "house": 6
+     },
+     {
+      "code": "Sa",
+      "sign": 3,
+      "retrograde": true,
+      "house": 11
+     },
+     {
+      "code": "Ra",
+      "sign": 3,
+      "retrograde": true,
+      "house": 11
+     },
+     {
+      "code": "Ke",
+      "sign": 9,
+      "retrograde": true,
+      "house": 5
+     }
+    ]
+   }
+  },
+  {
+   "code": "D4",
+   "name": "Chaturthamsa",
+   "signifies": "Home, property and fortune",
+   "chart": {
+    "ascSign": 8,
+    "ascSignName": "Vrishchika",
+    "houseSigns": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 10
+     },
+     {
+      "code": "Mo",
+      "sign": 9,
+      "retrograde": false,
+      "house": 2
+     },
+     {
+      "code": "Ma",
+      "sign": 3,
+      "retrograde": false,
+      "house": 8
+     },
+     {
+      "code": "Me",
+      "sign": 5,
+      "retrograde": false,
+      "house": 10
+     },
+     {
+      "code": "Ju",
+      "sign": 10,
+      "retrograde": false,
+      "house": 3
+     },
+     {
+      "code": "Ve",
+      "sign": 12,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Sa",
+      "sign": 5,
+      "retrograde": true,
+      "house": 10
+     },
+     {
+      "code": "Ra",
+      "sign": 4,
+      "retrograde": true,
+      "house": 9
+     },
+     {
+      "code": "Ke",
+      "sign": 10,
+      "retrograde": true,
+      "house": 3
+     }
+    ]
+   }
+  },
+  {
+   "code": "D7",
+   "name": "Saptamsa",
+   "signifies": "Children",
+   "chart": {
+    "ascSign": 6,
+    "ascSignName": "Kanya",
+    "houseSigns": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 12
+     },
+     {
+      "code": "Mo",
+      "sign": 10,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Ma",
+      "sign": 4,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Me",
+      "sign": 6,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Ju",
+      "sign": 10,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Ve",
+      "sign": 3,
+      "retrograde": false,
+      "house": 10
+     },
+     {
+      "code": "Sa",
+      "sign": 2,
+      "retrograde": true,
+      "house": 9
+     },
+     {
+      "code": "Ra",
+      "sign": 12,
+      "retrograde": true,
+      "house": 7
+     },
+     {
+      "code": "Ke",
+      "sign": 6,
+      "retrograde": true,
+      "house": 1
+     }
+    ]
+   }
+  },
+  {
+   "code": "D9",
+   "name": "Navamsa",
+   "signifies": "Spouse, dharma and inner strength",
+   "chart": {
+    "ascSign": 3,
+    "ascSignName": "Mithuna",
+    "houseSigns": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 1,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Mo",
+      "sign": 3,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Ma",
+      "sign": 8,
+      "retrograde": false,
+      "house": 6
+     },
+     {
+      "code": "Me",
+      "sign": 2,
+      "retrograde": false,
+      "house": 12
+     },
+     {
+      "code": "Ju",
+      "sign": 11,
+      "retrograde": false,
+      "house": 9
+     },
+     {
+      "code": "Ve",
+      "sign": 2,
+      "retrograde": false,
+      "house": 12
+     },
+     {
+      "code": "Sa",
+      "sign": 11,
+      "retrograde": true,
+      "house": 9
+     },
+     {
+      "code": "Ra",
+      "sign": 2,
+      "retrograde": true,
+      "house": 12
+     },
+     {
+      "code": "Ke",
+      "sign": 8,
+      "retrograde": true,
+      "house": 6
+     }
+    ]
+   }
+  },
+  {
+   "code": "D10",
+   "name": "Dasamsa",
+   "signifies": "Career and status",
+   "chart": {
+    "ascSign": 7,
+    "ascSignName": "Tula",
+    "houseSigns": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Mo",
+      "sign": 11,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Ma",
+      "sign": 5,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Me",
+      "sign": 6,
+      "retrograde": false,
+      "house": 12
+     },
+     {
+      "code": "Ju",
+      "sign": 11,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Ve",
+      "sign": 7,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Sa",
+      "sign": 4,
+      "retrograde": true,
+      "house": 10
+     },
+     {
+      "code": "Ra",
+      "sign": 3,
+      "retrograde": true,
+      "house": 9
+     },
+     {
+      "code": "Ke",
+      "sign": 9,
+      "retrograde": true,
+      "house": 3
+     }
+    ]
+   }
+  },
+  {
+   "code": "D12",
+   "name": "Dwadasamsa",
+   "signifies": "Parents",
+   "chart": {
+    "ascSign": 8,
+    "ascSignName": "Vrishchika",
+    "houseSigns": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 10
+     },
+     {
+      "code": "Mo",
+      "sign": 11,
+      "retrograde": false,
+      "house": 4
+     },
+     {
+      "code": "Ma",
+      "sign": 5,
+      "retrograde": false,
+      "house": 10
+     },
+     {
+      "code": "Me",
+      "sign": 6,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Ju",
+      "sign": 12,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Ve",
+      "sign": 12,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Sa",
+      "sign": 5,
+      "retrograde": true,
+      "house": 10
+     },
+     {
+      "code": "Ra",
+      "sign": 5,
+      "retrograde": true,
+      "house": 10
+     },
+     {
+      "code": "Ke",
+      "sign": 11,
+      "retrograde": true,
+      "house": 4
+     }
+    ]
+   }
+  },
+  {
+   "code": "D16",
+   "name": "Shodasamsa",
+   "signifies": "Vehicles and comforts",
+   "chart": {
+    "ascSign": 9,
+    "ascSignName": "Dhanu",
+    "houseSigns": [
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 9
+     },
+     {
+      "code": "Mo",
+      "sign": 12,
+      "retrograde": false,
+      "house": 4
+     },
+     {
+      "code": "Ma",
+      "sign": 12,
+      "retrograde": false,
+      "house": 4
+     },
+     {
+      "code": "Me",
+      "sign": 7,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Ju",
+      "sign": 8,
+      "retrograde": false,
+      "house": 12
+     },
+     {
+      "code": "Ve",
+      "sign": 5,
+      "retrograde": false,
+      "house": 9
+     },
+     {
+      "code": "Sa",
+      "sign": 1,
+      "retrograde": true,
+      "house": 5
+     },
+     {
+      "code": "Ra",
+      "sign": 2,
+      "retrograde": true,
+      "house": 6
+     },
+     {
+      "code": "Ke",
+      "sign": 2,
+      "retrograde": true,
+      "house": 6
+     }
+    ]
+   }
+  },
+  {
+   "code": "D20",
+   "name": "Vimsamsa",
+   "signifies": "Spiritual practice",
+   "chart": {
+    "ascSign": 2,
+    "ascSignName": "Vrishabha",
+    "houseSigns": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 9,
+      "retrograde": false,
+      "house": 8
+     },
+     {
+      "code": "Mo",
+      "sign": 9,
+      "retrograde": false,
+      "house": 8
+     },
+     {
+      "code": "Ma",
+      "sign": 9,
+      "retrograde": false,
+      "house": 8
+     },
+     {
+      "code": "Me",
+      "sign": 11,
+      "retrograde": false,
+      "house": 10
+     },
+     {
+      "code": "Ju",
+      "sign": 10,
+      "retrograde": false,
+      "house": 9
+     },
+     {
+      "code": "Ve",
+      "sign": 3,
+      "retrograde": false,
+      "house": 2
+     },
+     {
+      "code": "Sa",
+      "sign": 7,
+      "retrograde": true,
+      "house": 6
+     },
+     {
+      "code": "Ra",
+      "sign": 5,
+      "retrograde": true,
+      "house": 4
+     },
+     {
+      "code": "Ke",
+      "sign": 5,
+      "retrograde": true,
+      "house": 4
+     }
+    ]
+   }
+  },
+  {
+   "code": "D24",
+   "name": "Chaturvimsamsa",
+   "signifies": "Learning and education",
+   "chart": {
+    "ascSign": 11,
+    "ascSignName": "Kumbha",
+    "houseSigns": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 7
+     },
+     {
+      "code": "Mo",
+      "sign": 10,
+      "retrograde": false,
+      "house": 12
+     },
+     {
+      "code": "Ma",
+      "sign": 10,
+      "retrograde": false,
+      "house": 12
+     },
+     {
+      "code": "Me",
+      "sign": 8,
+      "retrograde": false,
+      "house": 10
+     },
+     {
+      "code": "Ju",
+      "sign": 4,
+      "retrograde": false,
+      "house": 6
+     },
+     {
+      "code": "Ve",
+      "sign": 4,
+      "retrograde": false,
+      "house": 6
+     },
+     {
+      "code": "Sa",
+      "sign": 6,
+      "retrograde": true,
+      "house": 8
+     },
+     {
+      "code": "Ra",
+      "sign": 1,
+      "retrograde": true,
+      "house": 3
+     },
+     {
+      "code": "Ke",
+      "sign": 1,
+      "retrograde": true,
+      "house": 3
+     }
+    ]
+   }
+  },
+  {
+   "code": "D27",
+   "name": "Bhamsa",
+   "signifies": "Strengths and weaknesses",
+   "chart": {
+    "ascSign": 8,
+    "ascSignName": "Vrishchika",
+    "houseSigns": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 1,
+      "retrograde": false,
+      "house": 6
+     },
+     {
+      "code": "Mo",
+      "sign": 7,
+      "retrograde": false,
+      "house": 12
+     },
+     {
+      "code": "Ma",
+      "sign": 12,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Me",
+      "sign": 4,
+      "retrograde": false,
+      "house": 9
+     },
+     {
+      "code": "Ju",
+      "sign": 7,
+      "retrograde": false,
+      "house": 12
+     },
+     {
+      "code": "Ve",
+      "sign": 6,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Sa",
+      "sign": 9,
+      "retrograde": true,
+      "house": 2
+     },
+     {
+      "code": "Ra",
+      "sign": 5,
+      "retrograde": true,
+      "house": 10
+     },
+     {
+      "code": "Ke",
+      "sign": 11,
+      "retrograde": true,
+      "house": 4
+     }
+    ]
+   }
+  },
+  {
+   "code": "D30",
+   "name": "Trimsamsa",
+   "signifies": "Misfortunes and health troubles",
+   "chart": {
+    "ascSign": 11,
+    "ascSignName": "Kumbha",
+    "houseSigns": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 1,
+      "retrograde": false,
+      "house": 3
+     },
+     {
+      "code": "Mo",
+      "sign": 11,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Ma",
+      "sign": 11,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Me",
+      "sign": 1,
+      "retrograde": false,
+      "house": 3
+     },
+     {
+      "code": "Ju",
+      "sign": 9,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Ve",
+      "sign": 12,
+      "retrograde": false,
+      "house": 2
+     },
+     {
+      "code": "Sa",
+      "sign": 9,
+      "retrograde": true,
+      "house": 11
+     },
+     {
+      "code": "Ra",
+      "sign": 7,
+      "retrograde": true,
+      "house": 9
+     },
+     {
+      "code": "Ke",
+      "sign": 7,
+      "retrograde": true,
+      "house": 9
+     }
+    ]
+   }
+  },
+  {
+   "code": "D40",
+   "name": "Khavedamsa",
+   "signifies": "Maternal legacy and auspicious effects",
+   "chart": {
+    "ascSign": 11,
+    "ascSignName": "Kumbha",
+    "houseSigns": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 1,
+      "retrograde": false,
+      "house": 3
+     },
+     {
+      "code": "Mo",
+      "sign": 9,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Ma",
+      "sign": 9,
+      "retrograde": false,
+      "house": 11
+     },
+     {
+      "code": "Me",
+      "sign": 6,
+      "retrograde": false,
+      "house": 8
+     },
+     {
+      "code": "Ju",
+      "sign": 7,
+      "retrograde": false,
+      "house": 9
+     },
+     {
+      "code": "Ve",
+      "sign": 4,
+      "retrograde": false,
+      "house": 6
+     },
+     {
+      "code": "Sa",
+      "sign": 10,
+      "retrograde": true,
+      "house": 12
+     },
+     {
+      "code": "Ra",
+      "sign": 10,
+      "retrograde": true,
+      "house": 12
+     },
+     {
+      "code": "Ke",
+      "sign": 10,
+      "retrograde": true,
+      "house": 12
+     }
+    ]
+   }
+  },
+  {
+   "code": "D45",
+   "name": "Akshavedamsa",
+   "signifies": "Paternal legacy and character",
+   "chart": {
+    "ascSign": 5,
+    "ascSignName": "Simha",
+    "houseSigns": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 1
+     },
+     {
+      "code": "Mo",
+      "sign": 7,
+      "retrograde": false,
+      "house": 3
+     },
+     {
+      "code": "Ma",
+      "sign": 6,
+      "retrograde": false,
+      "house": 2
+     },
+     {
+      "code": "Me",
+      "sign": 11,
+      "retrograde": false,
+      "house": 7
+     },
+     {
+      "code": "Ju",
+      "sign": 9,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Ve",
+      "sign": 8,
+      "retrograde": false,
+      "house": 4
+     },
+     {
+      "code": "Sa",
+      "sign": 5,
+      "retrograde": true,
+      "house": 1
+     },
+     {
+      "code": "Ra",
+      "sign": 2,
+      "retrograde": true,
+      "house": 10
+     },
+     {
+      "code": "Ke",
+      "sign": 2,
+      "retrograde": true,
+      "house": 10
+     }
+    ]
+   }
+  },
+  {
+   "code": "D60",
+   "name": "Shashtiamsa",
+   "signifies": "Past karma; read with every chart",
+   "chart": {
+    "ascSign": 9,
+    "ascSignName": "Dhanu",
+    "houseSigns": [
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 5,
+      "retrograde": false,
+      "house": 9
+     },
+     {
+      "code": "Mo",
+      "sign": 10,
+      "retrograde": false,
+      "house": 2
+     },
+     {
+      "code": "Ma",
+      "sign": 3,
+      "retrograde": false,
+      "house": 7
+     },
+     {
+      "code": "Me",
+      "sign": 1,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Ju",
+      "sign": 10,
+      "retrograde": false,
+      "house": 2
+     },
+     {
+      "code": "Ve",
+      "sign": 1,
+      "retrograde": false,
+      "house": 5
+     },
+     {
+      "code": "Sa",
+      "sign": 7,
+      "retrograde": true,
+      "house": 11
+     },
+     {
+      "code": "Ra",
+      "sign": 9,
+      "retrograde": true,
+      "house": 1
+     },
+     {
+      "code": "Ke",
+      "sign": 3,
+      "retrograde": true,
+      "house": 7
+     }
+    ]
+   }
+  }
+ ],
+ "jaimini": {
+  "charaKarakas": [
+   {
+    "role": "AK",
+    "roleName": "Atmakaraka",
+    "signifies": "Self and soul",
+    "graha": "Sa",
+    "grahaName": "Saturn",
+    "degree": "16°23′28″"
+   },
+   {
+    "role": "AmK",
+    "roleName": "Amatyakaraka",
+    "signifies": "Career and advisers",
+    "graha": "Ve",
+    "grahaName": "Venus",
+    "degree": "15°57′41″"
+   },
+   {
+    "role": "BK",
+    "roleName": "Bhratrikaraka",
+    "signifies": "Siblings",
+    "graha": "Ju",
+    "grahaName": "Jupiter",
+    "degree": "13°57′20″"
+   },
+   {
+    "role": "MK",
+    "roleName": "Matrikaraka",
+    "signifies": "Mother",
+    "graha": "Mo",
+    "grahaName": "Moon",
+    "degree": "06°43′04″"
+   },
+   {
+    "role": "PK",
+    "roleName": "Putrakaraka",
+    "signifies": "Children",
+    "graha": "Ma",
+    "grahaName": "Mars",
+    "degree": "06°22′32″"
+   },
+   {
+    "role": "GK",
+    "roleName": "Gnatikaraka",
+    "signifies": "Rivals and obstacles",
+    "graha": "Me",
+    "grahaName": "Mercury",
+    "degree": "04°18′00″"
+   },
+   {
+    "role": "DK",
+    "roleName": "Darakaraka",
+    "signifies": "Spouse",
+    "graha": "Su",
+    "grahaName": "Sun",
+    "degree": "00°08′14″"
+   }
+  ],
+  "karakamshaSign": "Kumbha",
+  "karakamsha": {
+   "ascSign": 11,
+   "ascSignName": "Kumbha",
+   "houseSigns": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 5,
+     "retrograde": false,
+     "house": 7
+    },
+    {
+     "code": "Mo",
+     "sign": 9,
+     "retrograde": false,
+     "house": 11
+    },
+    {
+     "code": "Ma",
+     "sign": 3,
+     "retrograde": false,
+     "house": 5
+    },
+    {
+     "code": "Me",
+     "sign": 5,
+     "retrograde": false,
+     "house": 7
+    },
+    {
+     "code": "Ju",
+     "sign": 7,
+     "retrograde": false,
+     "house": 9
+    },
+    {
+     "code": "Ve",
+     "sign": 6,
+     "retrograde": false,
+     "house": 8
+    },
+    {
+     "code": "Sa",
+     "sign": 11,
+     "retrograde": true,
+     "house": 1
+    },
+    {
+     "code": "Ra",
+     "sign": 7,
+     "retrograde": true,
+     "house": 9
+    },
+    {
+     "code": "Ke",
+     "sign": 1,
+     "retrograde": true,
+     "house": 3
+    }
+   ]
+  },
+  "swamsa": {
+   "ascSign": 11,
+   "ascSignName": "Kumbha",
+   "houseSigns": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "placements": [
+    {
+     "code": "Su",
+     "sign": 1,
+     "retrograde": false,
+     "house": 3
+    },
+    {
+     "code": "Mo",
+     "sign": 3,
+     "retrograde": false,
+     "house": 5
+    },
+    {
+     "code": "Ma",
+     "sign": 8,
+     "retrograde": false,
+     "house": 10
+    },
+    {
+     "code": "Me",
+     "sign": 2,
+     "retrograde": false,
+     "house": 4
+    },
+    {
+     "code": "Ju",
+     "sign": 11,
+     "retrograde": false,
+     "house": 1
+    },
+    {
+     "code": "Ve",
+     "sign": 2,
+     "retrograde": false,
+     "house": 4
+    },
+    {
+     "code": "Sa",
+     "sign": 11,
+     "retrograde": true,
+     "house": 1
+    },
+    {
+     "code": "Ra",
+     "sign": 2,
+     "retrograde": true,
+     "house": 4
+    },
+    {
+     "code": "Ke",
+     "sign": 8,
+     "retrograde": true,
+     "house": 10
+    }
+   ]
+  }
+ },
+ "ashtakavarga": {
+  "bhinna": [
+   {
+    "graha": "Su",
+    "bindus": [
+     3,
+     5,
+     5,
+     3,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     6,
+     5
+    ],
+    "total": 48,
+    "prastara": [
+     {
+      "contributor": "Su",
+      "bindus": [
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Mo",
+      "bindus": [
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "Ma",
+      "bindus": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Me",
+      "bindus": [
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Ju",
+      "bindus": [
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Ve",
+      "bindus": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Sa",
+      "bindus": [
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "As",
+      "bindus": [
+       0,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "graha": "Mo",
+    "bindus": [
+     3,
+     6,
+     6,
+     4,
+     3,
+     2,
+     6,
+     3,
+     4,
+     4,
+     4,
+     4
+    ],
+    "total": 49,
+    "prastara": [
+     {
+      "contributor": "Su",
+      "bindus": [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Mo",
+      "bindus": [
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "Ma",
+      "bindus": [
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Me",
+      "bindus": [
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Ju",
+      "bindus": [
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Ve",
+      "bindus": [
+       0,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "contributor": "Sa",
+      "bindus": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "As",
+      "bindus": [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "graha": "Ma",
+    "bindus": [
+     2,
+     4,
+     4,
+     3,
+     4,
+     3,
+     5,
+     1,
+     4,
+     4,
+     3,
+     2
+    ],
+    "total": 39,
+    "prastara": [
+     {
+      "contributor": "Su",
+      "bindus": [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Mo",
+      "bindus": [
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "Ma",
+      "bindus": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "contributor": "Me",
+      "bindus": [
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Ju",
+      "bindus": [
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "contributor": "Ve",
+      "bindus": [
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "Sa",
+      "bindus": [
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "As",
+      "bindus": [
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "graha": "Me",
+    "bindus": [
+     4,
+     6,
+     4,
+     5,
+     4,
+     6,
+     4,
+     3,
+     5,
+     6,
+     2,
+     5
+    ],
+    "total": 54,
+    "prastara": [
+     {
+      "contributor": "Su",
+      "bindus": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Mo",
+      "bindus": [
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "contributor": "Ma",
+      "bindus": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Me",
+      "bindus": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Ju",
+      "bindus": [
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "contributor": "Ve",
+      "bindus": [
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Sa",
+      "bindus": [
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "As",
+      "bindus": [
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "graha": "Ju",
+    "bindus": [
+     7,
+     5,
+     7,
+     4,
+     5,
+     4,
+     4,
+     4,
+     4,
+     7,
+     3,
+     2
+    ],
+    "total": 56,
+    "prastara": [
+     {
+      "contributor": "Su",
+      "bindus": [
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Mo",
+      "bindus": [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Ma",
+      "bindus": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "contributor": "Me",
+      "bindus": [
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Ju",
+      "bindus": [
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Ve",
+      "bindus": [
+       0,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "Sa",
+      "bindus": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "As",
+      "bindus": [
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "graha": "Ve",
+    "bindus": [
+     6,
+     4,
+     6,
+     4,
+     4,
+     3,
+     6,
+     5,
+     5,
+     3,
+     3,
+     3
+    ],
+    "total": 52,
+    "prastara": [
+     {
+      "contributor": "Su",
+      "bindus": [
+       0,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "contributor": "Mo",
+      "bindus": [
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Ma",
+      "bindus": [
+       1,
+       1,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "Me",
+      "bindus": [
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Ju",
+      "bindus": [
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "Ve",
+      "bindus": [
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "Sa",
+      "bindus": [
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "As",
+      "bindus": [
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "graha": "Sa",
+    "bindus": [
+     3,
+     5,
+     4,
+     3,
+     5,
+     2,
+     3,
+     3,
+     1,
+     2,
+     4,
+     4
+    ],
+    "total": 39,
+    "prastara": [
+     {
+      "contributor": "Su",
+      "bindus": [
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Mo",
+      "bindus": [
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "Ma",
+      "bindus": [
+       1,
+       1,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "contributor": "Me",
+      "bindus": [
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "contributor": "Ju",
+      "bindus": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "contributor": "Ve",
+      "bindus": [
+       0,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "contributor": "Sa",
+      "bindus": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "contributor": "As",
+      "bindus": [
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  ],
+  "sarva": [
+   28,
+   35,
+   36,
+   26,
+   29,
+   24,
+   32,
+   22,
+   26,
+   29,
+   25,
+   25
+  ]
+ },
+ "shadbala": {
+  "rows": [
+   {
+    "graha": "Su",
+    "sthana": 338.29,
+    "dig": 32.24,
+    "kala": 157.43,
+    "cheshta": 46.94,
+    "naisargika": 60,
+    "drik": 0.21,
+    "total": 635.09,
+    "rupas": 10.58,
+    "requiredRupas": 6.5,
+    "ratio": 1.63,
+    "rank": 1
+   },
+   {
+    "graha": "Mo",
+    "sthana": 131.24,
+    "dig": 50.04,
+    "kala": 172.94,
+    "cheshta": 42.19,
+    "naisargika": 51.43,
+    "drik": -17.13,
+    "total": 430.71,
+    "rupas": 7.18,
+    "requiredRupas": 6,
+    "ratio": 1.2,
+    "rank": 5
+   },
+   {
+    "graha": "Ma",
+    "sthana": 178.46,
+    "dig": 50.16,
+    "kala": 106.36,
+    "cheshta": 45,
+    "naisargika": 17.14,
+    "drik": 19.47,
+    "total": 416.59,
+    "rupas": 6.94,
+    "requiredRupas": 5,
+    "ratio": 1.39,
+    "rank": 4
+   },
+   {
+    "graha": "Me",
+    "sthana": 241.43,
+    "dig": 58.69,
+    "kala": 312.37,
+    "cheshta": 30,
+    "naisargika": 25.71,
+    "drik": -3.44,
+    "total": 664.76,
+    "rupas": 11.08,
+    "requiredRupas": 7,
+    "ratio": 1.58,
+    "rank": 2
+   },
+   {
+    "graha": "Ju",
+    "sthana": 173.26,
+    "dig": 38.09,
+    "kala": 175.33,
+    "cheshta": 45,
+    "naisargika": 34.29,
+    "drik": -14.45,
+    "total": 451.53,
+    "rupas": 7.53,
+    "requiredRupas": 6.5,
+    "ratio": 1.16,
+    "rank": 6
+   },
+   {
+    "graha": "Ve",
+    "sthana": 183.68,
+    "dig": 43.04,
+    "kala": 98.12,
+    "cheshta": 7.5,
+    "naisargika": 42.86,
+    "drik": -24.23,
+    "total": 350.96,
+    "rupas": 5.85,
+    "requiredRupas": 5.5,
+    "ratio": 1.06,
+    "rank": 7
+   },
+   {
+    "graha": "Sa",
+    "sthana": 229.33,
+    "dig": 57.28,
+    "kala": 86.75,
+    "cheshta": 60,
+    "naisargika": 8.57,
+    "drik": 15.66,
+    "total": 457.59,
+    "rupas": 7.63,
+    "requiredRupas": 5,
+    "ratio": 1.53,
+    "rank": 3
+   }
+  ],
+  "notes": [
+   "Values in rupas (60 virupas = 1 rupa); a graha at or above its required rupas is strong.",
+   "Approximations: cheshta bala for Mars–Saturn uses the motion class from daily speed; Abda and Masa lords count 360- and 30-day periods from the Kali epoch; Yuddha bala (planetary war) is not applied; the Moon and Mercury are always treated as benefics."
+  ]
+ },
+ "dashas": [
+  {
+   "planet": "Ketu",
+   "start": "1994-08-17",
+   "end": "1998-02-05",
+   "current": false,
+   "antardashas": [
+    {
+     "planet": "Rahu",
+     "start": "1994-08-17",
+     "end": "1995-01-24",
+     "current": false
+    },
+    {
+     "planet": "Jupiter",
+     "start": "1995-01-24",
+     "end": "1995-12-31",
+     "current": false
+    },
+    {
+     "planet": "Saturn",
+     "start": "1995-12-31",
+     "end": "1997-02-08",
+     "current": false
+    },
+    {
+     "planet": "Mercury",
+     "start": "1997-02-08",
+     "end": "1998-02-05",
+     "current": false
+    }
+   ]
+  },
+  {
+   "planet": "Venus",
+   "start": "1998-02-05",
+   "end": "2018-02-05",
+   "current": false,
+   "antardashas": [
+    {
+     "planet": "Venus",
+     "start": "1998-02-05",
+     "end": "2001-06-07",
+     "current": false
+    },
+    {
+     "planet": "Sun",
+     "start": "2001-06-07",
+     "end": "2002-06-07",
+     "current": false
+    },
+    {
+     "planet": "Moon",
+     "start": "2002-06-07",
+     "end": "2004-02-06",
+     "current": false
+    },
+    {
+     "planet": "Mars",
+     "start": "2004-02-06",
+     "end": "2005-04-07",
+     "current": false
+    },
+    {
+     "planet": "Rahu",
+     "start": "2005-04-07",
+     "end": "2008-04-07",
+     "current": false
+    },
+    {
+     "planet": "Jupiter",
+     "start": "2008-04-07",
+     "end": "2010-12-07",
+     "current": false
+    },
+    {
+     "planet": "Saturn",
+     "start": "2010-12-07",
+     "end": "2014-02-05",
+     "current": false
+    },
+    {
+     "planet": "Mercury",
+     "start": "2014-02-05",
+     "end": "2016-12-06",
+     "current": false
+    },
+    {
+     "planet": "Ketu",
+     "start": "2016-12-06",
+     "end": "2018-02-05",
+     "current": false
+    }
+   ]
+  },
+  {
+   "planet": "Sun",
+   "start": "2018-02-05",
+   "end": "2024-02-06",
+   "current": false,
+   "antardashas": [
+    {
+     "planet": "Sun",
+     "start": "2018-02-05",
+     "end": "2018-05-26",
+     "current": false
+    },
+    {
+     "planet": "Moon",
+     "start": "2018-05-26",
+     "end": "2018-11-25",
+     "current": false
+    },
+    {
+     "planet": "Mars",
+     "start": "2018-11-25",
+     "end": "2019-04-01",
+     "current": false
+    },
+    {
+     "planet": "Rahu",
+     "start": "2019-04-01",
+     "end": "2020-02-24",
+     "current": false
+    },
+    {
+     "planet": "Jupiter",
+     "start": "2020-02-24",
+     "end": "2020-12-12",
+     "current": false
+    },
+    {
+     "planet": "Saturn",
+     "start": "2020-12-12",
+     "end": "2021-11-24",
+     "current": false
+    },
+    {
+     "planet": "Mercury",
+     "start": "2021-11-24",
+     "end": "2022-10-01",
+     "current": false
+    },
+    {
+     "planet": "Ketu",
+     "start": "2022-10-01",
+     "end": "2023-02-06",
+     "current": false
+    },
+    {
+     "planet": "Venus",
+     "start": "2023-02-06",
+     "end": "2024-02-06",
+     "current": false
+    }
+   ]
+  },
+  {
+   "planet": "Moon",
+   "start": "2024-02-06",
+   "end": "2034-02-05",
+   "current": true,
+   "antardashas": [
+    {
+     "planet": "Moon",
+     "start": "2024-02-06",
+     "end": "2024-12-06",
+     "current": false
+    },
+    {
+     "planet": "Mars",
+     "start": "2024-12-06",
+     "end": "2025-07-07",
+     "current": false
+    },
+    {
+     "planet": "Rahu",
+     "start": "2025-07-07",
+     "end": "2027-01-06",
+     "current": true
+    },
+    {
+     "planet": "Jupiter",
+     "start": "2027-01-06",
+     "end": "2028-05-07",
+     "current": false
+    },
+    {
+     "planet": "Saturn",
+     "start": "2028-05-07",
+     "end": "2029-12-06",
+     "current": false
+    },
+    {
+     "planet": "Mercury",
+     "start": "2029-12-06",
+     "end": "2031-05-08",
+     "current": false
+    },
+    {
+     "planet": "Ketu",
+     "start": "2031-05-08",
+     "end": "2031-12-07",
+     "current": false
+    },
+    {
+     "planet": "Venus",
+     "start": "2031-12-07",
+     "end": "2033-08-07",
+     "current": false
+    },
+    {
+     "planet": "Sun",
+     "start": "2033-08-07",
+     "end": "2034-02-05",
+     "current": false
+    }
+   ]
+  },
+  {
+   "planet": "Mars",
+   "start": "2034-02-05",
+   "end": "2041-02-05",
+   "current": false,
+   "antardashas": [
+    {
+     "planet": "Mars",
+     "start": "2034-02-05",
+     "end": "2034-07-04",
+     "current": false
+    },
+    {
+     "planet": "Rahu",
+     "start": "2034-07-04",
+     "end": "2035-07-23",
+     "current": false
+    },
+    {
+     "planet": "Jupiter",
+     "start": "2035-07-23",
+     "end": "2036-06-28",
+     "current": false
+    },
+    {
+     "planet": "Saturn",
+     "start": "2036-06-28",
+     "end": "2037-08-07",
+     "current": false
+    },
+    {
+     "planet": "Mercury",
+     "start": "2037-08-07",
+     "end": "2038-08-04",
+     "current": false
+    },
+    {
+     "planet": "Ketu",
+     "start": "2038-08-04",
+     "end": "2038-12-31",
+     "current": false
+    },
+    {
+     "planet": "Venus",
+     "start": "2038-12-31",
+     "end": "2040-03-01",
+     "current": false
+    },
+    {
+     "planet": "Sun",
+     "start": "2040-03-01",
+     "end": "2040-07-07",
+     "current": false
+    },
+    {
+     "planet": "Moon",
+     "start": "2040-07-07",
+     "end": "2041-02-05",
+     "current": false
+    }
+   ]
+  },
+  {
+   "planet": "Rahu",
+   "start": "2041-02-05",
+   "end": "2059-02-06",
+   "current": false,
+   "antardashas": [
+    {
+     "planet": "Rahu",
+     "start": "2041-02-05",
+     "end": "2043-10-19",
+     "current": false
+    },
+    {
+     "planet": "Jupiter",
+     "start": "2043-10-19",
+     "end": "2046-03-14",
+     "current": false
+    },
+    {
+     "planet": "Saturn",
+     "start": "2046-03-14",
+     "end": "2049-01-18",
+     "current": false
+    },
+    {
+     "planet": "Mercury",
+     "start": "2049-01-18",
+     "end": "2051-08-07",
+     "current": false
+    },
+    {
+     "planet": "Ketu",
+     "start": "2051-08-07",
+     "end": "2052-08-25",
+     "current": false
+    },
+    {
+     "planet": "Venus",
+     "start": "2052-08-25",
+     "end": "2055-08-25",
+     "current": false
+    },
+    {
+     "planet": "Sun",
+     "start": "2055-08-25",
+     "end": "2056-07-19",
+     "current": false
+    },
+    {
+     "planet": "Moon",
+     "start": "2056-07-19",
+     "end": "2058-01-18",
+     "current": false
+    },
+    {
+     "planet": "Mars",
+     "start": "2058-01-18",
+     "end": "2059-02-06",
+     "current": false
+    }
+   ]
+  },
+  {
+   "planet": "Jupiter",
+   "start": "2059-02-06",
+   "end": "2075-02-06",
+   "current": false,
+   "antardashas": [
+    {
+     "planet": "Jupiter",
+     "start": "2059-02-06",
+     "end": "2061-03-26",
+     "current": false
+    },
+    {
+     "planet": "Saturn",
+     "start": "2061-03-26",
+     "end": "2063-10-07",
+     "current": false
+    },
+    {
+     "planet": "Mercury",
+     "start": "2063-10-07",
+     "end": "2066-01-12",
+     "current": false
+    },
+    {
+     "planet": "Ketu",
+     "start": "2066-01-12",
+     "end": "2066-12-19",
+     "current": false
+    },
+    {
+     "planet": "Venus",
+     "start": "2066-12-19",
+     "end": "2069-08-19",
+     "current": false
+    },
+    {
+     "planet": "Sun",
+     "start": "2069-08-19",
+     "end": "2070-06-07",
+     "current": false
+    },
+    {
+     "planet": "Moon",
+     "start": "2070-06-07",
+     "end": "2071-10-07",
+     "current": false
+    },
+    {
+     "planet": "Mars",
+     "start": "2071-10-07",
+     "end": "2072-09-12",
+     "current": false
+    },
+    {
+     "planet": "Rahu",
+     "start": "2072-09-12",
+     "end": "2075-02-06",
+     "current": false
+    }
+   ]
+  },
+  {
+   "planet": "Saturn",
+   "start": "2075-02-06",
+   "end": "2094-02-05",
+   "current": false,
+   "antardashas": [
+    {
+     "planet": "Saturn",
+     "start": "2075-02-06",
+     "end": "2078-02-08",
+     "current": false
+    },
+    {
+     "planet": "Mercury",
+     "start": "2078-02-08",
+     "end": "2080-10-19",
+     "current": false
+    },
+    {
+     "planet": "Ketu",
+     "start": "2080-10-19",
+     "end": "2081-11-27",
+     "current": false
+    },
+    {
+     "planet": "Venus",
+     "start": "2081-11-27",
+     "end": "2085-01-27",
+     "current": false
+    },
+    {
+     "planet": "Sun",
+     "start": "2085-01-27",
+     "end": "2086-01-09",
+     "current": false
+    },
+    {
+     "planet": "Moon",
+     "start": "2086-01-09",
+     "end": "2087-08-10",
+     "current": false
+    },
+    {
+     "planet": "Mars",
+     "start": "2087-08-10",
+     "end": "2088-09-18",
+     "current": false
+    },
+    {
+     "planet": "Rahu",
+     "start": "2088-09-18",
+     "end": "2091-07-26",
+     "current": false
+    },
+    {
+     "planet": "Jupiter",
+     "start": "2091-07-26",
+     "end": "2094-02-05",
+     "current": false
+    }
+   ]
+  },
+  {
+   "planet": "Mercury",
+   "start": "2094-02-05",
+   "end": "2111-02-07",
+   "current": false,
+   "antardashas": [
+    {
+     "planet": "Mercury",
+     "start": "2094-02-05",
+     "end": "2096-07-04",
+     "current": false
+    },
+    {
+     "planet": "Ketu",
+     "start": "2096-07-04",
+     "end": "2097-07-01",
+     "current": false
+    },
+    {
+     "planet": "Venus",
+     "start": "2097-07-01",
+     "end": "2100-05-02",
+     "current": false
+    },
+    {
+     "planet": "Sun",
+     "start": "2100-05-02",
+     "end": "2101-03-09",
+     "current": false
+    },
+    {
+     "planet": "Moon",
+     "start": "2101-03-09",
+     "end": "2102-08-08",
+     "current": false
+    },
+    {
+     "planet": "Mars",
+     "start": "2102-08-08",
+     "end": "2103-08-05",
+     "current": false
+    },
+    {
+     "planet": "Rahu",
+     "start": "2103-08-05",
+     "end": "2106-02-22",
+     "current": false
+    },
+    {
+     "planet": "Jupiter",
+     "start": "2106-02-22",
+     "end": "2108-05-29",
+     "current": false
+    },
+    {
+     "planet": "Saturn",
+     "start": "2108-05-29",
+     "end": "2111-02-07",
+     "current": false
+    }
+   ]
+  }
+ ],
+ "doshas": [
+  {
+   "name": "Manglik",
+   "present": false,
+   "note": "Mars in house 11 from the lagna and 7 from the Moon — mild (from the Moon only)."
+  },
+  {
+   "name": "Kaal Sarp",
+   "present": false,
+   "note": "Grahas fall on both sides of the Rahu–Ketu axis."
+  },
+  {
+   "name": "Sade Sati",
+   "present": false,
+   "note": "Saturn now transits Meena, house 4 from the Moon — not in Sade Sati."
+  }
+ ],
+ "predictions": [
+  {
+   "area": "career",
+   "title": "Career & status",
+   "tone": "mixed",
+   "score": 1,
+   "text": "Career shows both support and friction. Progress comes, but usually through persistence rather than quick breaks.",
+   "factors": [
+    {
+     "text": "10th-house lord Venus is debilitated in Kanya.",
+     "points": -2
+    },
+    {
+     "text": "Karaka Saturn (significator of work and standing) is own.",
+     "points": 1
+    },
+    {
+     "text": "Saturn has enough Shad Bala (1.53× required).",
+     "points": 1
+    },
+    {
+     "text": "The 10th house (Vrishabha) has 35 Ashtakavarga bindus — well supported.",
+     "points": 1
+    }
+   ],
+   "activeNow": false,
+   "source": "rule"
+  },
+  {
+   "area": "marriage",
+   "title": "Marriage & partnership",
+   "tone": "favourable",
+   "score": 2,
+   "text": "Partnerships are well supported. Relationships tend to bring help and harmony, and the spouse is likely to be a source of strength.",
+   "factors": [
+    {
+     "text": "7th-house lord Saturn is own in Kumbha.",
+     "points": 2
+    },
+    {
+     "text": "7th-house lord Saturn sits in the 7th house, a strong house.",
+     "points": 1
+    },
+    {
+     "text": "Karaka Venus (significator of partnership) is debilitated.",
+     "points": -1
+    },
+    {
+     "text": "Venus has enough Shad Bala (1.06× required).",
+     "points": 1
+    },
+    {
+     "text": "Saturn occupies the 7th house and tests it.",
+     "points": -1
+    }
+   ],
+   "activeNow": false,
+   "source": "rule"
+  },
+  {
+   "area": "health",
+   "title": "Health & vitality",
+   "tone": "favourable",
+   "score": 6,
+   "text": "Constitution looks sound, with good recovery. Keeping a regular routine helps preserve this strength.",
+   "factors": [
+    {
+     "text": "1st-house lord Sun is own in Simha.",
+     "points": 2
+    },
+    {
+     "text": "1st-house lord Sun sits in the 1st house, a strong house.",
+     "points": 1
+    },
+    {
+     "text": "Sun has enough Shad Bala (1.63× required).",
+     "points": 1
+    },
+    {
+     "text": "The 1st house (Simha) has 29 Ashtakavarga bindus — well supported.",
+     "points": 1
+    },
+    {
+     "text": "Benefic Mercury occupies the 1st house.",
+     "points": 1
+    }
+   ],
+   "activeNow": false,
+   "source": "rule"
+  },
+  {
+   "area": "finance",
+   "title": "Wealth & gains",
+   "tone": "mixed",
+   "score": 1,
+   "text": "Finances rise and dip. Gains come, but planned saving matters more than windfalls.",
+   "factors": [
+    {
+     "text": "2nd-house lord Mercury is friendly in Simha.",
+     "points": 1
+    },
+    {
+     "text": "2nd-house lord Mercury sits in the 1st house, a strong house.",
+     "points": 1
+    },
+    {
+     "text": "2nd-house lord Mercury is combust (too close to the Sun).",
+     "points": -1
+    },
+    {
+     "text": "Karaka Jupiter (significator of savings and gains) is enemy.",
+     "points": -1
+    },
+    {
+     "text": "Jupiter has enough Shad Bala (1.16× required).",
+     "points": 1
+    },
+    {
+     "text": "The 2nd house (Kanya) has only 24 Ashtakavarga bindus.",
+     "points": -1
+    },
+    {
+     "text": "Benefic Venus occupies the 2nd house.",
+     "points": 1
+    }
+   ],
+   "activeNow": false,
+   "source": "rule"
+  },
+  {
+   "area": "education",
+   "title": "Education & learning",
+   "tone": "mixed",
+   "score": 1,
+   "text": "Studies show good ability with some interruptions; focus and a fixed routine help. The running dasha touches this area, so study, exams or new skills are likely to be in focus now.",
+   "factors": [
+    {
+     "text": "5th-house lord Jupiter is enemy in Tula.",
+     "points": -1
+    },
+    {
+     "text": "4th-house lord Mars is enemy in Mithuna.",
+     "points": -1
+    },
+    {
+     "text": "Karaka Mercury (significator of learning and intellect) is friendly.",
+     "points": 1
+    },
+    {
+     "text": "Mercury has enough Shad Bala (1.58× required).",
+     "points": 1
+    },
+    {
+     "text": "Benefic Moon occupies the 5th house.",
+     "points": 1
+    }
+   ],
+   "activeNow": true,
+   "source": "rule"
+  }
+ ],
+ "predictionNotes": [
+  "Readings come from our own rules: each area is scored from its house lord, its natural significator (karaka), Shad Bala, Sarvashtakavarga bindus, the grahas in the house, and the running Vimshottari dasha.",
+  "They show tendencies, not certainties. For important decisions, consult a qualified astrologer."
+ ]
+}

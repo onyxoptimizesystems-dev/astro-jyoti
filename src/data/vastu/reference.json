@@ -1,0 +1,460 @@
+{
+ "directions": [
+  {
+   "code": "N",
+   "nameEn": "North",
+   "nameHi": "उत्तर",
+   "sanskrit": "Uttara",
+   "bearingDeg": 0,
+   "deity": "Kubera",
+   "planet": "Mercury",
+   "element": null
+  },
+  {
+   "code": "NE",
+   "nameEn": "North-East",
+   "nameHi": "ईशान",
+   "sanskrit": "Ishanya",
+   "bearingDeg": 45,
+   "deity": "Ishana (Shiva)",
+   "planet": "Jupiter",
+   "element": "water"
+  },
+  {
+   "code": "E",
+   "nameEn": "East",
+   "nameHi": "पूर्व",
+   "sanskrit": "Purva",
+   "bearingDeg": 90,
+   "deity": "Indra",
+   "planet": "Sun",
+   "element": null
+  },
+  {
+   "code": "SE",
+   "nameEn": "South-East",
+   "nameHi": "आग्नेय",
+   "sanskrit": "Agneya",
+   "bearingDeg": 135,
+   "deity": "Agni",
+   "planet": "Venus",
+   "element": "fire"
+  },
+  {
+   "code": "S",
+   "nameEn": "South",
+   "nameHi": "दक्षिण",
+   "sanskrit": "Dakshina",
+   "bearingDeg": 180,
+   "deity": "Yama",
+   "planet": "Mars",
+   "element": null
+  },
+  {
+   "code": "SW",
+   "nameEn": "South-West",
+   "nameHi": "नैऋत्य",
+   "sanskrit": "Nairutya",
+   "bearingDeg": 225,
+   "deity": "Nirriti",
+   "planet": "Rahu",
+   "element": "earth"
+  },
+  {
+   "code": "W",
+   "nameEn": "West",
+   "nameHi": "पश्चिम",
+   "sanskrit": "Paschima",
+   "bearingDeg": 270,
+   "deity": "Varuna",
+   "planet": "Saturn",
+   "element": null
+  },
+  {
+   "code": "NW",
+   "nameEn": "North-West",
+   "nameHi": "वायव्य",
+   "sanskrit": "Vayavya",
+   "bearingDeg": 315,
+   "deity": "Vayu",
+   "planet": "Moon",
+   "element": "air"
+  },
+  {
+   "code": "C",
+   "nameEn": "Centre (Brahmasthan)",
+   "nameHi": "ब्रह्मस्थान",
+   "sanskrit": "Brahmasthana",
+   "bearingDeg": null,
+   "deity": "Brahma",
+   "planet": null,
+   "element": "space"
+  }
+ ],
+ "zones": [
+  {
+   "code": "N",
+   "parent": "N",
+   "startDeg": 348.75,
+   "endDeg": 11.25
+  },
+  {
+   "code": "NNE",
+   "parent": "NE",
+   "startDeg": 11.25,
+   "endDeg": 33.75
+  },
+  {
+   "code": "NE",
+   "parent": "NE",
+   "startDeg": 33.75,
+   "endDeg": 56.25
+  },
+  {
+   "code": "ENE",
+   "parent": "E",
+   "startDeg": 56.25,
+   "endDeg": 78.75
+  },
+  {
+   "code": "E",
+   "parent": "E",
+   "startDeg": 78.75,
+   "endDeg": 101.25
+  },
+  {
+   "code": "ESE",
+   "parent": "SE",
+   "startDeg": 101.25,
+   "endDeg": 123.75
+  },
+  {
+   "code": "SE",
+   "parent": "SE",
+   "startDeg": 123.75,
+   "endDeg": 146.25
+  },
+  {
+   "code": "SSE",
+   "parent": "S",
+   "startDeg": 146.25,
+   "endDeg": 168.75
+  },
+  {
+   "code": "S",
+   "parent": "S",
+   "startDeg": 168.75,
+   "endDeg": 191.25
+  },
+  {
+   "code": "SSW",
+   "parent": "SW",
+   "startDeg": 191.25,
+   "endDeg": 213.75
+  },
+  {
+   "code": "SW",
+   "parent": "SW",
+   "startDeg": 213.75,
+   "endDeg": 236.25
+  },
+  {
+   "code": "WSW",
+   "parent": "W",
+   "startDeg": 236.25,
+   "endDeg": 258.75
+  },
+  {
+   "code": "W",
+   "parent": "W",
+   "startDeg": 258.75,
+   "endDeg": 281.25
+  },
+  {
+   "code": "WNW",
+   "parent": "NW",
+   "startDeg": 281.25,
+   "endDeg": 303.75
+  },
+  {
+   "code": "NW",
+   "parent": "NW",
+   "startDeg": 303.75,
+   "endDeg": 326.25
+  },
+  {
+   "code": "NNW",
+   "parent": "N",
+   "startDeg": 326.25,
+   "endDeg": 348.75
+  }
+ ],
+ "entrancePadas": [
+  {
+   "code": "E1",
+   "side": "E",
+   "index": 1,
+   "deity": "Shikhi"
+  },
+  {
+   "code": "E2",
+   "side": "E",
+   "index": 2,
+   "deity": "Parjanya"
+  },
+  {
+   "code": "E3",
+   "side": "E",
+   "index": 3,
+   "deity": "Jayanta"
+  },
+  {
+   "code": "E4",
+   "side": "E",
+   "index": 4,
+   "deity": "Indra"
+  },
+  {
+   "code": "E5",
+   "side": "E",
+   "index": 5,
+   "deity": "Surya"
+  },
+  {
+   "code": "E6",
+   "side": "E",
+   "index": 6,
+   "deity": "Satya"
+  },
+  {
+   "code": "E7",
+   "side": "E",
+   "index": 7,
+   "deity": "Bhrisha"
+  },
+  {
+   "code": "E8",
+   "side": "E",
+   "index": 8,
+   "deity": "Antariksha"
+  },
+  {
+   "code": "S1",
+   "side": "S",
+   "index": 1,
+   "deity": "Anila"
+  },
+  {
+   "code": "S2",
+   "side": "S",
+   "index": 2,
+   "deity": "Pusha"
+  },
+  {
+   "code": "S3",
+   "side": "S",
+   "index": 3,
+   "deity": "Vitatha"
+  },
+  {
+   "code": "S4",
+   "side": "S",
+   "index": 4,
+   "deity": "Grihakshata"
+  },
+  {
+   "code": "S5",
+   "side": "S",
+   "index": 5,
+   "deity": "Yama"
+  },
+  {
+   "code": "S6",
+   "side": "S",
+   "index": 6,
+   "deity": "Gandharva"
+  },
+  {
+   "code": "S7",
+   "side": "S",
+   "index": 7,
+   "deity": "Bhringaraja"
+  },
+  {
+   "code": "S8",
+   "side": "S",
+   "index": 8,
+   "deity": "Mriga"
+  },
+  {
+   "code": "W1",
+   "side": "W",
+   "index": 1,
+   "deity": "Pitra"
+  },
+  {
+   "code": "W2",
+   "side": "W",
+   "index": 2,
+   "deity": "Dauvarika"
+  },
+  {
+   "code": "W3",
+   "side": "W",
+   "index": 3,
+   "deity": "Sugriva"
+  },
+  {
+   "code": "W4",
+   "side": "W",
+   "index": 4,
+   "deity": "Pushpadanta"
+  },
+  {
+   "code": "W5",
+   "side": "W",
+   "index": 5,
+   "deity": "Varuna"
+  },
+  {
+   "code": "W6",
+   "side": "W",
+   "index": 6,
+   "deity": "Asura"
+  },
+  {
+   "code": "W7",
+   "side": "W",
+   "index": 7,
+   "deity": "Shosha"
+  },
+  {
+   "code": "W8",
+   "side": "W",
+   "index": 8,
+   "deity": "Papayakshma"
+  },
+  {
+   "code": "N1",
+   "side": "N",
+   "index": 1,
+   "deity": "Roga"
+  },
+  {
+   "code": "N2",
+   "side": "N",
+   "index": 2,
+   "deity": "Naga"
+  },
+  {
+   "code": "N3",
+   "side": "N",
+   "index": 3,
+   "deity": "Mukhya"
+  },
+  {
+   "code": "N4",
+   "side": "N",
+   "index": 4,
+   "deity": "Bhallata"
+  },
+  {
+   "code": "N5",
+   "side": "N",
+   "index": 5,
+   "deity": "Soma"
+  },
+  {
+   "code": "N6",
+   "side": "N",
+   "index": 6,
+   "deity": "Bhujaga"
+  },
+  {
+   "code": "N7",
+   "side": "N",
+   "index": 7,
+   "deity": "Aditi"
+  },
+  {
+   "code": "N8",
+   "side": "N",
+   "index": 8,
+   "deity": "Diti"
+  }
+ ],
+ "planTypes": [
+  {
+   "code": "house",
+   "description": "House / villa — full room-by-room rules, floors handled one by one"
+  },
+  {
+   "code": "flat",
+   "description": "Flat / apartment — flat's own boundary and centre; outside structure marked 'not in your control'"
+  },
+  {
+   "code": "office",
+   "description": "Office — owner's cabin, cash/accounts, sitting direction, reception, pantry, server room"
+  },
+  {
+   "code": "shop",
+   "description": "Shop — cash counter, owner seat, storage, entrance"
+  },
+  {
+   "code": "industrial",
+   "description": "Industrial plot — machinery, boilers/fire, raw material, finished goods, office, labour quarters, loading, ETP"
+  },
+  {
+   "code": "society",
+   "description": "Society / multiple plots — master layout, then each plot ranked by score"
+  },
+  {
+   "code": "empty_plot",
+   "description": "Empty plot — plot shape, slope, roads and entrance only"
+  }
+ ],
+ "roomTypes": [
+  "living_room",
+  "master_bedroom",
+  "bedroom",
+  "children_bedroom",
+  "guest_room",
+  "kitchen",
+  "dining",
+  "pooja_room",
+  "toilet",
+  "bathroom",
+  "study",
+  "store_room",
+  "staircase",
+  "balcony",
+  "garage",
+  "utility",
+  "open_area",
+  "owner_cabin",
+  "cash_room",
+  "reception",
+  "pantry",
+  "server_room",
+  "machinery",
+  "boiler",
+  "raw_material",
+  "finished_goods",
+  "labour_quarters",
+  "loading",
+  "etp",
+  "admin_office",
+  "security_room",
+  "shop",
+  "other"
+ ],
+ "fixtureTypes": [
+  "overhead_water_tank",
+  "underground_water_tank",
+  "borewell",
+  "septic_tank",
+  "generator",
+  "electrical_meter",
+  "chimney"
+ ]
+}

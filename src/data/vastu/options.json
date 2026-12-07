@@ -1,0 +1,115 @@
+{
+ "plotShapes": [
+  "square",
+  "rectangle",
+  "irregular",
+  "gaumukhi",
+  "shermukhi",
+  "circle",
+  "hexagon",
+  "octagon",
+  "oval",
+  "triangle",
+  "chariot",
+  "double_chariot",
+  "t_shape",
+  "stepped",
+  "hand_fan",
+  "bow",
+  "semicircle",
+  "drum",
+  "tabla"
+ ],
+ "soilColours": [
+  "white",
+  "red",
+  "green",
+  "black"
+ ],
+ "pitRefill": [
+  "less",
+  "equal",
+  "more"
+ ],
+ "waterPit": [
+  "remains",
+  "dry",
+  "cracked"
+ ],
+ "badFinds": [
+  "termites",
+  "husk",
+  "snake_eggs",
+  "cowries",
+  "torn_cloth",
+  "charcoal",
+  "potsherds",
+  "iron",
+  "bones",
+  "skull",
+  "hair"
+ ],
+ "goodFinds": [
+  "cow_horn",
+  "conch",
+  "shell",
+  "tortoise",
+  "stone",
+  "brick",
+  "coins",
+  "copper"
+ ],
+ "surroundings": [
+  "cremation_ground",
+  "garbage_front",
+  "dirty_water",
+  "high_ground_front",
+  "door_vedh",
+  "tall_building_vedh",
+  "pits_thorns_termites"
+ ],
+ "cardinals": [
+  "N",
+  "E",
+  "S",
+  "W"
+ ],
+ "stairClimbs": [
+  "E_TO_W",
+  "N_TO_S",
+  "W_TO_E",
+  "S_TO_N"
+ ],
+ "stairTurns": [
+  "clockwise",
+  "anticlockwise",
+  "straight"
+ ],
+ "underStairs": [
+  "nothing",
+  "store",
+  "bathroom",
+  "toilet",
+  "pooja",
+  "bedroom",
+  "living"
+ ],
+ "plotCorners": [
+  "NE",
+  "SE",
+  "SW",
+  "NW"
+ ],
+ "interiorFacing": {
+  "bed": "head",
+  "study_desk": "person",
+  "sofa": "person",
+  "cooking_stove": "person",
+  "toilet_seat": "person",
+  "shower": "person",
+  "mandir": "person",
+  "office_desk": "person",
+  "cash_counter": "person",
+  "cash_locker": "door"
+ }
+}

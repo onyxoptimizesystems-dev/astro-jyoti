@@ -1,0 +1,711 @@
+{
+ "profileId": "bp_self",
+ "name": "Aarav Sharma",
+ "ayanamsa": 23.685379,
+ "cusps": [
+  {
+   "house": 1,
+   "longitude": 128.333271,
+   "sign": "Simha",
+   "degree": "08°20′00″",
+   "lords": {
+    "sign": "Su",
+    "star": "Ke",
+    "sub": "Ju",
+    "subSub": "Ke"
+   }
+  },
+  {
+   "house": 2,
+   "longitude": 154.867818,
+   "sign": "Kanya",
+   "degree": "04°52′04″",
+   "lords": {
+    "sign": "Me",
+    "star": "Su",
+    "sub": "Sa",
+    "subSub": "Ju"
+   }
+  },
+  {
+   "house": 3,
+   "longitude": 184.932689,
+   "sign": "Tula",
+   "degree": "04°55′58″",
+   "lords": {
+    "sign": "Ve",
+    "star": "Ma",
+    "sub": "Su",
+    "subSub": "Mo"
+   }
+  },
+  {
+   "house": 4,
+   "longitude": 216.947241,
+   "sign": "Vrishchika",
+   "degree": "06°56′50″",
+   "lords": {
+    "sign": "Ma",
+    "star": "Sa",
+    "sub": "Me",
+    "subSub": "Ju"
+   }
+  },
+  {
+   "house": 5,
+   "longitude": 248.803255,
+   "sign": "Dhanu",
+   "degree": "08°48′12″",
+   "lords": {
+    "sign": "Ju",
+    "star": "Ke",
+    "sub": "Ju",
+    "subSub": "Su"
+   }
+  },
+  {
+   "house": 6,
+   "longitude": 279.392468,
+   "sign": "Makara",
+   "degree": "09°23′33″",
+   "lords": {
+    "sign": "Sa",
+    "star": "Su",
+    "sub": "Ve",
+    "subSub": "Sa"
+   }
+  },
+  {
+   "house": 7,
+   "longitude": 308.333271,
+   "sign": "Kumbha",
+   "degree": "08°20′00″",
+   "lords": {
+    "sign": "Sa",
+    "star": "Ra",
+    "sub": "Ra",
+    "subSub": "Su"
+   }
+  },
+  {
+   "house": 8,
+   "longitude": 334.867818,
+   "sign": "Meena",
+   "degree": "04°52′04″",
+   "lords": {
+    "sign": "Ju",
+    "star": "Sa",
+    "sub": "Sa",
+    "subSub": "Ra"
+   }
+  },
+  {
+   "house": 9,
+   "longitude": 4.932689,
+   "sign": "Mesha",
+   "degree": "04°55′58″",
+   "lords": {
+    "sign": "Ma",
+    "star": "Ke",
+    "sub": "Ma",
+    "subSub": "Ra"
+   }
+  },
+  {
+   "house": 10,
+   "longitude": 36.947241,
+   "sign": "Vrishabha",
+   "degree": "06°56′50″",
+   "lords": {
+    "sign": "Ve",
+    "star": "Su",
+    "sub": "Me",
+    "subSub": "Sa"
+   }
+  },
+  {
+   "house": 11,
+   "longitude": 68.803255,
+   "sign": "Mithuna",
+   "degree": "08°48′12″",
+   "lords": {
+    "sign": "Me",
+    "star": "Ra",
+    "sub": "Ju",
+    "subSub": "Ju"
+   }
+  },
+  {
+   "house": 12,
+   "longitude": 99.392468,
+   "sign": "Karka",
+   "degree": "09°23′33″",
+   "lords": {
+    "sign": "Mo",
+    "star": "Sa",
+    "sub": "Ve",
+    "subSub": "Ju"
+   }
+  }
+ ],
+ "planets": [
+  {
+   "code": "As",
+   "name": "Ascendant",
+   "longitude": 128.333271,
+   "sign": "Simha",
+   "degree": "08°20′00″",
+   "nakshatra": "Magha",
+   "house": 1,
+   "retrograde": false,
+   "lords": {
+    "sign": "Su",
+    "star": "Ke",
+    "sub": "Ju",
+    "subSub": "Ke"
+   }
+  },
+  {
+   "code": "Su",
+   "name": "Sun",
+   "longitude": 120.233683,
+   "sign": "Simha",
+   "degree": "00°14′01″",
+   "nakshatra": "Magha",
+   "house": 12,
+   "retrograde": false,
+   "lords": {
+    "sign": "Su",
+    "star": "Ke",
+    "sub": "Ke",
+    "subSub": "Mo"
+   }
+  },
+  {
+   "code": "Mo",
+   "name": "Moon",
+   "longitude": 246.814424,
+   "sign": "Dhanu",
+   "degree": "06°48′52″",
+   "nakshatra": "Mula",
+   "house": 4,
+   "retrograde": false,
+   "lords": {
+    "sign": "Ju",
+    "star": "Ke",
+    "sub": "Ra",
+    "subSub": "Ke"
+   }
+  },
+  {
+   "code": "Ma",
+   "name": "Mars",
+   "longitude": 66.47202,
+   "sign": "Mithuna",
+   "degree": "06°28′19″",
+   "nakshatra": "Mrigashira",
+   "house": 10,
+   "retrograde": false,
+   "lords": {
+    "sign": "Me",
+    "star": "Ma",
+    "sub": "Mo",
+    "subSub": "Ve"
+   }
+  },
+  {
+   "code": "Me",
+   "name": "Mercury",
+   "longitude": 124.396525,
+   "sign": "Simha",
+   "degree": "04°23′47″",
+   "nakshatra": "Magha",
+   "house": 12,
+   "retrograde": false,
+   "lords": {
+    "sign": "Su",
+    "star": "Ke",
+    "sub": "Mo",
+    "subSub": "Me"
+   }
+  },
+  {
+   "code": "Ju",
+   "name": "Jupiter",
+   "longitude": 194.052065,
+   "sign": "Tula",
+   "degree": "14°03′07″",
+   "nakshatra": "Swati",
+   "house": 3,
+   "retrograde": false,
+   "lords": {
+    "sign": "Ve",
+    "star": "Ra",
+    "sub": "Me",
+    "subSub": "Ju"
+   }
+  },
+  {
+   "code": "Ve",
+   "name": "Venus",
+   "longitude": 166.058019,
+   "sign": "Kanya",
+   "degree": "16°03′29″",
+   "nakshatra": "Hasta",
+   "house": 2,
+   "retrograde": false,
+   "lords": {
+    "sign": "Me",
+    "star": "Mo",
+    "sub": "Sa",
+    "subSub": "Me"
+   }
+  },
+  {
+   "code": "Sa",
+   "name": "Saturn",
+   "longitude": 316.48774,
+   "sign": "Kumbha",
+   "degree": "16°29′16″",
+   "nakshatra": "Shatabhisha",
+   "house": 7,
+   "retrograde": true,
+   "lords": {
+    "sign": "Sa",
+    "star": "Ra",
+    "sub": "Ve",
+    "subSub": "Ju"
+   }
+  },
+  {
+   "code": "Ra",
+   "name": "Rahu",
+   "longitude": 205.33132,
+   "sign": "Tula",
+   "degree": "25°19′53″",
+   "nakshatra": "Vishakha",
+   "house": 3,
+   "retrograde": true,
+   "lords": {
+    "sign": "Ve",
+    "star": "Ju",
+    "sub": "Me",
+    "subSub": "Ju"
+   }
+  },
+  {
+   "code": "Ke",
+   "name": "Ketu",
+   "longitude": 25.33132,
+   "sign": "Mesha",
+   "degree": "25°19′53″",
+   "nakshatra": "Bharani",
+   "house": 9,
+   "retrograde": true,
+   "lords": {
+    "sign": "Ma",
+    "star": "Ve",
+    "sub": "Me",
+    "subSub": "Ra"
+   }
+  }
+ ],
+ "planetSignificators": [
+  {
+   "graha": "Su",
+   "a": [
+    9
+   ],
+   "b": [
+    12
+   ],
+   "c": [
+    4,
+    9
+   ],
+   "d": [
+    1
+   ]
+  },
+  {
+   "graha": "Mo",
+   "a": [
+    9
+   ],
+   "b": [
+    4
+   ],
+   "c": [
+    4,
+    9
+   ],
+   "d": [
+    12
+   ]
+  },
+  {
+   "graha": "Ma",
+   "a": [
+    10
+   ],
+   "b": [
+    10
+   ],
+   "c": [
+    4,
+    9
+   ],
+   "d": [
+    4,
+    9
+   ]
+  },
+  {
+   "graha": "Me",
+   "a": [
+    9
+   ],
+   "b": [
+    12
+   ],
+   "c": [
+    4,
+    9
+   ],
+   "d": [
+    2,
+    11
+   ]
+  },
+  {
+   "graha": "Ju",
+   "a": [
+    3
+   ],
+   "b": [
+    3
+   ],
+   "c": [
+    3,
+    10
+   ],
+   "d": [
+    5,
+    8
+   ]
+  },
+  {
+   "graha": "Ve",
+   "a": [
+    4
+   ],
+   "b": [
+    2
+   ],
+   "c": [
+    12
+   ],
+   "d": [
+    3,
+    10
+   ]
+  },
+  {
+   "graha": "Sa",
+   "a": [
+    3
+   ],
+   "b": [
+    7
+   ],
+   "c": [
+    3,
+    10
+   ],
+   "d": [
+    6,
+    7
+   ]
+  },
+  {
+   "graha": "Ra",
+   "a": [
+    3
+   ],
+   "b": [
+    3
+   ],
+   "c": [
+    5,
+    8
+   ],
+   "d": [
+    3,
+    10
+   ]
+  },
+  {
+   "graha": "Ke",
+   "a": [
+    2
+   ],
+   "b": [
+    9
+   ],
+   "c": [
+    3,
+    10
+   ],
+   "d": [
+    4,
+    9
+   ]
+  }
+ ],
+ "houseSignificators": [
+  {
+   "house": 1,
+   "a": [],
+   "b": [],
+   "c": [],
+   "d": [
+    "Su"
+   ]
+  },
+  {
+   "house": 2,
+   "a": [
+    "Ke"
+   ],
+   "b": [
+    "Ve"
+   ],
+   "c": [],
+   "d": [
+    "Me"
+   ]
+  },
+  {
+   "house": 3,
+   "a": [
+    "Ju",
+    "Sa",
+    "Ra"
+   ],
+   "b": [
+    "Ju",
+    "Ra"
+   ],
+   "c": [
+    "Ju",
+    "Sa",
+    "Ke"
+   ],
+   "d": [
+    "Ve",
+    "Ra"
+   ]
+  },
+  {
+   "house": 4,
+   "a": [
+    "Ve"
+   ],
+   "b": [
+    "Mo"
+   ],
+   "c": [
+    "Su",
+    "Mo",
+    "Ma",
+    "Me"
+   ],
+   "d": [
+    "Ma",
+    "Ke"
+   ]
+  },
+  {
+   "house": 5,
+   "a": [],
+   "b": [],
+   "c": [
+    "Ra"
+   ],
+   "d": [
+    "Ju"
+   ]
+  },
+  {
+   "house": 6,
+   "a": [],
+   "b": [],
+   "c": [],
+   "d": [
+    "Sa"
+   ]
+  },
+  {
+   "house": 7,
+   "a": [],
+   "b": [
+    "Sa"
+   ],
+   "c": [],
+   "d": [
+    "Sa"
+   ]
+  },
+  {
+   "house": 8,
+   "a": [],
+   "b": [],
+   "c": [
+    "Ra"
+   ],
+   "d": [
+    "Ju"
+   ]
+  },
+  {
+   "house": 9,
+   "a": [
+    "Su",
+    "Mo",
+    "Me"
+   ],
+   "b": [
+    "Ke"
+   ],
+   "c": [
+    "Su",
+    "Mo",
+    "Ma",
+    "Me"
+   ],
+   "d": [
+    "Ma",
+    "Ke"
+   ]
+  },
+  {
+   "house": 10,
+   "a": [
+    "Ma"
+   ],
+   "b": [
+    "Ma"
+   ],
+   "c": [
+    "Ju",
+    "Sa",
+    "Ke"
+   ],
+   "d": [
+    "Ve",
+    "Ra"
+   ]
+  },
+  {
+   "house": 11,
+   "a": [],
+   "b": [],
+   "c": [],
+   "d": [
+    "Me"
+   ]
+  },
+  {
+   "house": 12,
+   "a": [],
+   "b": [
+    "Su",
+    "Me"
+   ],
+   "c": [
+    "Ve"
+   ],
+   "d": [
+    "Mo"
+   ]
+  }
+ ],
+ "chart": {
+  "ascSign": 5,
+  "ascSignName": "Simha",
+  "houseSigns": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "placements": [
+   {
+    "code": "Su",
+    "sign": 5,
+    "house": 12,
+    "retrograde": false
+   },
+   {
+    "code": "Mo",
+    "sign": 9,
+    "house": 4,
+    "retrograde": false
+   },
+   {
+    "code": "Ma",
+    "sign": 3,
+    "house": 10,
+    "retrograde": false
+   },
+   {
+    "code": "Me",
+    "sign": 5,
+    "house": 12,
+    "retrograde": false
+   },
+   {
+    "code": "Ju",
+    "sign": 7,
+    "house": 3,
+    "retrograde": false
+   },
+   {
+    "code": "Ve",
+    "sign": 6,
+    "house": 2,
+    "retrograde": false
+   },
+   {
+    "code": "Sa",
+    "sign": 11,
+    "house": 7,
+    "retrograde": true
+   },
+   {
+    "code": "Ra",
+    "sign": 7,
+    "house": 3,
+    "retrograde": true
+   },
+   {
+    "code": "Ke",
+    "sign": 1,
+    "house": 9,
+    "retrograde": true
+   }
+  ]
+ },
+ "notes": [
+  "Krishnamurti ayanamsa and Placidus cusps.",
+  "Rahu and Ketu also signify the houses owned by their sign lord (the agent rule, simplified)."
+ ]
+}

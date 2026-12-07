@@ -1,0 +1,160 @@
+{
+ "partner": {
+  "id": "bp_partner",
+  "name": "Diya Verma",
+  "relation": "spouse",
+  "gender": "female",
+  "birthDateTime": "1996-03-02T19:15:00",
+  "place": "Delhi, Delhi",
+  "latitude": 28.65195,
+  "longitude": 77.23149,
+  "timezone": "Asia/Kolkata"
+ },
+ "milan": {
+  "boy": {
+   "role": "boy",
+   "profileId": "bp_self",
+   "name": "Aarav Sharma",
+   "moonSign": "Dhanu",
+   "nakshatra": "Mula",
+   "nakshatraPada": 3,
+   "varna": "Kshatriya",
+   "vashya": "Manava",
+   "yoni": "Shwan (dog)",
+   "gana": "Rakshasa",
+   "nadi": "Adi",
+   "moonSignLord": "Jupiter",
+   "manglik": false,
+   "manglikNote": "Mars in house 11 from the lagna and 7 from the Moon — mild (from the Moon only)."
+  },
+  "girl": {
+   "role": "girl",
+   "profileId": "bp_partner",
+   "name": "Diya Verma",
+   "moonSign": "Karka",
+   "nakshatra": "Ashlesha",
+   "nakshatraPada": 1,
+   "varna": "Brahmin",
+   "vashya": "Jalachara",
+   "yoni": "Marjar (cat)",
+   "gana": "Rakshasa",
+   "nadi": "Antya",
+   "moonSignLord": "Moon",
+   "manglik": false,
+   "manglikNote": "Mars in house 6 from the lagna and 8 from the Moon — mild (from the Moon only)."
+  },
+  "kootas": [
+   {
+    "key": "varna",
+    "name": "Varna",
+    "meaning": "Temperament and work ethic",
+    "max": 1,
+    "points": 0,
+    "boy": "Kshatriya",
+    "girl": "Brahmin",
+    "note": "The girl's varna is above the boy's."
+   },
+   {
+    "key": "vashya",
+    "name": "Vashya",
+    "meaning": "Mutual attraction and influence",
+    "max": 2,
+    "points": 0.5,
+    "boy": "Manava",
+    "girl": "Jalachara",
+    "note": "Manava with Jalachara."
+   },
+   {
+    "key": "tara",
+    "name": "Tara",
+    "meaning": "Health and well-being of the couple",
+    "max": 3,
+    "points": 3,
+    "boy": "Sampat",
+    "girl": "Ati-mitra",
+    "note": "Both taras are favourable."
+   },
+   {
+    "key": "yoni",
+    "name": "Yoni",
+    "meaning": "Physical and intimate compatibility",
+    "max": 4,
+    "points": 2,
+    "boy": "Shwan (dog)",
+    "girl": "Marjar (cat)",
+    "note": "The yonis are neutral."
+   },
+   {
+    "key": "grahaMaitri",
+    "name": "Graha Maitri",
+    "meaning": "Mental wavelength and friendship",
+    "max": 5,
+    "points": 4,
+    "boy": "Jupiter",
+    "girl": "Moon",
+    "note": "Jupiter and Moon are friend and neutral to each other."
+   },
+   {
+    "key": "gana",
+    "name": "Gana",
+    "meaning": "Nature: divine, human or fierce",
+    "max": 6,
+    "points": 6,
+    "boy": "Rakshasa",
+    "girl": "Rakshasa",
+    "note": "Same gana."
+   },
+   {
+    "key": "bhakoot",
+    "name": "Bhakoot",
+    "meaning": "Family welfare, prosperity and growth",
+    "max": 7,
+    "points": 0,
+    "boy": "Dhanu",
+    "girl": "Karka",
+    "note": "The Moon signs are 6/8 from each other — Bhakoot dosha."
+   },
+   {
+    "key": "nadi",
+    "name": "Nadi",
+    "meaning": "Health of progeny and constitution",
+    "max": 8,
+    "points": 8,
+    "boy": "Adi",
+    "girl": "Antya",
+    "note": "Different nadis."
+   }
+  ],
+  "total": 23.5,
+  "max": 36,
+  "verdict": {
+   "band": "average",
+   "label": "Acceptable match",
+   "text": "18 or more gunas is the traditional minimum. Check the doshas below before deciding."
+  },
+  "doshas": [
+   {
+    "name": "Nadi dosha",
+    "present": false,
+    "cancelled": false,
+    "note": "Different nadis — no Nadi dosha."
+   },
+   {
+    "name": "Bhakoot dosha",
+    "present": true,
+    "cancelled": false,
+    "note": "The Moon signs fall 2/12, 5/9 or 6/8 from each other."
+   },
+   {
+    "name": "Manglik match",
+    "present": false,
+    "cancelled": false,
+    "note": "Neither is Manglik."
+   }
+  ],
+  "notes": [
+   "Guna Milan compares the two Moon positions only. A full match also reads the 7th house, Venus, the dashas and the Navamsa of both charts.",
+   "Dosha cancellations follow the commonly used almanac rules; astrologers differ on them, so treat a cancelled dosha as reduced, not removed."
+  ]
+ }
+}

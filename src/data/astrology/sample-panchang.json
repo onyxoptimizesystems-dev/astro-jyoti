@@ -1,0 +1,25 @@
+{
+ "weekday": "Thursday",
+ "vara": "Guruvara",
+ "tithiNumber": 25,
+ "paksha": "Krishna",
+ "tithi": "Krishna Dashami",
+ "nakshatra": "Uttara Phalguni",
+ "nakshatraPada": 4,
+ "yoga": "Priti",
+ "karana": "Vanija",
+ "sunrise": "06:59",
+ "sunset": "17:33",
+ "amantaMonth": "Kartik",
+ "purnimantaMonth": "Margashirsha",
+ "vikramSamvat": 2083,
+ "shakaSamvat": 1948,
+ "date": "2026-12-03",
+ "placeId": "1269515",
+ "location": "Jaipur, Rajasthan",
+ "timezone": "Asia/Kolkata",
+ "rahuKaal": {
+  "start": "13:35",
+  "end": "14:54"
+ }
+}

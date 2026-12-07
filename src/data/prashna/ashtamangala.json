@@ -1,0 +1,340 @@
+{
+  "title": {
+    "en": "Ritual mode (ashtamangala)",
+    "hi": "अष्टमंगल"
+  },
+  "rows": [
+    [
+      {
+        "code": "ASHTAMANGALA-1",
+        "label": "Past (left heap)",
+        "labelHi": "भूत (बायाँ ढेर)",
+        "value": "1 · Sun · Dhwaja (flag)",
+        "valueHi": "1 · Sun · ध्वज",
+        "text": "Recognition and respect; health and growth. Earth element — favourable.",
+        "textHi": "मान और प्रतिष्ठा; स्वास्थ्य और उन्नति। पृथ्वी तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-1",
+        "label": "Past (left heap)",
+        "labelHi": "भूत (बायाँ ढेर)",
+        "value": "2 · Mars · Dhooma (smoke)",
+        "valueHi": "2 · Mars · धूम",
+        "text": "Friction and haste; worry and some loss. Fire element — less favourable.",
+        "textHi": "टकराव और जल्दबाज़ी; चिंता और कुछ हानि। अग्नि तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-1",
+        "label": "Past (left heap)",
+        "labelHi": "भूत (बायाँ ढेर)",
+        "value": "3 · Jupiter · Simha (lion)",
+        "valueHi": "3 · Jupiter · सिंह",
+        "text": "Blessings and gain; health, wealth and honour. Earth element — favourable.",
+        "textHi": "आशीर्वाद और लाभ; स्वास्थ्य, धन और सम्मान। पृथ्वी तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-1",
+        "label": "Past (left heap)",
+        "labelHi": "भूत (बायाँ ढेर)",
+        "value": "4 · Mercury · Shwana (dog)",
+        "valueHi": "4 · Mercury · श्वान",
+        "text": "Restless thoughts; travel and unease. Ether element — less favourable.",
+        "textHi": "बेचैन विचार; यात्रा और बेचैनी। आकाश तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-1",
+        "label": "Past (left heap)",
+        "labelHi": "भूत (बायाँ ढेर)",
+        "value": "5 · Venus · Vrisha (bull)",
+        "valueHi": "5 · Venus · वृष",
+        "text": "Comfort and gain; family and wealth. Water element — favourable.",
+        "textHi": "सुख और लाभ; परिवार और धन। जल तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-1",
+        "label": "Past (left heap)",
+        "labelHi": "भूत (बायाँ ढेर)",
+        "value": "6 · Saturn · Khara (donkey)",
+        "valueHi": "6 · Saturn · खर",
+        "text": "Slowness and fatigue; opposition. Air element — less favourable.",
+        "textHi": "धीमापन और थकान; विरोध। वायु तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-1",
+        "label": "Past (left heap)",
+        "labelHi": "भूत (बायाँ ढेर)",
+        "value": "7 · Moon · Gaja (elephant)",
+        "valueHi": "7 · Moon · गज",
+        "text": "Happiness and good company; comfort and wealth. Water element — favourable.",
+        "textHi": "प्रसन्नता और अच्छी संगत; सुख और धन। जल तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-1",
+        "label": "Past (left heap)",
+        "labelHi": "भूत (बायाँ ढेर)",
+        "value": "8 · Rahu · Kaka (crow)",
+        "valueHi": "8 · Rahu · काक",
+        "text": "Confusion and people who mislead; setbacks. Ether element — less favourable.",
+        "textHi": "भ्रम और भटकाने वाले लोग; रुकावटें। आकाश तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      }
+    ],
+    [
+      {
+        "code": "ASHTAMANGALA-2",
+        "label": "Present (middle heap)",
+        "labelHi": "वर्तमान (मध्य ढेर)",
+        "value": "1 · Sun · Dhwaja (flag)",
+        "valueHi": "1 · Sun · ध्वज",
+        "text": "Recognition and respect; health and growth. Earth element — favourable.",
+        "textHi": "मान और प्रतिष्ठा; स्वास्थ्य और उन्नति। पृथ्वी तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-2",
+        "label": "Present (middle heap)",
+        "labelHi": "वर्तमान (मध्य ढेर)",
+        "value": "2 · Mars · Dhooma (smoke)",
+        "valueHi": "2 · Mars · धूम",
+        "text": "Friction and haste; worry and some loss. Fire element — less favourable.",
+        "textHi": "टकराव और जल्दबाज़ी; चिंता और कुछ हानि। अग्नि तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-2",
+        "label": "Present (middle heap)",
+        "labelHi": "वर्तमान (मध्य ढेर)",
+        "value": "3 · Jupiter · Simha (lion)",
+        "valueHi": "3 · Jupiter · सिंह",
+        "text": "Blessings and gain; health, wealth and honour. Earth element — favourable.",
+        "textHi": "आशीर्वाद और लाभ; स्वास्थ्य, धन और सम्मान। पृथ्वी तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-2",
+        "label": "Present (middle heap)",
+        "labelHi": "वर्तमान (मध्य ढेर)",
+        "value": "4 · Mercury · Shwana (dog)",
+        "valueHi": "4 · Mercury · श्वान",
+        "text": "Restless thoughts; travel and unease. Ether element — less favourable.",
+        "textHi": "बेचैन विचार; यात्रा और बेचैनी। आकाश तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-2",
+        "label": "Present (middle heap)",
+        "labelHi": "वर्तमान (मध्य ढेर)",
+        "value": "5 · Venus · Vrisha (bull)",
+        "valueHi": "5 · Venus · वृष",
+        "text": "Comfort and gain; family and wealth. Water element — favourable.",
+        "textHi": "सुख और लाभ; परिवार और धन। जल तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-2",
+        "label": "Present (middle heap)",
+        "labelHi": "वर्तमान (मध्य ढेर)",
+        "value": "6 · Saturn · Khara (donkey)",
+        "valueHi": "6 · Saturn · खर",
+        "text": "Slowness and fatigue; opposition. Air element — less favourable.",
+        "textHi": "धीमापन और थकान; विरोध। वायु तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-2",
+        "label": "Present (middle heap)",
+        "labelHi": "वर्तमान (मध्य ढेर)",
+        "value": "7 · Moon · Gaja (elephant)",
+        "valueHi": "7 · Moon · गज",
+        "text": "Happiness and good company; comfort and wealth. Water element — favourable.",
+        "textHi": "प्रसन्नता और अच्छी संगत; सुख और धन। जल तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-2",
+        "label": "Present (middle heap)",
+        "labelHi": "वर्तमान (मध्य ढेर)",
+        "value": "8 · Rahu · Kaka (crow)",
+        "valueHi": "8 · Rahu · काक",
+        "text": "Confusion and people who mislead; setbacks. Ether element — less favourable.",
+        "textHi": "भ्रम और भटकाने वाले लोग; रुकावटें। आकाश तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      }
+    ],
+    [
+      {
+        "code": "ASHTAMANGALA-3",
+        "label": "Future (right heap)",
+        "labelHi": "भविष्य (दायाँ ढेर)",
+        "value": "1 · Sun · Dhwaja (flag)",
+        "valueHi": "1 · Sun · ध्वज",
+        "text": "Recognition and respect; health and growth. Earth element — favourable.",
+        "textHi": "मान और प्रतिष्ठा; स्वास्थ्य और उन्नति। पृथ्वी तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-3",
+        "label": "Future (right heap)",
+        "labelHi": "भविष्य (दायाँ ढेर)",
+        "value": "2 · Mars · Dhooma (smoke)",
+        "valueHi": "2 · Mars · धूम",
+        "text": "Friction and haste; worry and some loss. Fire element — less favourable.",
+        "textHi": "टकराव और जल्दबाज़ी; चिंता और कुछ हानि। अग्नि तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-3",
+        "label": "Future (right heap)",
+        "labelHi": "भविष्य (दायाँ ढेर)",
+        "value": "3 · Jupiter · Simha (lion)",
+        "valueHi": "3 · Jupiter · सिंह",
+        "text": "Blessings and gain; health, wealth and honour. Earth element — favourable.",
+        "textHi": "आशीर्वाद और लाभ; स्वास्थ्य, धन और सम्मान। पृथ्वी तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-3",
+        "label": "Future (right heap)",
+        "labelHi": "भविष्य (दायाँ ढेर)",
+        "value": "4 · Mercury · Shwana (dog)",
+        "valueHi": "4 · Mercury · श्वान",
+        "text": "Restless thoughts; travel and unease. Ether element — less favourable.",
+        "textHi": "बेचैन विचार; यात्रा और बेचैनी। आकाश तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-3",
+        "label": "Future (right heap)",
+        "labelHi": "भविष्य (दायाँ ढेर)",
+        "value": "5 · Venus · Vrisha (bull)",
+        "valueHi": "5 · Venus · वृष",
+        "text": "Comfort and gain; family and wealth. Water element — favourable.",
+        "textHi": "सुख और लाभ; परिवार और धन। जल तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-3",
+        "label": "Future (right heap)",
+        "labelHi": "भविष्य (दायाँ ढेर)",
+        "value": "6 · Saturn · Khara (donkey)",
+        "valueHi": "6 · Saturn · खर",
+        "text": "Slowness and fatigue; opposition. Air element — less favourable.",
+        "textHi": "धीमापन और थकान; विरोध। वायु तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-3",
+        "label": "Future (right heap)",
+        "labelHi": "भविष्य (दायाँ ढेर)",
+        "value": "7 · Moon · Gaja (elephant)",
+        "valueHi": "7 · Moon · गज",
+        "text": "Happiness and good company; comfort and wealth. Water element — favourable.",
+        "textHi": "प्रसन्नता और अच्छी संगत; सुख और धन। जल तत्व — अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      },
+      {
+        "code": "ASHTAMANGALA-3",
+        "label": "Future (right heap)",
+        "labelHi": "भविष्य (दायाँ ढेर)",
+        "value": "8 · Rahu · Kaka (crow)",
+        "valueHi": "8 · Rahu · काक",
+        "text": "Confusion and people who mislead; setbacks. Ether element — less favourable.",
+        "textHi": "भ्रम और भटकाने वाले लोग; रुकावटें। आकाश तत्व — कम अनुकूल।",
+        "source": {
+          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
+          "page": 164
+        }
+      }
+    ]
+  ],
+  "notes": {
+    "odd": {
+      "en": "All three numbers are odd, which the tradition reads as a good sign. This is a traditional lot-casting from Kerala and chance by design — read it for reflection; it does not change the verdict.",
+      "hi": "तीनों अंक विषम हैं, जिसे परंपरा शुभ संकेत मानती है। यह केरल की पारंपरिक अष्टमंगल विधि है और स्वभाव से संयोग पर आधारित है — इसे चिंतन के लिए पढ़ें; इससे उत्तर नहीं बदलता।"
+    },
+    "even": {
+      "en": "All three numbers are even, which the tradition reads as a time for patience. This is a traditional lot-casting from Kerala and chance by design — read it for reflection; it does not change the verdict.",
+      "hi": "तीनों अंक सम हैं, जिसे परंपरा धैर्य का समय मानती है। यह केरल की पारंपरिक अष्टमंगल विधि है और स्वभाव से संयोग पर आधारित है — इसे चिंतन के लिए पढ़ें; इससे उत्तर नहीं बदलता।"
+    },
+    "mixed": {
+      "en": "The numbers are mixed, odd and even: a mixed picture. This is a traditional lot-casting from Kerala and chance by design — read it for reflection; it does not change the verdict.",
+      "hi": "अंक मिले-जुले (विषम और सम) हैं: मिश्रित संकेत। यह केरल की पारंपरिक अष्टमंगल विधि है और स्वभाव से संयोग पर आधारित है — इसे चिंतन के लिए पढ़ें; इससे उत्तर नहीं बदलता।"
+    }
+  }
+}
