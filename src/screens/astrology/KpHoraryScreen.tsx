@@ -27,7 +27,7 @@ import {
 } from '@/utils/kpHorary';
 import { kpSourceLine } from '@/utils/kpPromises';
 import { bi, KUNDALI_LANGS, KundaliLang } from '@/utils/kundaliYogas';
-import { DISCLAIMER } from '@/utils/modules';
+import { DISCLAIMER, DISCLAIMER_HI } from '@/utils/modules';
 import { colors, moduleColors, spacing } from '@/utils/theme';
 
 const C = moduleColors.astrology;
@@ -114,7 +114,7 @@ export function KpHoraryScreen(_: MainScreenProps<typeof ROUTES.KP_HORARY>) {
           )}
         />
       )}
-      <InfoNote text={DISCLAIMER} />
+      <InfoNote text={bi(lang, DISCLAIMER, DISCLAIMER_HI)} />
     </Screen>
   );
 }

@@ -73,3 +73,7 @@ export const getModule = (key: ModuleKey): AppModule =>
 export const DISCLAIMER =
   'For guidance and spiritual purposes only. Readings are traditional interpretations, not ' +
   'scientific, medical, legal or financial advice.';
+
+export const DISCLAIMER_HI =
+  'केवल मार्गदर्शन और आध्यात्मिक उद्देश्य के लिए। ये पारंपरिक व्याख्याएँ हैं, ' +
+  'वैज्ञानिक, चिकित्सा, कानूनी या वित्तीय सलाह नहीं।';

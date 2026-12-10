@@ -14,8 +14,8 @@ import type { MainScreenProps } from '@/navigation/types';
 import { useAppDispatch, useAppSelector } from '@/redux/hooks';
 import { setLanguage } from '@/redux/slices/appSlice';
 import { ALL_KP_SECTIONS } from '@/utils/kpSections';
-import { KUNDALI_LANGS } from '@/utils/kundaliYogas';
-import { DISCLAIMER } from '@/utils/modules';
+import { bi, KUNDALI_LANGS } from '@/utils/kundaliYogas';
+import { DISCLAIMER, DISCLAIMER_HI } from '@/utils/modules';
 import { moduleColors, spacing } from '@/utils/theme';
 
 const C = moduleColors.astrology;
@@ -58,7 +58,7 @@ export function KpScreen({
           }
           onHorary={() => navigation.navigate(ROUTES.KP_HORARY)}
         />
-        <InfoNote text={DISCLAIMER} />
+        <InfoNote text={bi(lang, DISCLAIMER, DISCLAIMER_HI)} />
       </FadeInView>
     </Screen>
   );

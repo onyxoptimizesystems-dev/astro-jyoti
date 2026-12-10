@@ -22,7 +22,7 @@ import type { MainScreenProps } from '@/navigation/types';
 import { kpSourceLine } from '@/utils/kpPromises';
 import { DEFAULT_RECTIFY_WINDOW, RECTIFY_WINDOWS } from '@/utils/kpRectify';
 import { bi, KUNDALI_LANGS, KundaliLang } from '@/utils/kundaliYogas';
-import { DISCLAIMER } from '@/utils/modules';
+import { DISCLAIMER, DISCLAIMER_HI } from '@/utils/modules';
 import { colors, moduleColors, spacing } from '@/utils/theme';
 
 const C = moduleColors.astrology;
@@ -106,7 +106,7 @@ export function KpRectifyScreen({
             <AppText variant="caption" color={colors.textMuted}>
               {kpSourceLine(r.source, lang)}
             </AppText>
-            <InfoNote text={DISCLAIMER} />
+            <InfoNote text={bi(lang, DISCLAIMER, DISCLAIMER_HI)} />
           </FadeInView>
         )}
       </QueryView>
