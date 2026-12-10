@@ -606,8 +606,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -617,8 +617,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       }
     ],
@@ -1190,8 +1190,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -1201,8 +1201,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       },
       {
@@ -1601,7 +1601,8 @@
         "textHi": "लग्नेश Sun और कार्येश Saturn 4.65° से अलग हो चुके हैं। इस कार्य का सर्वोत्तम समय शायद निकल चुका है।",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       }
     ],
@@ -1703,8 +1704,8 @@
           "textHi": "कुंडली में विशेष शीघ्रता या देरी का संकेत नहीं है।",
           "source": {
             "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-            "chapter": "Marriage (pp.315-321)",
-            "note": "Page to confirm in expert review"
+            "page": 317,
+            "chapter": "Marriage (pp.315-321)"
           }
         },
         {
@@ -1717,8 +1718,8 @@
           "textHi": "लग्न राशि Simha दक्षिण दिशा की ओर संकेत करती है। यह केवल पारंपरिक संकेत है।",
           "source": {
             "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-            "chapter": "Marriage (pp.315-321)",
-            "note": "Page to confirm in expert review"
+            "page": 321,
+            "chapter": "Marriage (pp.315-321)"
           }
         },
         {
@@ -1731,8 +1732,8 @@
           "textHi": "शास्त्र चंद्रमा के Simha राशि (आरूढ़ से सप्तमेश की राशि) में आने को विवाह की बात उठने का समय मानता है।",
           "source": {
             "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-            "chapter": "Marriage (pp.315-321)",
-            "note": "Page to confirm in expert review"
+            "page": 320,
+            "chapter": "Marriage (pp.315-321)"
           }
         }
       ],
@@ -1759,7 +1760,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       },
       {
@@ -1855,8 +1857,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -1866,8 +1868,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       },
       {
@@ -1905,7 +1907,7 @@
     "locationSource": "device",
     "status": "ready",
     "verdict": "yes",
-    "confidence": 70,
+    "confidence": 74,
     "summary": "The chart favours this matter. The 6th house is moderate (46/100).",
     "summaryHi": "कुंडली इस कार्य के पक्ष में है। 6वाँ भाव 46/100 बल रखता है।",
     "chart": {
@@ -2324,17 +2326,17 @@
       "titleHi": "स्वास्थ्य लाभ के बारे में",
       "items": [
         {
-          "code": "HEALTH_PHASE",
-          "label": "Worst over?",
-          "labelHi": "कठिन समय बीता?",
-          "value": "Still to ease",
-          "valueHi": "अभी राहत बाकी",
-          "text": "Malefics sit on the lagna rather than the aroodha, which the book reads as the difficulty not yet easing. Keep following your doctor.",
-          "textHi": "पाप ग्रह आरूढ़ के बजाय लग्न पर हैं — शास्त्र इसे कष्ट अभी कम न होने का संकेत मानता है। डॉक्टर की सलाह मानते रहें।",
+          "code": "HEALTH_AROODHA",
+          "label": "Aroodha check",
+          "labelHi": "आरूढ़ जाँच",
+          "value": "No illness shown",
+          "valueHi": "रोग का संकेत नहीं",
+          "text": "No malefic sits in the aroodha sign, and the book says not to predict illness from the chart then. See your doctor for any symptoms.",
+          "textHi": "आरूढ़ राशि में कोई पाप ग्रह नहीं है; तब शास्त्र कुंडली से रोग न बताने को कहता है। किसी लक्षण के लिए डॉक्टर से मिलें।",
           "source": {
             "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-            "chapter": "Recovery (pp.220-226)",
-            "note": "Page to confirm in expert review"
+            "page": 170,
+            "chapter": "Aroodha and illness"
           }
         },
         {
@@ -2391,16 +2393,6 @@
         }
       },
       {
-        "ruleCode": "PRASHNA-GEN-011",
-        "text": "The Moon is in the 6th, 8th or 12th house, which suggests worry or delay.",
-        "textHi": "चंद्रमा ६, ८ या १२ भाव में है, जो चिंता या देरी का संकेत है।",
-        "effect": "opposes",
-        "source": {
-          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-          "note": "Page to confirm in expert review"
-        }
-      },
-      {
         "ruleCode": "PRASHNA-GEN-001",
         "text": "The lagna is a head-rising (sirshodaya) sign, which favours success.",
         "textHi": "लग्न शीर्षोदय राशि है, जो सफलता के पक्ष में है।",
@@ -2418,8 +2410,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -2473,7 +2465,7 @@
     "locationSource": "device",
     "status": "ready",
     "verdict": "no",
-    "confidence": 13,
+    "confidence": 16,
     "summary": "The chart does not favour this matter at present. Jupiter (lagna lord) and Mars (lord of the matter) have already separated by 6.57°. The best moment for this matter may have passed. The 2th house is weak (38/100).",
     "summaryHi": "कुंडली अभी इस कार्य के पक्ष में नहीं है। लग्नेश Jupiter और कार्येश Mars 6.57° से अलग हो चुके हैं। इस कार्य का सर्वोत्तम समय शायद निकल चुका है। 2वाँ भाव 38/100 बल रखता है।",
     "chart": {
@@ -2834,7 +2826,8 @@
         "textHi": "लग्नेश Jupiter और कार्येश Mars 6.57° से अलग हो चुके हैं। इस कार्य का सर्वोत्तम समय शायद निकल चुका है।",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       }
     ],
@@ -2952,7 +2945,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       },
       {
@@ -2989,24 +2983,14 @@
         }
       },
       {
-        "ruleCode": "PRASHNA-GEN-011",
-        "text": "The Moon is in the 6th, 8th or 12th house, which suggests worry or delay.",
-        "textHi": "चंद्रमा ६, ८ या १२ भाव में है, जो चिंता या देरी का संकेत है।",
-        "effect": "opposes",
-        "source": {
-          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-          "note": "Page to confirm in expert review"
-        }
-      },
-      {
         "ruleCode": "PRASHNA-MON-002",
         "text": "The aroodha falls in a sign the book counts as good for gain.",
         "textHi": "आरूढ़ ऐसी राशि में है जिसे शास्त्र लाभ के लिए शुभ मानता है।",
         "effect": "supports",
         "source": {
           "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-          "chapter": "Money gain (pp.414-415)",
-          "note": "Page to confirm in expert review"
+          "page": 414,
+          "chapter": "Money gain (pp.414-415)"
         }
       },
       {
@@ -3037,8 +3021,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       }
     ],
@@ -3432,7 +3416,8 @@
         "textHi": "लग्नेश Moon और कार्येश Venus 4.82° से अलग हो चुके हैं। इस कार्य का सर्वोत्तम समय शायद निकल चुका है।",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       }
     ],
@@ -3530,7 +3515,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       },
       {
@@ -3648,8 +3634,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       },
       {
@@ -4054,7 +4040,8 @@
         "textHi": "लग्नेश और कार्येश दोनों धीमे ग्रह Mars से जुड़ते हैं। किसी वरिष्ठ व्यक्ति की सहायता से, कुछ देर से कार्य हो सकता है।",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.60"
+          "chapter": "Ch. IV st.60",
+          "page": 201
         }
       }
     ],
@@ -4134,7 +4121,8 @@
         "effect": "supports",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.60"
+          "chapter": "Ch. IV st.60",
+          "page": 201
         }
       },
       {
@@ -4177,8 +4165,8 @@
         "effect": "supports",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.4",
-          "note": "Page to confirm in expert review"
+          "page": 22,
+          "chapter": "Ch. II st.4"
         }
       },
       {
@@ -4199,8 +4187,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -4210,8 +4198,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       },
       {
@@ -4692,8 +4680,8 @@
           "textHi": "कुंडली में चोरी का संकेत नहीं है; वस्तु के कहीं रख कर भूलने की संभावना अधिक है।",
           "source": {
             "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-            "chapter": "Lost and stolen articles (pp.420-427)",
-            "note": "Page to confirm in expert review"
+            "page": 421,
+            "chapter": "Lost and stolen articles (pp.420-427)"
           }
         },
         {
@@ -4706,8 +4694,8 @@
           "textHi": "चर लग्न बताता है कि वस्तु दूर है या इधर-उधर ले जाई जा रही है।",
           "source": {
             "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-            "chapter": "Lost and stolen articles (pp.420-427)",
-            "note": "Page to confirm in expert review"
+            "page": 421,
+            "chapter": "Lost and stolen articles (pp.420-427)"
           }
         },
         {
@@ -4720,8 +4708,8 @@
           "textHi": "चंद्रमा 10वें भाव में है, जो आपके स्थान से दक्षिण दिशा की ओर संकेत करता है।",
           "source": {
             "book": "Prasna Tantra (B. V. Raman)",
-            "chapter": "Ch. III st.88-89",
-            "note": "Page to confirm in expert review"
+            "page": 130,
+            "chapter": "Ch. III st.88-89"
           }
         },
         {
@@ -4734,8 +4722,8 @@
           "textHi": "चतुर्थ भाव की राशि के अनुसार चूल्हे, हीटर या किसी गर्म जगह के पास देखें।",
           "source": {
             "book": "Prasna Tantra (B. V. Raman)",
-            "chapter": "Ch. III st.108",
-            "note": "Page to confirm in expert review"
+            "page": 140,
+            "chapter": "Ch. III st.108"
           }
         }
       ],
@@ -4806,8 +4794,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.48",
-          "note": "Page to confirm in expert review"
+          "page": 45,
+          "chapter": "Ch. II st.48"
         }
       },
       {
@@ -4849,8 +4837,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -4860,8 +4848,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       },
       {
@@ -4904,7 +4892,7 @@
     "locationSource": "device",
     "status": "ready",
     "verdict": "mixed",
-    "confidence": 5,
+    "confidence": 6,
     "summary": "The chart gives mixed signals for this matter. The lagna lord applies to the 7th lord (the way), which Prasna Tantra reads as a return, though with difficulty. The 4th house is weak (24/100).",
     "summaryHi": "कुंडली इस कार्य के लिए मिले-जुले संकेत देती है। लग्नेश का सप्तमेश (मार्ग) से इत्थशाल है — प्रश्न तंत्र इसे कठिनाई के साथ वापसी मानता है। 4वाँ भाव 24/100 बल रखता है।",
     "chart": {
@@ -5434,24 +5422,14 @@
         }
       },
       {
-        "ruleCode": "PRASHNA-GEN-011",
-        "text": "The Moon is in the 6th, 8th or 12th house, which suggests worry or delay.",
-        "textHi": "चंद्रमा ६, ८ या १२ भाव में है, जो चिंता या देरी का संकेत है।",
-        "effect": "opposes",
-        "source": {
-          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-          "note": "Page to confirm in expert review"
-        }
-      },
-      {
         "ruleCode": "PRASHNA-MIS-007",
         "text": "Venus, the Sun, Jupiter or Mercury in the 4th or 11th suggests an early return.",
         "textHi": "शुक्र, सूर्य, गुरु या बुध चतुर्थ या एकादश में है, जो शीघ्र वापसी का संकेत है।",
         "effect": "supports",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. III st.21",
-          "note": "Page to confirm in expert review"
+          "page": 100,
+          "chapter": "Ch. III st.21"
         }
       },
       {
@@ -5488,13 +5466,13 @@
       },
       {
         "ruleCode": "PRASHNA-MIS-005",
-        "text": "A fixed lagna suggests they will stay where they are for now.",
-        "textHi": "स्थिर लग्न बताता है कि वे अभी जहाँ हैं वहीं रहेंगे।",
+        "text": "A fixed lagna (or a dual lagna in its first 15°) suggests they will stay where they are for now.",
+        "textHi": "स्थिर लग्न (या पहले १५° में द्विस्वभाव लग्न) बताता है कि वे अभी जहाँ हैं वहीं रहेंगे।",
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. III st.17",
-          "note": "Page to confirm in expert review"
+          "page": 99,
+          "chapter": "Ch. III st.17-18"
         }
       },
       {
@@ -5898,7 +5876,8 @@
         "textHi": "लग्नेश Mercury और कार्येश Jupiter 3.73° से अलग हो चुके हैं। इस कार्य का सर्वोत्तम समय शायद निकल चुका है।",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       }
     ],
@@ -6021,7 +6000,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       },
       {
@@ -6107,8 +6087,8 @@
         "effect": "supports",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.68",
-          "note": "Page to confirm in expert review"
+          "page": 57,
+          "chapter": "Raman on Ch. II st.67-69"
         }
       },
       {
@@ -6118,8 +6098,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       }
     ],
@@ -6513,7 +6493,8 @@
         "textHi": "लग्नेश Jupiter और कार्येश Mars 7.12° से अलग हो चुके हैं। इस कार्य का सर्वोत्तम समय शायद निकल चुका है।",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       }
     ],
@@ -6642,7 +6623,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       },
       {
@@ -6696,8 +6678,8 @@
         "effect": "supports",
         "source": {
           "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-          "chapter": "Children (pp.322-325)",
-          "note": "Page to confirm in expert review"
+          "page": 325,
+          "chapter": "Children (pp.322-325)"
         }
       },
       {
@@ -6707,8 +6689,8 @@
         "effect": "supports",
         "source": {
           "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-          "chapter": "Children (pp.322-325)",
-          "note": "Page to confirm in expert review"
+          "page": 324,
+          "chapter": "Children (pp.322-325)"
         }
       },
       {
@@ -6729,8 +6711,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       }
     ],
@@ -6763,7 +6745,7 @@
     "locationSource": "device",
     "status": "ready",
     "verdict": "yes",
-    "confidence": 50,
+    "confidence": 54,
     "summary": "The chart favours this matter. The 1th house is weak (38/100).",
     "summaryHi": "कुंडली इस कार्य के पक्ष में है। 1वाँ भाव 38/100 बल रखता है।",
     "chart": {
@@ -7274,16 +7256,6 @@
         }
       },
       {
-        "ruleCode": "PRASHNA-GEN-011",
-        "text": "The Moon is in the 6th, 8th or 12th house, which suggests worry or delay.",
-        "textHi": "चंद्रमा ६, ८ या १२ भाव में है, जो चिंता या देरी का संकेत है।",
-        "effect": "opposes",
-        "source": {
-          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-          "note": "Page to confirm in expert review"
-        }
-      },
-      {
         "ruleCode": "PRASHNA-GEN-002",
         "text": "The lagna is a back-rising (prishtodaya) sign, which suggests setbacks on the way.",
         "textHi": "लग्न पृष्ठोदय राशि है, जो रास्ते में रुकावटों का संकेत देती है।",
@@ -7301,8 +7273,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -7312,8 +7284,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       },
       {
@@ -7723,7 +7695,8 @@
         "textHi": "लग्नेश और कार्येश दोनों धीमे ग्रह Mars से जुड़ते हैं। किसी वरिष्ठ व्यक्ति की सहायता से, कुछ देर से कार्य हो सकता है।",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.60"
+          "chapter": "Ch. IV st.60",
+          "page": 201
         }
       }
     ],
@@ -7859,7 +7832,8 @@
         "effect": "supports",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.60"
+          "chapter": "Ch. IV st.60",
+          "page": 201
         }
       },
       {
@@ -7912,8 +7886,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -7923,8 +7897,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       },
       {
@@ -8441,8 +8415,8 @@
         "effect": "supports",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.4",
-          "note": "Page to confirm in expert review"
+          "page": 22,
+          "chapter": "Ch. II st.4"
         }
       },
       {
@@ -8473,8 +8447,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -8484,8 +8458,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       },
       {
@@ -8884,7 +8858,8 @@
         "textHi": "लग्नेश Saturn और कार्येश Sun 8.23° से अलग हो चुके हैं। इस कार्य का सर्वोत्तम समय शायद निकल चुका है।",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       }
     ],
@@ -8997,7 +8972,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. IV st.56"
+          "chapter": "Ch. IV st.56",
+          "page": 199
         }
       },
       {
@@ -9060,8 +9036,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.48",
-          "note": "Page to confirm in expert review"
+          "page": 45,
+          "chapter": "Ch. II st.48"
         }
       },
       {
@@ -9082,8 +9058,8 @@
         "effect": "opposes",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. II st.97",
-          "note": "Page to confirm in expert review"
+          "page": 71,
+          "chapter": "Ch. II st.97"
         }
       },
       {
@@ -9093,8 +9069,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       },
       {
@@ -9137,7 +9113,7 @@
     "locationSource": "device",
     "status": "ready",
     "verdict": "mixed",
-    "confidence": 19,
+    "confidence": 23,
     "summary": "The chart gives mixed signals for this matter. Mercury (lagna lord) and Mars (lord of the matter) are applying to each other by square, 1.22° apart. This favours the matter coming about. The aspect is a hard one, so expect effort or friction. The 11th house is weak (38/100).",
     "summaryHi": "कुंडली इस कार्य के लिए मिले-जुले संकेत देती है। लग्नेश Mercury और कार्येश Mars 1.22° की दूरी पर एक-दूसरे की ओर बढ़ रहे हैं। यह कार्य सिद्धि का संकेत देता है। दृष्टि कठोर है, इसलिए प्रयास या रुकावट संभव है। 11वाँ भाव 38/100 बल रखता है।",
     "chart": {
@@ -9642,16 +9618,6 @@
         }
       },
       {
-        "ruleCode": "PRASHNA-GEN-011",
-        "text": "The Moon is in the 6th, 8th or 12th house, which suggests worry or delay.",
-        "textHi": "चंद्रमा ६, ८ या १२ भाव में है, जो चिंता या देरी का संकेत है।",
-        "effect": "opposes",
-        "source": {
-          "book": "Jyotish Prashna Kundali Vichar (S. K. Jha)",
-          "note": "Page to confirm in expert review"
-        }
-      },
-      {
         "ruleCode": "PRASHNA-GEN-001",
         "text": "The lagna is a head-rising (sirshodaya) sign, which favours success.",
         "textHi": "लग्न शीर्षोदय राशि है, जो सफलता के पक्ष में है।",
@@ -9669,8 +9635,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       }
     ],
@@ -10215,8 +10181,8 @@
         "effect": "neutral",
         "source": {
           "book": "Prasna Tantra (B. V. Raman)",
-          "chapter": "Ch. I",
-          "note": "Page to confirm in expert review"
+          "page": 87,
+          "chapter": "Raman on Ch. II st.123"
         }
       }
     ],

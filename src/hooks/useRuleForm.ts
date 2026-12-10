@@ -1,7 +1,18 @@
 import { useCallback, useEffect, useState } from 'react';
 import { errorMessage } from '@/components/common';
-import { Rule, useCreateRuleMutation, useGetRuleQuery, useUpdateRuleMutation } from '@/services/api/modules/rules';
-import { draftToRequest, EMPTY_RULE_DRAFT, RuleDraft, RuleDraftErrors, ruleToDraft } from '@/utils/rules';
+import {
+  Rule,
+  useCreateRuleMutation,
+  useGetRuleQuery,
+  useUpdateRuleMutation,
+} from '@/services/api/modules/rules';
+import {
+  draftToRequest,
+  EMPTY_RULE_DRAFT,
+  RuleDraft,
+  RuleDraftErrors,
+  ruleToDraft,
+} from '@/utils/rules';
 
 /**
  * Create a rule, or edit one (`ruleId`). Holds the draft and its field errors;
@@ -24,10 +35,13 @@ export function useRuleForm(ruleId?: string) {
     }
   }, [existing.data, loadedId]);
 
-  const set = useCallback(<K extends keyof RuleDraft>(key: K, value: RuleDraft[K]) => {
-    setDraft(d => ({ ...d, [key]: value }));
-    setErrors(e => (e[key] ? { ...e, [key]: undefined } : e));
-  }, []);
+  const set = useCallback(
+    <K extends keyof RuleDraft>(key: K, value: RuleDraft[K]) => {
+      setDraft(d => ({ ...d, [key]: value }));
+      setErrors(e => (e[key] ? { ...e, [key]: undefined } : e));
+    },
+    [],
+  );
 
   const save = useCallback(async (): Promise<Rule | null> => {
     const res = draftToRequest(draft);
@@ -37,7 +51,9 @@ export function useRuleForm(ruleId?: string) {
     }
     setErrors({});
     try {
-      return ruleId ? await update({ id: ruleId, ...res.request }).unwrap() : await create(res.request).unwrap();
+      return ruleId
+        ? await update({ id: ruleId, ...res.request }).unwrap()
+        : await create(res.request).unwrap();
     } catch {
       return null;
     }

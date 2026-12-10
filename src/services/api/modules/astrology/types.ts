@@ -9,6 +9,8 @@ export interface BirthProfile {
   latitude: number;
   longitude: number;
   timezone: string;
+  /** The user's own chart (one per user); Home shows its running dasha. */
+  isSelf: boolean;
 }
 
 export interface CreateBirthProfileRequest {
@@ -91,14 +93,27 @@ export interface ChartView {
   placements: ChartPlacement[];
 }
 
-export interface Antardasha {
+/** A third-level (pratyantar) Vimshottari period. */
+export interface Pratyantardasha {
+  lord: GrahaCode;
   planet: string;
   start: string;
   end: string;
   current: boolean;
 }
 
+export interface Antardasha {
+  lord: GrahaCode;
+  planet: string;
+  start: string;
+  end: string;
+  current: boolean;
+  /** Only inside the running mahadasha (kept light); other mahadashas omit it. */
+  pratyantars?: Pratyantardasha[];
+}
+
 export interface DashaPeriod {
+  lord: GrahaCode;
   planet: string;
   /** YYYY-MM-DD; the first mahadasha starts at birth (its balance). */
   start: string;
@@ -117,6 +132,7 @@ export type PredictionTone = 'favourable' | 'mixed' | 'challenging';
 
 export interface PredictionFactor {
   text: string;
+  textHi: string;
   /** Points this fact added to the area score (negative = against). */
   points: number;
 }
@@ -125,15 +141,122 @@ export interface PredictionFactor {
 export interface Prediction {
   area: PredictionArea;
   title: string;
+  titleHi: string;
   tone: PredictionTone;
   score: number;
   text: string;
+  textHi: string;
   /** The chart facts behind the score, strongest first. */
   factors: PredictionFactor[];
   /** The running maha or antar dasha lord rules or occupies this area. */
   activeNow: boolean;
   source: 'rule';
+  /** Book the rules follow (provisional until pages are confirmed). */
+  citation: KundaliSource;
 }
+
+/** A short bilingual sentence. */
+export interface HouseNote {
+  text: string;
+  textHi: string;
+}
+
+/** A graha placed in a house, with its reading and any modifiers (dignity, combustion…). */
+export interface HouseOccupant {
+  graha: GrahaCode;
+  name: string;
+  nameHi: string;
+  text: string;
+  textHi: string;
+  notes: HouseNote[];
+}
+
+/** Bhava phal for one house: where its lord sits, and the grahas in it. */
+export interface HouseReading {
+  house: number;
+  /** Classical name: Tanu, Dhana … */
+  name: string;
+  nameHi: string;
+  theme: string;
+  themeHi: string;
+  sign: number;
+  signName: string;
+  signNameHi: string;
+  lord: GrahaCode;
+  lordName: string;
+  lordNameHi: string;
+  /** House the lord occupies, 1..12. */
+  lordHouse: number;
+  lordText: string;
+  lordTextHi: string;
+  lordNotes: HouseNote[];
+  occupants: HouseOccupant[];
+}
+
+export interface HouseReadings {
+  houses: HouseReading[];
+  sources: { planets: KundaliSource; lords: KundaliSource };
+  notes: HouseNote[];
+}
+
+export interface RemedyText {
+  text: string;
+  textHi: string;
+}
+
+/** Why a graha's remedies are suggested ("because …"). */
+export interface RemedyReason extends RemedyText {
+  code: string;
+  kind: 'dosha' | 'weak' | 'dasha';
+}
+
+/** Remedies for one graha, with every reason that links it (K4). */
+export interface RemedyItem {
+  graha: GrahaCode;
+  name: string;
+  nameHi: string;
+  reasons: RemedyReason[];
+  /** Beej mantra in Devanagari and transliteration, with the traditional japa count. */
+  mantra: {
+    deva: string;
+    latin: string;
+    count: number;
+    text: string;
+    textHi: string;
+  };
+  daan: RemedyText;
+  fast: RemedyText;
+  practices: RemedyText[];
+  /** Practices tied to a reason (e.g. a dosha). */
+  extras: RemedyText[];
+  /** Optional; only for a weak 1st/5th/9th lord that rules no 6th/8th/12th, never a node. */
+  gemstone?: {
+    name: string;
+    nameHi: string;
+    text: string;
+    textHi: string;
+    caution: string;
+    cautionHi: string;
+  };
+  /** Why no gemstone is mentioned, when it is not. */
+  gemstoneNote?: RemedyText;
+}
+
+export interface RemedyPlan {
+  items: RemedyItem[];
+  /** Shown when no item is linked. */
+  general: RemedyText[];
+  disclaimer: RemedyText;
+  sources: Record<'mantra' | 'daan' | 'practice' | 'gemstone', KundaliSource>;
+}
+
+/** PATCH /astrology/profiles/:id — any field; a new date, time or place recomputes the chart. */
+export type UpdateBirthProfileRequest = {
+  id: string;
+} & Partial<CreateBirthProfileRequest>;
+
+/** Language of the kundali PDF. */
+export type ReportLang = 'en' | 'hi';
 
 /** A short-lived link to the kundali PDF (POST /astrology/profiles/:id/report-link). */
 export interface ReportLink {
@@ -194,10 +317,23 @@ export interface Kundali {
   /** Six-fold strength of the seven grahas. */
   shadbala: Shadbala;
   dashas: DashaPeriod[];
-  doshas: { name: string; present: boolean; note: string }[];
+  /** Yogini dasha (8 yoginis, 36-year cycle) from birth. */
+  yogini: YoginiPeriod[];
+  /** Readings for each dasha lord and for a sub-period lord counted from its parent. */
+  dashaMeanings: DashaMeanings;
+  doshas: Dosha[];
+  /** Classical yogas found in the chart (bilingual, with sources). */
+  yogas: KundaliYoga[];
+  /** How the yogas were checked and how to read them (English, Hindi). */
+  yogaNotes: { text: string; textHi: string }[];
   /** Rule-based readings for career, marriage, health, finance and education. */
   predictions: Prediction[];
   predictionNotes: string[];
+  predictionNotesHi: string[];
+  /** Bhava phal: each house's lord placement and occupants (bilingual, with sources). */
+  houseReadings: HouseReadings;
+  /** Upaya: remedies linked to doshas, weak grahas and weak dasha lords (bilingual, with sources). */
+  remedies: RemedyPlan;
 }
 
 /** Panchang at the moment of birth, at the birthplace. */
@@ -436,6 +572,129 @@ export interface KpPlanetSignificator {
   b: number[];
   c: number[];
   d: number[];
+  /** No graha sits in its stars, so it gives its own houses strongly. */
+  noneInStar: boolean;
+}
+
+export type KpAgencyVia = 'conjunction' | 'aspect' | 'star-lord' | 'sign-lord';
+
+/** One graha a node acts for, and the houses it hands to the node. */
+export interface KpNodeAgent {
+  via: KpAgencyVia;
+  graha: GrahaCode;
+  houses: number[];
+}
+
+/** Rahu or Ketu with the grahas it acts for, strongest first. */
+export interface KpNodeAgency {
+  node: 'Ra' | 'Ke';
+  agents: KpNodeAgent[];
+}
+
+export interface KpChainLink {
+  level: 'planet' | 'star' | 'sub' | 'subSub';
+  graha: GrahaCode;
+  houses: number[];
+}
+
+/** A graha read through itself, its star lord, sub lord and sub-sub lord. */
+export interface KpFourFold {
+  graha: GrahaCode;
+  chain: KpChainLink[];
+}
+
+export interface KpSource {
+  book: string;
+  part: number;
+  pages: string;
+}
+
+export interface KpText {
+  text: string;
+  textHi: string;
+}
+
+export type KpPromiseStatus = 'promised' | 'mixed' | 'not-promised';
+
+/** The natal promise of one matter, read from its cusp sub lord. Mirrors backend `KpPromise`. */
+export interface KpPromise {
+  matter: string;
+  title: string;
+  titleHi: string;
+  cusp: number;
+  cuspSubLord: GrahaCode;
+  starLord: GrahaCode;
+  subLord: GrahaCode;
+  starHouses: number[];
+  ownHouses: number[];
+  subLordHouses: number[];
+  favourable: number[];
+  negating: number[];
+  status: KpPromiseStatus;
+  summary: string;
+  summaryHi: string;
+  reasons: KpText[];
+  hints: KpText[];
+  source: KpSource;
+}
+
+/** Mirrors backend `KpPromises`. */
+export interface KpPromises {
+  profileId: string;
+  name: string;
+  promises: KpPromise[];
+  notes: KpText[];
+}
+
+/** A graha that signifies the favourable houses of a matter (KP timing). */
+export interface KpTimingSignificator {
+  graha: GrahaCode;
+  /** Favourable houses it signifies. */
+  houses: number[];
+  /** Strongest level it reaches them by: a (strongest) … d. */
+  level: 'a' | 'b' | 'c' | 'd';
+}
+
+/** One dasa › bhukti › antara period in which the matter can happen. */
+export interface KpTimingWindow {
+  dasa: GrahaCode;
+  bhukti: GrahaCode;
+  antara: GrahaCode;
+  /** YYYY-MM-DD in the birth time zone. */
+  start: string;
+  end: string;
+  /** Favourable houses the three lords cover together. */
+  covers: number[];
+  /** All favourable houses covered, and no lord signifies a negating house. */
+  strength: 'strong' | 'partial';
+  /** First day in the window when the Sun's sign and star lords both signify the matter. */
+  sunDate: string | null;
+  /** Period lords retrograde in transit at the window's start. */
+  retrograde: GrahaCode[];
+  text: string;
+  textHi: string;
+}
+
+/** Timing of one matter: significators, the running period and the next windows. */
+export interface KpTimeline {
+  profileId: string;
+  name: string;
+  matter: string;
+  title: string;
+  titleHi: string;
+  status: KpPromiseStatus;
+  significators: KpTimingSignificator[];
+  /** The period running today and whether all three lords signify the matter. */
+  now: {
+    dasa: GrahaCode;
+    bhukti: GrahaCode;
+    antara: GrahaCode;
+    active: boolean;
+    end: string;
+  } | null;
+  windows: KpTimingWindow[];
+  notes: KpText[];
+  source: KpSource;
 }
 
 /** Grahas signifying a house at each level, A strongest. */
@@ -457,8 +716,10 @@ export interface KpChart {
   planets: KpPlanet[];
   planetSignificators: KpPlanetSignificator[];
   houseSignificators: KpHouseSignificator[];
+  nodeAgency: KpNodeAgency[];
+  fourFold: KpFourFold[];
   chart: ChartView;
-  notes: string[];
+  notes: KpText[];
 }
 
 /** One of the five Tajika office-bearers of the year. */
@@ -565,4 +826,325 @@ export interface Milan {
 export interface MilanArgs {
   boyProfileId: string;
   girlProfileId: string;
+}
+
+/** Where a yoga or dosha rule comes from. Page or verse missing → `note` says it is to confirm. */
+export interface KundaliSource {
+  book: string;
+  chapter?: string;
+  verse?: string;
+  page?: number;
+  note?: string;
+  noteHi?: string;
+}
+
+export type YogaCategory =
+  | 'mahapurusha'
+  | 'raja'
+  | 'dhana'
+  | 'lunar'
+  | 'solar'
+  | 'viparita'
+  | 'parivartana'
+  | 'neecha-bhanga'
+  | 'other';
+
+/** A classical yoga found in the chart. */
+export interface KundaliYoga {
+  code: string;
+  category: YogaCategory;
+  effect: 'shubh' | 'ashubh';
+  name: string;
+  nameHi: string;
+  /** The chart fact that forms it, e.g. "Jupiter in house 4 from the Moon". */
+  why: string;
+  whyHi: string;
+  result: string;
+  resultHi: string;
+  grahas: GrahaCode[];
+  /** False when a forming graha is combust or debilitated (without neecha bhanga). */
+  strong: boolean;
+  source: KundaliSource;
+}
+
+export type DoshaStatus = 'present' | 'mild' | 'reduced' | 'absent';
+
+/** A Saturn period over the natal Moon: Sade Sati (12th, 1st, 2nd) or Dhaiya (4th, 8th). */
+export interface SaturnPeriod {
+  kind: 'sade-sati' | 'dhaiya';
+  houses: number[];
+  /** YYYY-MM-DD in the birth time zone. */
+  start: string;
+  end: string;
+  current: boolean;
+}
+
+export interface Dosha {
+  code: 'manglik' | 'kaal-sarp' | 'sade-sati' | 'guru-chandal' | 'grahan';
+  name: string;
+  nameHi: string;
+  /** The dosha is formed in the chart (before any reducing factor). */
+  present: boolean;
+  status: DoshaStatus;
+  note: string;
+  noteHi: string;
+  /** Factors that reduce the dosha, when it is formed. */
+  reductions: { text: string; textHi: string }[];
+  source: KundaliSource;
+  /** Sade Sati only: the Saturn periods over the Moon in this lifetime. */
+  periods?: SaturnPeriod[];
+}
+
+export interface YoginiAntardasha {
+  yogini: string;
+  yoginiHi: string;
+  lord: GrahaCode;
+  start: string;
+  end: string;
+  current: boolean;
+}
+
+/** One Yogini mahadasha; the first starts at birth (its balance). */
+export interface YoginiPeriod {
+  yogini: string;
+  yoginiHi: string;
+  lord: GrahaCode;
+  /** Full length of this yogini, 1..8 years. */
+  years: number;
+  start: string;
+  end: string;
+  current: boolean;
+  /** Only inside the running Yogini (kept light); other periods omit it. */
+  antardashas?: YoginiAntardasha[];
+}
+
+export type DashaTone = 'supportive' | 'mixed' | 'testing';
+
+/** What a graha's dasha tends to bring in this chart, from its houses and dignity. */
+export interface DashaLordMeaning {
+  lord: GrahaCode;
+  name: string;
+  nameHi: string;
+  tone: DashaTone;
+  text: string;
+  textHi: string;
+}
+
+/** How a sub-period lord works with its parent, by its house counted from the parent lord. */
+export interface DashaRelation {
+  code: string;
+  houses: number[];
+  tone: DashaTone;
+  text: string;
+  textHi: string;
+}
+
+export interface DashaMeanings {
+  lords: DashaLordMeaning[];
+  relations: DashaRelation[];
+  source: KundaliSource;
+  notes: { text: string; textHi: string }[];
+}
+
+/** Where a graha comes in among the KP Ruling Planets. */
+export type KpRulerRole =
+  | 'lagna-star'
+  | 'lagna-sign'
+  | 'moon-star'
+  | 'moon-sign'
+  | 'day'
+  | 'lagna-sub';
+
+/** One Ruling Planet at the moment of judgement. */
+export interface KpRuler {
+  graha: GrahaCode;
+  /** Roles it holds, strongest first; holding two or more makes it stronger. */
+  roles: KpRulerRole[];
+  /** For Rahu or Ketu: the Ruling Planet it stands for and how it is linked. */
+  node: { for: GrahaCode; via: 'conjunction' | 'sign' | 'aspect' } | null;
+  /** Retrograde now: gives results only after it turns direct. */
+  retrograde: boolean;
+  /** In the star of a retrograde planet: rejected (KSK). */
+  rejected: boolean;
+}
+
+/** A coming day whose weekday lord, Moon star lord and Moon sign lord are all Ruling Planets. */
+export interface KpRulingDay {
+  date: string;
+  dayLord: GrahaCode;
+  moonStar: GrahaCode;
+  moonSign: GrahaCode;
+  /** Local time (HH:MM) from which the Moon is in that star and sign on that day. */
+  from: string;
+}
+
+/** A stretch of time when the lagna's sign, star and sub lords are all Ruling Planets. */
+export interface KpLagnaWindow {
+  /** Local date and time, YYYY-MM-DDTHH:MM. */
+  start: string;
+  end: string;
+  sign: GrahaCode;
+  star: GrahaCode;
+  sub: GrahaCode;
+}
+
+/** Ruling Planets at one moment and place, with the days and lagna times they point to. */
+export interface KpRulingPlanets {
+  /** Local date and time of judgement, YYYY-MM-DDTHH:MM. */
+  at: string;
+  timeZone: string;
+  place: { id: string; name: string };
+  /** Weekday counted sunrise to sunrise. */
+  weekday: string;
+  lagna: { longitude: number; sign: string; lords: KpLords };
+  moon: { longitude: number; sign: string; nakshatra: string; lords: KpLords };
+  /** Strongest first: lagna star, lagna sign, Moon star, Moon sign, day lord, lagna sub. */
+  rulers: KpRuler[];
+  /** Usable rulers (not rejected), in order. */
+  set: GrahaCode[];
+  days: KpRulingDay[];
+  lagnaWindows: KpLagnaWindow[];
+  notes: KpText[];
+  source: KpSource;
+}
+
+/** How one possible birth lagna agrees with the Ruling Planets and the native's birth star. */
+export interface KpRectifyChecks {
+  /** Lagna sign lord is a Ruling Planet. */
+  sign: boolean;
+  /** Lagna star lord is a Ruling Planet. */
+  star: boolean;
+  /** Lagna sub lord is a Ruling Planet. */
+  sub: boolean;
+  /** Lagna sub-sub lord is a Ruling Planet (tie-breaker). */
+  subSub: boolean;
+  /** Lagna sub lord shows the Moon's star or sign lord, itself or through its star lord. */
+  birthStar: boolean;
+  /** Lagna sub lord sits in a retrograde planet's star: such a lagna is rejected. */
+  retrograde: boolean;
+}
+
+/** Which clock a time was read on: as saved, or (war-time India) as standard IST. */
+export type KpRectifyClock = 'recorded' | 'war-standard';
+
+/** A stretch of birth time whose lagna lords fit the Ruling Planets. */
+export interface KpRectifyCandidate {
+  clock: KpRectifyClock;
+  /** Wall-clock times on that clock, YYYY-MM-DDTHH:mm:ss. */
+  start: string;
+  end: string;
+  /** The suggested moment: the middle of the best sub-sub inside the stretch. */
+  suggested: string;
+  /** The suggested moment as it would be saved on the profile (the place's own clock). */
+  profileTime: string;
+  /** Suggested minus recorded, in minutes, on the same clock. */
+  offsetMinutes: number;
+  /** The saved time falls inside this stretch (same sign, star and sub lords). */
+  includesRecorded: boolean;
+  lords: KpLords;
+  lagnaLongitude: number;
+  lagnaSign: string;
+  checks: KpRectifyChecks;
+  /** Sign, star and sub RPs count 1 each; the sub-sub RP and the birth-star link 0.5 each. */
+  score: number;
+}
+
+/** "Is my birth time right?" by the Ruling Planets at the moment of asking. */
+export interface KpRectification {
+  profileId: string;
+  name: string;
+  recorded: {
+    /** As saved, YYYY-MM-DDTHH:mm:ss. */
+    time: string;
+    lagnaLongitude: number;
+    lagnaSign: string;
+    lords: KpLords;
+    checks: KpRectifyChecks;
+    score: number;
+    /** fits: no candidate scores higher; doubtful: a nearby time fits better. */
+    verdict: 'fits' | 'doubtful';
+  };
+  /** Ruling Planets used for the judgement. */
+  judgement: Pick<
+    KpRulingPlanets,
+    'at' | 'timeZone' | 'place' | 'weekday' | 'rulers' | 'set'
+  >;
+  windowMinutes: number;
+  /** Set when the birth fell in war-time India and both clocks were tested. */
+  warTime: KpText | null;
+  candidates: KpRectifyCandidate[];
+  notes: KpText[];
+  source: KpSource;
+}
+
+/** One of the 249 horary parts: a sub of a star, split again where it crosses a sign. */
+export interface KpHoraryPart {
+  number: number;
+  /** KP sidereal longitude where the part starts (the horary lagna), 0–360°. */
+  start: number;
+  end: number;
+  sign: string;
+  lords: KpLords;
+}
+
+/** Whose question it is: houses are counted from this house (1 = the querent). */
+export interface KpHoraryRelation {
+  key: string;
+  title: string;
+  titleHi: string;
+  house: number;
+  source: KpSource;
+}
+
+/** yes: promised; delayed: with delay or obstacles; no: denied; unclear: the chart is not fit to judge. */
+export type KpHoraryVerdict = 'yes' | 'delayed' | 'no' | 'unclear';
+
+/** KP horary: one question answered from a number 1–249 and the sky at the moment of asking. */
+export interface KpHorary {
+  number: number;
+  topic: { matter: string; title: string; titleHi: string };
+  relation: Pick<KpHoraryRelation, 'key' | 'title' | 'titleHi' | 'house'>;
+  /** Local date and time of judgement, YYYY-MM-DDTHH:MM. */
+  at: string;
+  timeZone: string;
+  place: { id: string; name: string };
+  lagna: KpHoraryPart;
+  /** Cusps from the number at the place; grahas for the moment of judgement. */
+  chart: KpChart;
+  /** Main cusp and houses after counting from the person's house. */
+  cusp: number;
+  favourable: number[];
+  negating: number[];
+  radical: {
+    ok: boolean;
+    lords: GrahaCode[];
+    houses: number[];
+    text: string;
+    textHi: string;
+  };
+  promise: KpPromise;
+  retrograde: { csl: boolean; star: boolean };
+  verdict: KpHoraryVerdict;
+  summary: string;
+  summaryHi: string;
+  reasons: KpText[];
+  rulers: KpRuler[];
+  set: GrahaCode[];
+  /** Significators of the favourable houses that are also Ruling Planets. */
+  fruitful: GrahaCode[];
+  notes: KpText[];
+  source: KpSource;
+}
+
+/** Topics and relations the horary screen offers (bundled from the backend). */
+export interface KpHoraryOptions {
+  count: number;
+  topics: {
+    matter: string;
+    title: string;
+    titleHi: string;
+    note: string;
+    noteHi: string;
+  }[];
+  relations: KpHoraryRelation[];
 }

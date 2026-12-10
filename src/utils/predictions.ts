@@ -6,11 +6,11 @@ import type {
 /** Label and Badge tone for each overall reading. */
 export const PREDICTION_TONES: Record<
   PredictionTone,
-  { label: string; badge: 'success' | 'warning' | 'danger' }
+  { label: string; labelHi: string; badge: 'success' | 'warning' | 'danger' }
 > = {
-  favourable: { label: 'Favourable', badge: 'success' },
-  mixed: { label: 'Mixed', badge: 'warning' },
-  challenging: { label: 'Needs care', badge: 'danger' },
+  favourable: { label: 'Favourable', labelHi: 'अनुकूल', badge: 'success' },
+  mixed: { label: 'Mixed', labelHi: 'मिश्रित', badge: 'warning' },
+  challenging: { label: 'Needs care', labelHi: 'सावधानी', badge: 'danger' },
 };
 
 /** Factors shown before "Show all"; the rest are behind the toggle. */

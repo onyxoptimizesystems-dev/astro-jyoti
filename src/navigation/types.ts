@@ -56,9 +56,12 @@ export type MainStackParamList = {
   [ROUTES.PALM_SCAN]: undefined;
   [ROUTES.PALM_REPORT]: { reportId: string };
 
-  [ROUTES.KUNDALI_FORM]: undefined;
+  /** With a profile id: edit that profile (prefilled); without: add a new one. */
+  [ROUTES.KUNDALI_FORM]: { profileId?: string } | undefined;
   [ROUTES.KUNDALI]: { profileId: string };
   [ROUTES.KP_CHART]: { profileId: string };
+  [ROUTES.KP_RECTIFY]: { profileId: string };
+  [ROUTES.KP_HORARY]: undefined;
   [ROUTES.VARSHPHAL]: { profileId: string };
   [ROUTES.ASTRO_CHAT]: { profileId: string; name: string };
   [ROUTES.KUNDLI_MILAN]: undefined;

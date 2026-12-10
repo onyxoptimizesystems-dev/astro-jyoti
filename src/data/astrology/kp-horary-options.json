@@ -1,0 +1,189 @@
+{
+ "count": 249,
+ "topics": [
+  {
+   "matter": "marriage",
+   "title": "Will the marriage happen?",
+   "titleHi": "क्या विवाह होगा?",
+   "note": "The 7th sub lord linked to 2, 7 or 11 promises it, even if its star lord shows 6, 8 or 12: the sub lord decides.",
+   "noteHi": "सप्तम उप-स्वामी 2, 7 या 11 से जुड़ा हो तो विवाह होगा, चाहे नक्षत्र-स्वामी 6, 8 या 12 दिखाए: उप-स्वामी निर्णायक है।"
+  },
+  {
+   "matter": "job",
+   "title": "Will I get the job?",
+   "titleHi": "क्या नौकरी मिलेगी?",
+   "note": "2, 6, 10 and 11 give the job; 1, 5 and 9 (the 12th from them) take it away.",
+   "noteHi": "2, 6, 10, 11 नौकरी देते हैं; 1, 5, 9 (उनसे बारहवें) इसे रोकते हैं।"
+  },
+  {
+   "matter": "promotion",
+   "title": "Will I get the promotion?",
+   "titleHi": "क्या पदोन्नति होगी?",
+   "note": "The 11th sub lord must be direct, not in a retrograde planet’s star, and signify 2, 6, 10 or 11.",
+   "noteHi": "एकादश उप-स्वामी मार्गी हो, वक्री ग्रह के नक्षत्र में न हो, और 2, 6, 10 या 11 दर्शाए।"
+  },
+  {
+   "matter": "transfer",
+   "title": "Will I be transferred?",
+   "titleHi": "क्या तबादला होगा?",
+   "note": "3, 10 and 12 bring a transfer; a 9 link with them means a distant place.",
+   "noteHi": "3, 10, 12 तबादला देते हैं; इनके साथ 9 का संबंध दूर स्थान दर्शाता है।"
+  },
+  {
+   "matter": "business",
+   "title": "Will the partnership or deal work?",
+   "titleHi": "क्या साझेदारी या सौदा सफल होगा?",
+   "note": "The 7th sub lord linked to 7, 10 and 11 favours the deal; a link to 6 or 12 breaks it.",
+   "noteHi": "सप्तम उप-स्वामी 7, 10, 11 से जुड़ा हो तो सौदा सफल; 6 या 12 से संबंध इसे तोड़ता है।"
+  },
+  {
+   "matter": "money",
+   "title": "Will the money come in?",
+   "titleHi": "क्या धन आएगा?",
+   "note": "The 11th sub lord signifying 2, 6 or 11 brings the money; 5, 8 and 12 drain it.",
+   "noteHi": "एकादश उप-स्वामी 2, 6 या 11 दर्शाए तो धन आता है; 5, 8, 12 इसे घटाते हैं।"
+  },
+  {
+   "matter": "loan",
+   "title": "Will I get the loan?",
+   "titleHi": "क्या ऋण मिलेगा?",
+   "note": "The 6th (the lender’s loss) gives the loan; 8 and 12 mean repaying or lending instead.",
+   "noteHi": "षष्ठ भाव (ऋणदाता की हानि) ऋण देता है; 8 और 12 चुकाना या उधार देना दर्शाते हैं।"
+  },
+  {
+   "matter": "property",
+   "title": "Will I buy the house or land?",
+   "titleHi": "क्या घर या भूमि खरीद पाऊँगा?",
+   "note": "The 4th sub lord linked to 4, 11 and 12 and to Mars gives the property; for a built house, 6 and 9 help.",
+   "noteHi": "चतुर्थ उप-स्वामी 4, 11, 12 और मंगल से जुड़ा हो तो संपत्ति मिलती है; बने हुए घर के लिए 6 और 9 सहायक।"
+  },
+  {
+   "matter": "vehicle",
+   "title": "Will I buy the vehicle?",
+   "titleHi": "क्या वाहन खरीद पाऊँगा?",
+   "note": "As for property, with Venus in place of Mars.",
+   "noteHi": "संपत्ति की तरह, मंगल के स्थान पर शुक्र।"
+  },
+  {
+   "matter": "education",
+   "title": "Will I get the admission?",
+   "titleHi": "क्या प्रवेश मिलेगा?",
+   "note": "4 is study, 9 higher study, 11 success; the 11th sub lord should not be retrograde.",
+   "noteHi": "4 पढ़ाई, 9 उच्च शिक्षा, 11 सफलता; एकादश उप-स्वामी वक्री न हो।"
+  },
+  {
+   "matter": "abroad",
+   "title": "Will I go abroad?",
+   "titleHi": "क्या विदेश जाऊँगा?",
+   "note": "The 12th sub lord, not in a retrograde planet’s star, signifying 3, 9 or 12 takes you abroad.",
+   "noteHi": "द्वादश उप-स्वामी, वक्री ग्रह के नक्षत्र में न हो और 3, 9 या 12 दर्शाए, तो विदेश यात्रा।"
+  },
+  {
+   "matter": "child",
+   "title": "Will we have a child?",
+   "titleHi": "क्या संतान होगी?",
+   "note": "The 5th sub lord linked to 2, 5 and 11, not retrograde and not in a retrograde star, promises a child.",
+   "noteHi": "पंचम उप-स्वामी 2, 5, 11 से जुड़ा, मार्गी और वक्री नक्षत्र में न हो, तो संतान का योग।"
+  },
+  {
+   "matter": "lawsuit",
+   "title": "Will I win the case or appeal?",
+   "titleHi": "क्या मुकदमा या अपील जीतूँगा?",
+   "note": "The 3rd sub lord in the star of a planet signifying 6 and 11 wins; 5 and 12 lose.",
+   "noteHi": "तृतीय उप-स्वामी 6 और 11 दर्शाने वाले ग्रह के नक्षत्र में हो तो जीत; 5 और 12 हार।"
+  },
+  {
+   "matter": "lost-item",
+   "title": "Will I get the lost item back?",
+   "titleHi": "क्या खोई वस्तु वापस मिलेगी?",
+   "note": "2 is the article, 11 its recovery; links to 5, 8 or 12 mean it stays lost.",
+   "noteHi": "2 वस्तु है, 11 उसकी वापसी; 5, 8 या 12 से संबंध हो तो वस्तु नहीं मिलती।"
+  },
+  {
+   "matter": "return",
+   "title": "Will the person come back?",
+   "titleHi": "क्या व्यक्ति लौटेगा?",
+   "note": "Leaving is 3, 9, 12 from the person’s house; return is the 12th from those (2, 8, 11) with the 4th (home).",
+   "noteHi": "जाना उस व्यक्ति के भाव से 3, 9, 12 है; लौटना उनसे बारहवाँ (2, 8, 11) और चतुर्थ (घर) है।"
+  }
+ ],
+ "relations": [
+  {
+   "key": "self",
+   "title": "Myself",
+   "titleHi": "स्वयं",
+   "house": 1,
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 6,
+    "pages": "PDF 58, 86, 208, 227"
+   }
+  },
+  {
+   "key": "younger-sibling",
+   "title": "Younger sibling",
+   "titleHi": "छोटे भाई-बहन",
+   "house": 3,
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 6,
+    "pages": "PDF 58, 86, 208, 227"
+   }
+  },
+  {
+   "key": "mother",
+   "title": "Mother",
+   "titleHi": "माता",
+   "house": 4,
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 6,
+    "pages": "PDF 58, 86, 208, 227"
+   }
+  },
+  {
+   "key": "child",
+   "title": "Child",
+   "titleHi": "संतान",
+   "house": 5,
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 6,
+    "pages": "PDF 58, 86, 208, 227"
+   }
+  },
+  {
+   "key": "spouse",
+   "title": "Spouse or partner",
+   "titleHi": "जीवनसाथी या साथी",
+   "house": 7,
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 6,
+    "pages": "PDF 58, 86, 208, 227"
+   }
+  },
+  {
+   "key": "father",
+   "title": "Father",
+   "titleHi": "पिता",
+   "house": 9,
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 6,
+    "pages": "PDF 58, 86, 208, 227"
+   }
+  },
+  {
+   "key": "elder-sibling",
+   "title": "Elder sibling or friend",
+   "titleHi": "बड़े भाई-बहन या मित्र",
+   "house": 11,
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 6,
+    "pages": "PDF 58, 86, 208, 227"
+   }
+  }
+ ]
+}

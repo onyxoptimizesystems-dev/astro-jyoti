@@ -9,7 +9,12 @@ import {
   useSaveVastuTraceMutation,
   useSuggestVastuTraceMutation,
 } from '@/services/api/modules/vastu';
-import { draftToTrace, parsePlotSize, plotSizeFormFrom, PlotSizeForm } from '@/utils/trace';
+import {
+  draftToTrace,
+  parsePlotSize,
+  plotSizeFormFrom,
+  PlotSizeForm,
+} from '@/utils/trace';
 
 export type TraceStep = 'corners' | 'trace';
 
@@ -19,7 +24,9 @@ export type TraceStep = 'corners' | 'trace';
  */
 export function useTracePhotoFlow(planId: string) {
   const plan = useGetVastuPlanQuery(planId);
-  const project = useGetVastuProjectQuery(plan.data?.projectId ?? '', { skip: !plan.data });
+  const project = useGetVastuProjectQuery(plan.data?.projectId ?? '', {
+    skip: !plan.data,
+  });
   // 409 until the photo has been straightened — that simply means "start with the corners".
   const trace = useGetVastuTraceQuery(planId);
   const [rectify, rectifyState] = useRectifyVastuPhotoMutation();
@@ -31,7 +38,9 @@ export function useTracePhotoFlow(planId: string) {
   const [shown, setShown] = useState({ width: 0, height: 0 });
   const [sizeDraft, setSize] = useState<PlotSizeForm | null>(null);
   const [northDeg, setNorthDeg] = useState(0);
-  const [suggestion, setSuggestion] = useState<TraceSuggestResponse | null>(null);
+  const [suggestion, setSuggestion] = useState<TraceSuggestResponse | null>(
+    null,
+  );
 
   const size = sizeDraft ?? plotSizeFormFrom(project.data?.plotDimensions);
   const step: TraceStep = chosenStep ?? (trace.data ? 'trace' : 'corners');
@@ -66,7 +75,8 @@ export function useTracePhotoFlow(planId: string) {
     try {
       const res = await suggest({ planId, refresh }).unwrap();
       setSuggestion(res);
-      if (res.draft.north?.source === 'drawing') setNorthDeg(res.draft.north.northAngleDeg);
+      if (res.draft.north?.source === 'drawing')
+        setNorthDeg(res.draft.north.northAngleDeg);
     } catch {
       // shown by the screen
     }
@@ -76,7 +86,10 @@ export function useTracePhotoFlow(planId: string) {
   const acceptSuggestion = async () => {
     if (!suggestion) return false;
     try {
-      await save({ planId, trace: draftToTrace(suggestion.draft, northDeg) }).unwrap();
+      await save({
+        planId,
+        trace: draftToTrace(suggestion.draft, northDeg),
+      }).unwrap();
       return true;
     } catch {
       return false;

@@ -1,106 +1,69 @@
 import React from 'react';
 import { StyleSheet } from 'react-native';
 import {
-  AppText,
-  Card,
   FadeInView,
   HeroHeader,
   InfoNote,
-  QueryView,
   Screen,
-  SectionHeader,
-  SkeletonReport,
+  SegmentedControl,
 } from '@/components/common';
-import { ChartLegend, DataTable, KundaliChart } from '@/components/astrology';
+import { KpReportView } from '@/components/astrology';
+import { useKpReport } from '@/hooks/useKpReport';
 import { ROUTES } from '@/navigation/routes';
 import type { MainScreenProps } from '@/navigation/types';
-import { useGetKpChartQuery } from '@/services/api/modules/astrology';
-import { formatDegrees } from '@/utils/astrology';
-import {
-  KP_LORD_HEADERS,
-  kpCuspRows,
-  kpPlanetRows,
-  significatorRows,
-} from '@/utils/kundaliSystems';
-import { DISCLAIMER } from '@/utils/modules';
-import { colors, moduleColors, spacing } from '@/utils/theme';
+import { useAppDispatch, useAppSelector } from '@/redux/hooks';
+import { setLanguage } from '@/redux/slices/appSlice';
+import { ALL_KP_SECTIONS } from '@/utils/kpSections';
+import { bi, KUNDALI_LANGS } from '@/utils/kundaliYogas';
+import { DISCLAIMER, DISCLAIMER_HI } from '@/utils/modules';
+import { moduleColors, spacing } from '@/utils/theme';
 
 const C = moduleColors.astrology;
-/** House / graha, position, then the four lords. */
-const LORD_FLEX = [0.7, 1.6, 0.8, 0.8, 0.8, 0.8];
 
-export function KpScreen({ route }: MainScreenProps<typeof ROUTES.KP_CHART>) {
-  const query = useGetKpChartQuery(route.params.profileId);
+/** The whole KP sub-module on one page (the Kundali KP tab shows it a section at a time). */
+export function KpScreen({
+  route,
+  navigation,
+}: MainScreenProps<typeof ROUTES.KP_CHART>) {
+  const { profileId } = route.params;
+  const report = useKpReport(profileId, ALL_KP_SECTIONS);
+  const lang = useAppSelector(s => s.app.language);
+  const dispatch = useAppDispatch();
   return (
     <Screen
       header={
         <HeroHeader
           eyebrow="कृष्णमूर्ति पद्धति"
           title="KP chart"
-          subtitle={query.data?.name}
+          subtitle={report.chart.data?.name}
           from={C.dark}
           to={C.main}
           back
         />
       }
     >
-      <QueryView query={query} skeleton={<SkeletonReport />}>
-        {kp => (
-          <FadeInView style={styles.gap}>
-            <Card style={styles.center}>
-              <KundaliChart chart={kp.chart} firstHouseLabel="CUSP 1" />
-              <ChartLegend />
-              <AppText
-                variant="caption"
-                color={colors.textMuted}
-                align="center"
-              >
-                Placidus houses · each number is the sign on that cusp ·
-                Krishnamurti ayanamsa {formatDegrees(kp.ayanamsa)}
-              </AppText>
-            </Card>
-            <Card>
-              <SectionHeader
-                title="Cusps"
-                subtitle="Sign, star, sub and sub-sub lord of each house cusp"
-              />
-              <DataTable
-                headers={['#', 'Cusp', ...KP_LORD_HEADERS]}
-                rows={kpCuspRows(kp.cusps)}
-                flex={LORD_FLEX}
-              />
-            </Card>
-            <Card>
-              <SectionHeader title="Planets" subtitle="Lords of each graha" />
-              <DataTable
-                headers={['Graha', 'Position', ...KP_LORD_HEADERS]}
-                rows={kpPlanetRows(kp.planets)}
-                flex={LORD_FLEX}
-              />
-            </Card>
-            <Card>
-              <SectionHeader
-                title="House significators"
-                subtitle="A: in the star of an occupant · B: occupant · C: in the star of the owner · D: owner"
-              />
-              <DataTable
-                headers={['#', 'A', 'B', 'C', 'D']}
-                rows={significatorRows(kp.houseSignificators)}
-                flex={[0.7, 1, 1, 1, 1]}
-              />
-            </Card>
-            {kp.notes.map(n => (
-              <InfoNote key={n} text={n} />
-            ))}
-            <InfoNote text={DISCLAIMER} />
-          </FadeInView>
-        )}
-      </QueryView>
+      <FadeInView style={styles.gap}>
+        <SegmentedControl
+          segments={KUNDALI_LANGS}
+          value={lang}
+          onChange={l => dispatch(setLanguage(l))}
+          color={C.main}
+        />
+        <KpReportView
+          report={report}
+          sections={ALL_KP_SECTIONS}
+          lang={lang}
+          onRectify={() =>
+            navigation.navigate(ROUTES.KP_RECTIFY, { profileId })
+          }
+          onHorary={() => navigation.navigate(ROUTES.KP_HORARY)}
+        />
+        <InfoNote text={bi(lang, DISCLAIMER, DISCLAIMER_HI)} />
+      </FadeInView>
     </Screen>
   );
 }
 
 const styles = StyleSheet.create({
   gap: { gap: spacing.md },
-  center: { alignItems: 'center', gap: spacing.md },
 });

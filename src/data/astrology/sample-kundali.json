@@ -3712,30 +3712,35 @@
  },
  "dashas": [
   {
+   "lord": "Ke",
    "planet": "Ketu",
    "start": "1994-08-17",
    "end": "1998-02-05",
    "current": false,
    "antardashas": [
     {
+     "lord": "Ra",
      "planet": "Rahu",
      "start": "1994-08-17",
      "end": "1995-01-24",
      "current": false
     },
     {
+     "lord": "Ju",
      "planet": "Jupiter",
      "start": "1995-01-24",
      "end": "1995-12-31",
      "current": false
     },
     {
+     "lord": "Sa",
      "planet": "Saturn",
      "start": "1995-12-31",
      "end": "1997-02-08",
      "current": false
     },
     {
+     "lord": "Me",
      "planet": "Mercury",
      "start": "1997-02-08",
      "end": "1998-02-05",
@@ -3744,60 +3749,70 @@
    ]
   },
   {
+   "lord": "Ve",
    "planet": "Venus",
    "start": "1998-02-05",
    "end": "2018-02-05",
    "current": false,
    "antardashas": [
     {
+     "lord": "Ve",
      "planet": "Venus",
      "start": "1998-02-05",
      "end": "2001-06-07",
      "current": false
     },
     {
+     "lord": "Su",
      "planet": "Sun",
      "start": "2001-06-07",
      "end": "2002-06-07",
      "current": false
     },
     {
+     "lord": "Mo",
      "planet": "Moon",
      "start": "2002-06-07",
      "end": "2004-02-06",
      "current": false
     },
     {
+     "lord": "Ma",
      "planet": "Mars",
      "start": "2004-02-06",
      "end": "2005-04-07",
      "current": false
     },
     {
+     "lord": "Ra",
      "planet": "Rahu",
      "start": "2005-04-07",
      "end": "2008-04-07",
      "current": false
     },
     {
+     "lord": "Ju",
      "planet": "Jupiter",
      "start": "2008-04-07",
      "end": "2010-12-07",
      "current": false
     },
     {
+     "lord": "Sa",
      "planet": "Saturn",
      "start": "2010-12-07",
      "end": "2014-02-05",
      "current": false
     },
     {
+     "lord": "Me",
      "planet": "Mercury",
      "start": "2014-02-05",
      "end": "2016-12-06",
      "current": false
     },
     {
+     "lord": "Ke",
      "planet": "Ketu",
      "start": "2016-12-06",
      "end": "2018-02-05",
@@ -3806,60 +3821,70 @@
    ]
   },
   {
+   "lord": "Su",
    "planet": "Sun",
    "start": "2018-02-05",
    "end": "2024-02-06",
    "current": false,
    "antardashas": [
     {
+     "lord": "Su",
      "planet": "Sun",
      "start": "2018-02-05",
      "end": "2018-05-26",
      "current": false
     },
     {
+     "lord": "Mo",
      "planet": "Moon",
      "start": "2018-05-26",
      "end": "2018-11-25",
      "current": false
     },
     {
+     "lord": "Ma",
      "planet": "Mars",
      "start": "2018-11-25",
      "end": "2019-04-01",
      "current": false
     },
     {
+     "lord": "Ra",
      "planet": "Rahu",
      "start": "2019-04-01",
      "end": "2020-02-24",
      "current": false
     },
     {
+     "lord": "Ju",
      "planet": "Jupiter",
      "start": "2020-02-24",
      "end": "2020-12-12",
      "current": false
     },
     {
+     "lord": "Sa",
      "planet": "Saturn",
      "start": "2020-12-12",
      "end": "2021-11-24",
      "current": false
     },
     {
+     "lord": "Me",
      "planet": "Mercury",
      "start": "2021-11-24",
      "end": "2022-10-01",
      "current": false
     },
     {
+     "lord": "Ke",
      "planet": "Ketu",
      "start": "2022-10-01",
      "end": "2023-02-06",
      "current": false
     },
     {
+     "lord": "Ve",
      "planet": "Venus",
      "start": "2023-02-06",
      "end": "2024-02-06",
@@ -3868,122 +3893,727 @@
    ]
   },
   {
+   "lord": "Mo",
    "planet": "Moon",
    "start": "2024-02-06",
    "end": "2034-02-05",
    "current": true,
    "antardashas": [
     {
+     "lord": "Mo",
      "planet": "Moon",
      "start": "2024-02-06",
      "end": "2024-12-06",
-     "current": false
+     "current": false,
+     "pratyantars": [
+      {
+       "lord": "Mo",
+       "planet": "Moon",
+       "start": "2024-02-06",
+       "end": "2024-03-02",
+       "current": false
+      },
+      {
+       "lord": "Ma",
+       "planet": "Mars",
+       "start": "2024-03-02",
+       "end": "2024-03-20",
+       "current": false
+      },
+      {
+       "lord": "Ra",
+       "planet": "Rahu",
+       "start": "2024-03-20",
+       "end": "2024-05-05",
+       "current": false
+      },
+      {
+       "lord": "Ju",
+       "planet": "Jupiter",
+       "start": "2024-05-05",
+       "end": "2024-06-14",
+       "current": false
+      },
+      {
+       "lord": "Sa",
+       "planet": "Saturn",
+       "start": "2024-06-14",
+       "end": "2024-08-01",
+       "current": false
+      },
+      {
+       "lord": "Me",
+       "planet": "Mercury",
+       "start": "2024-08-01",
+       "end": "2024-09-14",
+       "current": false
+      },
+      {
+       "lord": "Ke",
+       "planet": "Ketu",
+       "start": "2024-09-14",
+       "end": "2024-10-01",
+       "current": false
+      },
+      {
+       "lord": "Ve",
+       "planet": "Venus",
+       "start": "2024-10-01",
+       "end": "2024-11-21",
+       "current": false
+      },
+      {
+       "lord": "Su",
+       "planet": "Sun",
+       "start": "2024-11-21",
+       "end": "2024-12-06",
+       "current": false
+      }
+     ]
     },
     {
+     "lord": "Ma",
      "planet": "Mars",
      "start": "2024-12-06",
      "end": "2025-07-07",
-     "current": false
+     "current": false,
+     "pratyantars": [
+      {
+       "lord": "Ma",
+       "planet": "Mars",
+       "start": "2024-12-06",
+       "end": "2024-12-19",
+       "current": false
+      },
+      {
+       "lord": "Ra",
+       "planet": "Rahu",
+       "start": "2024-12-19",
+       "end": "2025-01-20",
+       "current": false
+      },
+      {
+       "lord": "Ju",
+       "planet": "Jupiter",
+       "start": "2025-01-20",
+       "end": "2025-02-17",
+       "current": false
+      },
+      {
+       "lord": "Sa",
+       "planet": "Saturn",
+       "start": "2025-02-17",
+       "end": "2025-03-23",
+       "current": false
+      },
+      {
+       "lord": "Me",
+       "planet": "Mercury",
+       "start": "2025-03-23",
+       "end": "2025-04-22",
+       "current": false
+      },
+      {
+       "lord": "Ke",
+       "planet": "Ketu",
+       "start": "2025-04-22",
+       "end": "2025-05-04",
+       "current": false
+      },
+      {
+       "lord": "Ve",
+       "planet": "Venus",
+       "start": "2025-05-04",
+       "end": "2025-06-09",
+       "current": false
+      },
+      {
+       "lord": "Su",
+       "planet": "Sun",
+       "start": "2025-06-09",
+       "end": "2025-06-20",
+       "current": false
+      },
+      {
+       "lord": "Mo",
+       "planet": "Moon",
+       "start": "2025-06-20",
+       "end": "2025-07-07",
+       "current": false
+      }
+     ]
     },
     {
+     "lord": "Ra",
      "planet": "Rahu",
      "start": "2025-07-07",
      "end": "2027-01-06",
-     "current": true
+     "current": true,
+     "pratyantars": [
+      {
+       "lord": "Ra",
+       "planet": "Rahu",
+       "start": "2025-07-07",
+       "end": "2025-09-27",
+       "current": false
+      },
+      {
+       "lord": "Ju",
+       "planet": "Jupiter",
+       "start": "2025-09-27",
+       "end": "2025-12-10",
+       "current": false
+      },
+      {
+       "lord": "Sa",
+       "planet": "Saturn",
+       "start": "2025-12-10",
+       "end": "2026-03-06",
+       "current": false
+      },
+      {
+       "lord": "Me",
+       "planet": "Mercury",
+       "start": "2026-03-06",
+       "end": "2026-05-23",
+       "current": false
+      },
+      {
+       "lord": "Ke",
+       "planet": "Ketu",
+       "start": "2026-05-23",
+       "end": "2026-06-24",
+       "current": false
+      },
+      {
+       "lord": "Ve",
+       "planet": "Venus",
+       "start": "2026-06-24",
+       "end": "2026-09-23",
+       "current": false
+      },
+      {
+       "lord": "Su",
+       "planet": "Sun",
+       "start": "2026-09-23",
+       "end": "2026-10-21",
+       "current": false
+      },
+      {
+       "lord": "Mo",
+       "planet": "Moon",
+       "start": "2026-10-21",
+       "end": "2026-12-05",
+       "current": false
+      },
+      {
+       "lord": "Ma",
+       "planet": "Mars",
+       "start": "2026-12-05",
+       "end": "2027-01-06",
+       "current": true
+      }
+     ]
     },
     {
+     "lord": "Ju",
      "planet": "Jupiter",
      "start": "2027-01-06",
      "end": "2028-05-07",
-     "current": false
+     "current": false,
+     "pratyantars": [
+      {
+       "lord": "Ju",
+       "planet": "Jupiter",
+       "start": "2027-01-06",
+       "end": "2027-03-12",
+       "current": false
+      },
+      {
+       "lord": "Sa",
+       "planet": "Saturn",
+       "start": "2027-03-12",
+       "end": "2027-05-28",
+       "current": false
+      },
+      {
+       "lord": "Me",
+       "planet": "Mercury",
+       "start": "2027-05-28",
+       "end": "2027-08-05",
+       "current": false
+      },
+      {
+       "lord": "Ke",
+       "planet": "Ketu",
+       "start": "2027-08-05",
+       "end": "2027-09-03",
+       "current": false
+      },
+      {
+       "lord": "Ve",
+       "planet": "Venus",
+       "start": "2027-09-03",
+       "end": "2027-11-23",
+       "current": false
+      },
+      {
+       "lord": "Su",
+       "planet": "Sun",
+       "start": "2027-11-23",
+       "end": "2027-12-17",
+       "current": false
+      },
+      {
+       "lord": "Mo",
+       "planet": "Moon",
+       "start": "2027-12-17",
+       "end": "2028-01-27",
+       "current": false
+      },
+      {
+       "lord": "Ma",
+       "planet": "Mars",
+       "start": "2028-01-27",
+       "end": "2028-02-24",
+       "current": false
+      },
+      {
+       "lord": "Ra",
+       "planet": "Rahu",
+       "start": "2028-02-24",
+       "end": "2028-05-07",
+       "current": false
+      }
+     ]
     },
     {
+     "lord": "Sa",
      "planet": "Saturn",
      "start": "2028-05-07",
      "end": "2029-12-06",
-     "current": false
+     "current": false,
+     "pratyantars": [
+      {
+       "lord": "Sa",
+       "planet": "Saturn",
+       "start": "2028-05-07",
+       "end": "2028-08-07",
+       "current": false
+      },
+      {
+       "lord": "Me",
+       "planet": "Mercury",
+       "start": "2028-08-07",
+       "end": "2028-10-28",
+       "current": false
+      },
+      {
+       "lord": "Ke",
+       "planet": "Ketu",
+       "start": "2028-10-28",
+       "end": "2028-11-30",
+       "current": false
+      },
+      {
+       "lord": "Ve",
+       "planet": "Venus",
+       "start": "2028-11-30",
+       "end": "2029-03-07",
+       "current": false
+      },
+      {
+       "lord": "Su",
+       "planet": "Sun",
+       "start": "2029-03-07",
+       "end": "2029-04-05",
+       "current": false
+      },
+      {
+       "lord": "Mo",
+       "planet": "Moon",
+       "start": "2029-04-05",
+       "end": "2029-05-23",
+       "current": false
+      },
+      {
+       "lord": "Ma",
+       "planet": "Mars",
+       "start": "2029-05-23",
+       "end": "2029-06-26",
+       "current": false
+      },
+      {
+       "lord": "Ra",
+       "planet": "Rahu",
+       "start": "2029-06-26",
+       "end": "2029-09-20",
+       "current": false
+      },
+      {
+       "lord": "Ju",
+       "planet": "Jupiter",
+       "start": "2029-09-20",
+       "end": "2029-12-06",
+       "current": false
+      }
+     ]
     },
     {
+     "lord": "Me",
      "planet": "Mercury",
      "start": "2029-12-06",
      "end": "2031-05-08",
-     "current": false
+     "current": false,
+     "pratyantars": [
+      {
+       "lord": "Me",
+       "planet": "Mercury",
+       "start": "2029-12-06",
+       "end": "2030-02-18",
+       "current": false
+      },
+      {
+       "lord": "Ke",
+       "planet": "Ketu",
+       "start": "2030-02-18",
+       "end": "2030-03-20",
+       "current": false
+      },
+      {
+       "lord": "Ve",
+       "planet": "Venus",
+       "start": "2030-03-20",
+       "end": "2030-06-14",
+       "current": false
+      },
+      {
+       "lord": "Su",
+       "planet": "Sun",
+       "start": "2030-06-14",
+       "end": "2030-07-10",
+       "current": false
+      },
+      {
+       "lord": "Mo",
+       "planet": "Moon",
+       "start": "2030-07-10",
+       "end": "2030-08-22",
+       "current": false
+      },
+      {
+       "lord": "Ma",
+       "planet": "Mars",
+       "start": "2030-08-22",
+       "end": "2030-09-21",
+       "current": false
+      },
+      {
+       "lord": "Ra",
+       "planet": "Rahu",
+       "start": "2030-09-21",
+       "end": "2030-12-08",
+       "current": false
+      },
+      {
+       "lord": "Ju",
+       "planet": "Jupiter",
+       "start": "2030-12-08",
+       "end": "2031-02-15",
+       "current": false
+      },
+      {
+       "lord": "Sa",
+       "planet": "Saturn",
+       "start": "2031-02-15",
+       "end": "2031-05-08",
+       "current": false
+      }
+     ]
     },
     {
+     "lord": "Ke",
      "planet": "Ketu",
      "start": "2031-05-08",
      "end": "2031-12-07",
-     "current": false
+     "current": false,
+     "pratyantars": [
+      {
+       "lord": "Ke",
+       "planet": "Ketu",
+       "start": "2031-05-08",
+       "end": "2031-05-20",
+       "current": false
+      },
+      {
+       "lord": "Ve",
+       "planet": "Venus",
+       "start": "2031-05-20",
+       "end": "2031-06-25",
+       "current": false
+      },
+      {
+       "lord": "Su",
+       "planet": "Sun",
+       "start": "2031-06-25",
+       "end": "2031-07-05",
+       "current": false
+      },
+      {
+       "lord": "Mo",
+       "planet": "Moon",
+       "start": "2031-07-05",
+       "end": "2031-07-23",
+       "current": false
+      },
+      {
+       "lord": "Ma",
+       "planet": "Mars",
+       "start": "2031-07-23",
+       "end": "2031-08-05",
+       "current": false
+      },
+      {
+       "lord": "Ra",
+       "planet": "Rahu",
+       "start": "2031-08-05",
+       "end": "2031-09-06",
+       "current": false
+      },
+      {
+       "lord": "Ju",
+       "planet": "Jupiter",
+       "start": "2031-09-06",
+       "end": "2031-10-04",
+       "current": false
+      },
+      {
+       "lord": "Sa",
+       "planet": "Saturn",
+       "start": "2031-10-04",
+       "end": "2031-11-07",
+       "current": false
+      },
+      {
+       "lord": "Me",
+       "planet": "Mercury",
+       "start": "2031-11-07",
+       "end": "2031-12-07",
+       "current": false
+      }
+     ]
     },
     {
+     "lord": "Ve",
      "planet": "Venus",
      "start": "2031-12-07",
      "end": "2033-08-07",
-     "current": false
+     "current": false,
+     "pratyantars": [
+      {
+       "lord": "Ve",
+       "planet": "Venus",
+       "start": "2031-12-07",
+       "end": "2032-03-17",
+       "current": false
+      },
+      {
+       "lord": "Su",
+       "planet": "Sun",
+       "start": "2032-03-17",
+       "end": "2032-04-17",
+       "current": false
+      },
+      {
+       "lord": "Mo",
+       "planet": "Moon",
+       "start": "2032-04-17",
+       "end": "2032-06-07",
+       "current": false
+      },
+      {
+       "lord": "Ma",
+       "planet": "Mars",
+       "start": "2032-06-07",
+       "end": "2032-07-12",
+       "current": false
+      },
+      {
+       "lord": "Ra",
+       "planet": "Rahu",
+       "start": "2032-07-12",
+       "end": "2032-10-11",
+       "current": false
+      },
+      {
+       "lord": "Ju",
+       "planet": "Jupiter",
+       "start": "2032-10-11",
+       "end": "2033-01-01",
+       "current": false
+      },
+      {
+       "lord": "Sa",
+       "planet": "Saturn",
+       "start": "2033-01-01",
+       "end": "2033-04-07",
+       "current": false
+      },
+      {
+       "lord": "Me",
+       "planet": "Mercury",
+       "start": "2033-04-07",
+       "end": "2033-07-02",
+       "current": false
+      },
+      {
+       "lord": "Ke",
+       "planet": "Ketu",
+       "start": "2033-07-02",
+       "end": "2033-08-07",
+       "current": false
+      }
+     ]
     },
     {
+     "lord": "Su",
      "planet": "Sun",
      "start": "2033-08-07",
      "end": "2034-02-05",
-     "current": false
+     "current": false,
+     "pratyantars": [
+      {
+       "lord": "Su",
+       "planet": "Sun",
+       "start": "2033-08-07",
+       "end": "2033-08-16",
+       "current": false
+      },
+      {
+       "lord": "Mo",
+       "planet": "Moon",
+       "start": "2033-08-16",
+       "end": "2033-08-31",
+       "current": false
+      },
+      {
+       "lord": "Ma",
+       "planet": "Mars",
+       "start": "2033-08-31",
+       "end": "2033-09-11",
+       "current": false
+      },
+      {
+       "lord": "Ra",
+       "planet": "Rahu",
+       "start": "2033-09-11",
+       "end": "2033-10-08",
+       "current": false
+      },
+      {
+       "lord": "Ju",
+       "planet": "Jupiter",
+       "start": "2033-10-08",
+       "end": "2033-11-01",
+       "current": false
+      },
+      {
+       "lord": "Sa",
+       "planet": "Saturn",
+       "start": "2033-11-01",
+       "end": "2033-11-30",
+       "current": false
+      },
+      {
+       "lord": "Me",
+       "planet": "Mercury",
+       "start": "2033-11-30",
+       "end": "2033-12-26",
+       "current": false
+      },
+      {
+       "lord": "Ke",
+       "planet": "Ketu",
+       "start": "2033-12-26",
+       "end": "2034-01-06",
+       "current": false
+      },
+      {
+       "lord": "Ve",
+       "planet": "Venus",
+       "start": "2034-01-06",
+       "end": "2034-02-05",
+       "current": false
+      }
+     ]
     }
    ]
   },
   {
+   "lord": "Ma",
    "planet": "Mars",
    "start": "2034-02-05",
    "end": "2041-02-05",
    "current": false,
    "antardashas": [
     {
+     "lord": "Ma",
      "planet": "Mars",
      "start": "2034-02-05",
      "end": "2034-07-04",
      "current": false
     },
     {
+     "lord": "Ra",
      "planet": "Rahu",
      "start": "2034-07-04",
      "end": "2035-07-23",
      "current": false
     },
     {
+     "lord": "Ju",
      "planet": "Jupiter",
      "start": "2035-07-23",
      "end": "2036-06-28",
      "current": false
     },
     {
+     "lord": "Sa",
      "planet": "Saturn",
      "start": "2036-06-28",
      "end": "2037-08-07",
      "current": false
     },
     {
+     "lord": "Me",
      "planet": "Mercury",
      "start": "2037-08-07",
      "end": "2038-08-04",
      "current": false
     },
     {
+     "lord": "Ke",
      "planet": "Ketu",
      "start": "2038-08-04",
      "end": "2038-12-31",
      "current": false
     },
     {
+     "lord": "Ve",
      "planet": "Venus",
      "start": "2038-12-31",
      "end": "2040-03-01",
      "current": false
     },
     {
+     "lord": "Su",
      "planet": "Sun",
      "start": "2040-03-01",
      "end": "2040-07-07",
      "current": false
     },
     {
+     "lord": "Mo",
      "planet": "Moon",
      "start": "2040-07-07",
      "end": "2041-02-05",
@@ -3992,60 +4622,70 @@
    ]
   },
   {
+   "lord": "Ra",
    "planet": "Rahu",
    "start": "2041-02-05",
    "end": "2059-02-06",
    "current": false,
    "antardashas": [
     {
+     "lord": "Ra",
      "planet": "Rahu",
      "start": "2041-02-05",
      "end": "2043-10-19",
      "current": false
     },
     {
+     "lord": "Ju",
      "planet": "Jupiter",
      "start": "2043-10-19",
      "end": "2046-03-14",
      "current": false
     },
     {
+     "lord": "Sa",
      "planet": "Saturn",
      "start": "2046-03-14",
      "end": "2049-01-18",
      "current": false
     },
     {
+     "lord": "Me",
      "planet": "Mercury",
      "start": "2049-01-18",
      "end": "2051-08-07",
      "current": false
     },
     {
+     "lord": "Ke",
      "planet": "Ketu",
      "start": "2051-08-07",
      "end": "2052-08-25",
      "current": false
     },
     {
+     "lord": "Ve",
      "planet": "Venus",
      "start": "2052-08-25",
      "end": "2055-08-25",
      "current": false
     },
     {
+     "lord": "Su",
      "planet": "Sun",
      "start": "2055-08-25",
      "end": "2056-07-19",
      "current": false
     },
     {
+     "lord": "Mo",
      "planet": "Moon",
      "start": "2056-07-19",
      "end": "2058-01-18",
      "current": false
     },
     {
+     "lord": "Ma",
      "planet": "Mars",
      "start": "2058-01-18",
      "end": "2059-02-06",
@@ -4054,60 +4694,70 @@
    ]
   },
   {
+   "lord": "Ju",
    "planet": "Jupiter",
    "start": "2059-02-06",
    "end": "2075-02-06",
    "current": false,
    "antardashas": [
     {
+     "lord": "Ju",
      "planet": "Jupiter",
      "start": "2059-02-06",
      "end": "2061-03-26",
      "current": false
     },
     {
+     "lord": "Sa",
      "planet": "Saturn",
      "start": "2061-03-26",
      "end": "2063-10-07",
      "current": false
     },
     {
+     "lord": "Me",
      "planet": "Mercury",
      "start": "2063-10-07",
      "end": "2066-01-12",
      "current": false
     },
     {
+     "lord": "Ke",
      "planet": "Ketu",
      "start": "2066-01-12",
      "end": "2066-12-19",
      "current": false
     },
     {
+     "lord": "Ve",
      "planet": "Venus",
      "start": "2066-12-19",
      "end": "2069-08-19",
      "current": false
     },
     {
+     "lord": "Su",
      "planet": "Sun",
      "start": "2069-08-19",
      "end": "2070-06-07",
      "current": false
     },
     {
+     "lord": "Mo",
      "planet": "Moon",
      "start": "2070-06-07",
      "end": "2071-10-07",
      "current": false
     },
     {
+     "lord": "Ma",
      "planet": "Mars",
      "start": "2071-10-07",
      "end": "2072-09-12",
      "current": false
     },
     {
+     "lord": "Ra",
      "planet": "Rahu",
      "start": "2072-09-12",
      "end": "2075-02-06",
@@ -4116,60 +4766,70 @@
    ]
   },
   {
+   "lord": "Sa",
    "planet": "Saturn",
    "start": "2075-02-06",
    "end": "2094-02-05",
    "current": false,
    "antardashas": [
     {
+     "lord": "Sa",
      "planet": "Saturn",
      "start": "2075-02-06",
      "end": "2078-02-08",
      "current": false
     },
     {
+     "lord": "Me",
      "planet": "Mercury",
      "start": "2078-02-08",
      "end": "2080-10-19",
      "current": false
     },
     {
+     "lord": "Ke",
      "planet": "Ketu",
      "start": "2080-10-19",
      "end": "2081-11-27",
      "current": false
     },
     {
+     "lord": "Ve",
      "planet": "Venus",
      "start": "2081-11-27",
      "end": "2085-01-27",
      "current": false
     },
     {
+     "lord": "Su",
      "planet": "Sun",
      "start": "2085-01-27",
      "end": "2086-01-09",
      "current": false
     },
     {
+     "lord": "Mo",
      "planet": "Moon",
      "start": "2086-01-09",
      "end": "2087-08-10",
      "current": false
     },
     {
+     "lord": "Ma",
      "planet": "Mars",
      "start": "2087-08-10",
      "end": "2088-09-18",
      "current": false
     },
     {
+     "lord": "Ra",
      "planet": "Rahu",
      "start": "2088-09-18",
      "end": "2091-07-26",
      "current": false
     },
     {
+     "lord": "Ju",
      "planet": "Jupiter",
      "start": "2091-07-26",
      "end": "2094-02-05",
@@ -4178,60 +4838,70 @@
    ]
   },
   {
+   "lord": "Me",
    "planet": "Mercury",
    "start": "2094-02-05",
    "end": "2111-02-07",
    "current": false,
    "antardashas": [
     {
+     "lord": "Me",
      "planet": "Mercury",
      "start": "2094-02-05",
      "end": "2096-07-04",
      "current": false
     },
     {
+     "lord": "Ke",
      "planet": "Ketu",
      "start": "2096-07-04",
      "end": "2097-07-01",
      "current": false
     },
     {
+     "lord": "Ve",
      "planet": "Venus",
      "start": "2097-07-01",
      "end": "2100-05-02",
      "current": false
     },
     {
+     "lord": "Su",
      "planet": "Sun",
      "start": "2100-05-02",
      "end": "2101-03-09",
      "current": false
     },
     {
+     "lord": "Mo",
      "planet": "Moon",
      "start": "2101-03-09",
      "end": "2102-08-08",
      "current": false
     },
     {
+     "lord": "Ma",
      "planet": "Mars",
      "start": "2102-08-08",
      "end": "2103-08-05",
      "current": false
     },
     {
+     "lord": "Ra",
      "planet": "Rahu",
      "start": "2103-08-05",
      "end": "2106-02-22",
      "current": false
     },
     {
+     "lord": "Ju",
      "planet": "Jupiter",
      "start": "2106-02-22",
      "end": "2108-05-29",
      "current": false
     },
     {
+     "lord": "Sa",
      "planet": "Saturn",
      "start": "2108-05-29",
      "end": "2111-02-07",
@@ -4240,186 +4910,1711 @@
    ]
   }
  ],
+ "yogini": [
+  {
+   "yogini": "Ulka",
+   "yoginiHi": "उल्का",
+   "lord": "Sa",
+   "years": 6,
+   "start": "1994-08-17",
+   "end": "1997-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Siddha",
+   "yoginiHi": "सिद्धा",
+   "lord": "Ve",
+   "years": 7,
+   "start": "1997-08-08",
+   "end": "2004-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Sankata",
+   "yoginiHi": "संकटा",
+   "lord": "Ra",
+   "years": 8,
+   "start": "2004-08-08",
+   "end": "2012-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Mangala",
+   "yoginiHi": "मंगला",
+   "lord": "Mo",
+   "years": 1,
+   "start": "2012-08-08",
+   "end": "2013-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Pingala",
+   "yoginiHi": "पिंगला",
+   "lord": "Su",
+   "years": 2,
+   "start": "2013-08-08",
+   "end": "2015-08-09",
+   "current": false
+  },
+  {
+   "yogini": "Dhanya",
+   "yoginiHi": "धान्या",
+   "lord": "Ju",
+   "years": 3,
+   "start": "2015-08-09",
+   "end": "2018-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Bhramari",
+   "yoginiHi": "भ्रामरी",
+   "lord": "Ma",
+   "years": 4,
+   "start": "2018-08-08",
+   "end": "2022-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Bhadrika",
+   "yoginiHi": "भद्रिका",
+   "lord": "Me",
+   "years": 5,
+   "start": "2022-08-08",
+   "end": "2027-08-09",
+   "current": true,
+   "antardashas": [
+    {
+     "yogini": "Bhadrika",
+     "yoginiHi": "भद्रिका",
+     "lord": "Me",
+     "start": "2022-08-08",
+     "end": "2023-04-19",
+     "current": false
+    },
+    {
+     "yogini": "Ulka",
+     "yoginiHi": "उल्का",
+     "lord": "Sa",
+     "start": "2023-04-19",
+     "end": "2024-02-17",
+     "current": false
+    },
+    {
+     "yogini": "Siddha",
+     "yoginiHi": "सिद्धा",
+     "lord": "Ve",
+     "start": "2024-02-17",
+     "end": "2025-02-06",
+     "current": false
+    },
+    {
+     "yogini": "Sankata",
+     "yoginiHi": "संकटा",
+     "lord": "Ra",
+     "start": "2025-02-06",
+     "end": "2026-03-19",
+     "current": false
+    },
+    {
+     "yogini": "Mangala",
+     "yoginiHi": "मंगला",
+     "lord": "Mo",
+     "start": "2026-03-19",
+     "end": "2026-05-09",
+     "current": false
+    },
+    {
+     "yogini": "Pingala",
+     "yoginiHi": "पिंगला",
+     "lord": "Su",
+     "start": "2026-05-09",
+     "end": "2026-08-19",
+     "current": false
+    },
+    {
+     "yogini": "Dhanya",
+     "yoginiHi": "धान्या",
+     "lord": "Ju",
+     "start": "2026-08-19",
+     "end": "2027-01-18",
+     "current": true
+    },
+    {
+     "yogini": "Bhramari",
+     "yoginiHi": "भ्रामरी",
+     "lord": "Ma",
+     "start": "2027-01-18",
+     "end": "2027-08-09",
+     "current": false
+    }
+   ]
+  },
+  {
+   "yogini": "Ulka",
+   "yoginiHi": "उल्का",
+   "lord": "Sa",
+   "years": 6,
+   "start": "2027-08-09",
+   "end": "2033-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Siddha",
+   "yoginiHi": "सिद्धा",
+   "lord": "Ve",
+   "years": 7,
+   "start": "2033-08-08",
+   "end": "2040-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Sankata",
+   "yoginiHi": "संकटा",
+   "lord": "Ra",
+   "years": 8,
+   "start": "2040-08-08",
+   "end": "2048-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Mangala",
+   "yoginiHi": "मंगला",
+   "lord": "Mo",
+   "years": 1,
+   "start": "2048-08-08",
+   "end": "2049-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Pingala",
+   "yoginiHi": "पिंगला",
+   "lord": "Su",
+   "years": 2,
+   "start": "2049-08-08",
+   "end": "2051-08-09",
+   "current": false
+  },
+  {
+   "yogini": "Dhanya",
+   "yoginiHi": "धान्या",
+   "lord": "Ju",
+   "years": 3,
+   "start": "2051-08-09",
+   "end": "2054-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Bhramari",
+   "yoginiHi": "भ्रामरी",
+   "lord": "Ma",
+   "years": 4,
+   "start": "2054-08-08",
+   "end": "2058-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Bhadrika",
+   "yoginiHi": "भद्रिका",
+   "lord": "Me",
+   "years": 5,
+   "start": "2058-08-08",
+   "end": "2063-08-09",
+   "current": false
+  },
+  {
+   "yogini": "Ulka",
+   "yoginiHi": "उल्का",
+   "lord": "Sa",
+   "years": 6,
+   "start": "2063-08-09",
+   "end": "2069-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Siddha",
+   "yoginiHi": "सिद्धा",
+   "lord": "Ve",
+   "years": 7,
+   "start": "2069-08-08",
+   "end": "2076-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Sankata",
+   "yoginiHi": "संकटा",
+   "lord": "Ra",
+   "years": 8,
+   "start": "2076-08-08",
+   "end": "2084-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Mangala",
+   "yoginiHi": "मंगला",
+   "lord": "Mo",
+   "years": 1,
+   "start": "2084-08-08",
+   "end": "2085-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Pingala",
+   "yoginiHi": "पिंगला",
+   "lord": "Su",
+   "years": 2,
+   "start": "2085-08-08",
+   "end": "2087-08-09",
+   "current": false
+  },
+  {
+   "yogini": "Dhanya",
+   "yoginiHi": "धान्या",
+   "lord": "Ju",
+   "years": 3,
+   "start": "2087-08-09",
+   "end": "2090-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Bhramari",
+   "yoginiHi": "भ्रामरी",
+   "lord": "Ma",
+   "years": 4,
+   "start": "2090-08-08",
+   "end": "2094-08-08",
+   "current": false
+  },
+  {
+   "yogini": "Bhadrika",
+   "yoginiHi": "भद्रिका",
+   "lord": "Me",
+   "years": 5,
+   "start": "2094-08-08",
+   "end": "2099-08-09",
+   "current": false
+  },
+  {
+   "yogini": "Ulka",
+   "yoginiHi": "उल्का",
+   "lord": "Sa",
+   "years": 6,
+   "start": "2099-08-09",
+   "end": "2105-08-09",
+   "current": false
+  },
+  {
+   "yogini": "Siddha",
+   "yoginiHi": "सिद्धा",
+   "lord": "Ve",
+   "years": 7,
+   "start": "2105-08-09",
+   "end": "2112-08-09",
+   "current": false
+  },
+  {
+   "yogini": "Sankata",
+   "yoginiHi": "संकटा",
+   "lord": "Ra",
+   "years": 8,
+   "start": "2112-08-09",
+   "end": "2120-08-09",
+   "current": false
+  }
+ ],
+ "dashaMeanings": {
+  "lords": [
+   {
+    "lord": "Ke",
+    "name": "Ketu",
+    "nameHi": "केतु",
+    "tone": "mixed",
+    "text": "Ketu sits in house 9 (fortune, teachers and dharma) and acts for its sign lord, Mars. In a neutral sign, results follow effort. From a kendra or trikona, its period tends to bring these matters forward.",
+    "textHi": "केतु भाव 9 (भाग्य, गुरु और धर्म) में हैं और अपने राशि-स्वामी मंगल के अनुसार फल देते हैं। सम राशि में होने से फल प्रयास के अनुसार मिलते हैं। केन्द्र या त्रिकोण में होने से इसकी दशा में ये विषय आगे बढ़ते हैं।"
+   },
+   {
+    "lord": "Ve",
+    "name": "Venus",
+    "nameHi": "शुक्र",
+    "tone": "testing",
+    "text": "Venus rules house 3 (courage, siblings and effort) and house 10 (career and status) and sits in house 2 (family, speech and savings). Debilitated, it gives its best after patience and steady work.",
+    "textHi": "शुक्र भाव 3 (पराक्रम, भाई-बहन और प्रयास) और भाव 10 (कर्म और प्रतिष्ठा) के स्वामी हैं और भाव 2 (परिवार, वाणी और संचित धन) में स्थित हैं। नीच का होने से यह धैर्य और निरंतर परिश्रम के बाद अच्छा फल देता है।"
+   },
+   {
+    "lord": "Su",
+    "name": "Sun",
+    "nameHi": "सूर्य",
+    "tone": "supportive",
+    "text": "Sun rules house 1 (self and health) and sits in house 1 (self and health). In its own sign, it acts with confidence. From a kendra or trikona, its period tends to bring these matters forward.",
+    "textHi": "सूर्य भाव 1 (स्वयं और स्वास्थ्य) के स्वामी हैं और भाव 1 (स्वयं और स्वास्थ्य) में स्थित हैं। स्वराशि में होने से यह आत्मविश्वास से फल देता है। केन्द्र या त्रिकोण में होने से इसकी दशा में ये विषय आगे बढ़ते हैं।"
+   },
+   {
+    "lord": "Mo",
+    "name": "Moon",
+    "nameHi": "चन्द्र",
+    "tone": "mixed",
+    "text": "Moon rules house 12 (expenses, travel abroad and rest) and sits in house 5 (learning, children and creativity). In a neutral sign, results follow effort. From a kendra or trikona, its period tends to bring these matters forward.",
+    "textHi": "चन्द्र भाव 12 (व्यय, विदेश यात्रा और विश्राम) के स्वामी हैं और भाव 5 (विद्या, संतान और रचनात्मकता) में स्थित हैं। सम राशि में होने से फल प्रयास के अनुसार मिलते हैं। केन्द्र या त्रिकोण में होने से इसकी दशा में ये विषय आगे बढ़ते हैं।"
+   },
+   {
+    "lord": "Ma",
+    "name": "Mars",
+    "nameHi": "मंगल",
+    "tone": "testing",
+    "text": "Mars rules house 4 (home, mother and comforts) and house 9 (fortune, teachers and dharma) and sits in house 11 (gains and friends). In an enemy's sign, results may need more effort.",
+    "textHi": "मंगल भाव 4 (घर, माता और सुख) और भाव 9 (भाग्य, गुरु और धर्म) के स्वामी हैं और भाव 11 (लाभ और मित्र) में स्थित हैं। शत्रु राशि में होने से फल के लिए अधिक प्रयास लग सकता है।"
+   },
+   {
+    "lord": "Ra",
+    "name": "Rahu",
+    "nameHi": "राहु",
+    "tone": "mixed",
+    "text": "Rahu sits in house 3 (courage, siblings and effort) and acts for its sign lord, Venus. In a neutral sign, results follow effort.",
+    "textHi": "राहु भाव 3 (पराक्रम, भाई-बहन और प्रयास) में हैं और अपने राशि-स्वामी शुक्र के अनुसार फल देते हैं। सम राशि में होने से फल प्रयास के अनुसार मिलते हैं।"
+   },
+   {
+    "lord": "Ju",
+    "name": "Jupiter",
+    "nameHi": "गुरु",
+    "tone": "testing",
+    "text": "Jupiter rules house 5 (learning, children and creativity) and house 8 (change, research and hidden matters) and sits in house 3 (courage, siblings and effort). In an enemy's sign, results may need more effort.",
+    "textHi": "गुरु भाव 5 (विद्या, संतान और रचनात्मकता) और भाव 8 (परिवर्तन, शोध और रहस्य) के स्वामी हैं और भाव 3 (पराक्रम, भाई-बहन और प्रयास) में स्थित हैं। शत्रु राशि में होने से फल के लिए अधिक प्रयास लग सकता है।"
+   },
+   {
+    "lord": "Sa",
+    "name": "Saturn",
+    "nameHi": "शनि",
+    "tone": "supportive",
+    "text": "Saturn rules house 6 (work, rivals and health routines) and house 7 (partnership and marriage) and sits in house 7 (partnership and marriage). In its own sign, it acts with confidence. From a kendra or trikona, its period tends to bring these matters forward.",
+    "textHi": "शनि भाव 6 (सेवा, प्रतिस्पर्धा और दिनचर्या) और भाव 7 (साझेदारी और विवाह) के स्वामी हैं और भाव 7 (साझेदारी और विवाह) में स्थित हैं। स्वराशि में होने से यह आत्मविश्वास से फल देता है। केन्द्र या त्रिकोण में होने से इसकी दशा में ये विषय आगे बढ़ते हैं।"
+   },
+   {
+    "lord": "Me",
+    "name": "Mercury",
+    "nameHi": "बुध",
+    "tone": "mixed",
+    "text": "Mercury rules house 2 (family, speech and savings) and house 11 (gains and friends) and sits in house 1 (self and health). In a friend's sign, it finds support. From a kendra or trikona, its period tends to bring these matters forward. Being close to the Sun (combust), its results may come more quietly.",
+    "textHi": "बुध भाव 2 (परिवार, वाणी और संचित धन) और भाव 11 (लाभ और मित्र) के स्वामी हैं और भाव 1 (स्वयं और स्वास्थ्य) में स्थित हैं। मित्र राशि में होने से इसे सहयोग मिलता है। केन्द्र या त्रिकोण में होने से इसकी दशा में ये विषय आगे बढ़ते हैं। सूर्य के निकट (अस्त) होने से इसके फल धीरे-धीरे मिल सकते हैं।"
+   }
+  ],
+  "relations": [
+   {
+    "code": "together",
+    "houses": [
+     1
+    ],
+    "tone": "mixed",
+    "text": "The sub-period lord sits with the main period lord, so the two blend their results.",
+    "textHi": "उप-दशा स्वामी मुख्य दशा स्वामी के साथ है, इसलिए दोनों के फल मिलकर आते हैं।"
+   },
+   {
+    "code": "kendra-trikona",
+    "houses": [
+     4,
+     5,
+     7,
+     9,
+     10
+    ],
+    "tone": "supportive",
+    "text": "The sub-period lord is in a kendra or trikona from the main period lord, so this time tends to support the main period.",
+    "textHi": "उप-दशा स्वामी मुख्य दशा स्वामी से केन्द्र या त्रिकोण में है, इसलिए यह समय मुख्य दशा का सहयोग करता है।"
+   },
+   {
+    "code": "effort-gain",
+    "houses": [
+     2,
+     3,
+     11
+    ],
+    "tone": "mixed",
+    "text": "The sub-period lord is in the 2nd, 3rd or 11th from the main period lord: effort brings gains, with some ups and downs.",
+    "textHi": "उप-दशा स्वामी मुख्य दशा स्वामी से द्वितीय, तृतीय या एकादश में है: प्रयास से लाभ, कुछ उतार-चढ़ाव के साथ।"
+   },
+   {
+    "code": "dusthana",
+    "houses": [
+     6,
+     8,
+     12
+    ],
+    "tone": "testing",
+    "text": "The sub-period lord is in the 6th, 8th or 12th from the main period lord, so this time may bring friction or delays; keep plans flexible.",
+    "textHi": "उप-दशा स्वामी मुख्य दशा स्वामी से षष्ठ, अष्टम या द्वादश में है, इसलिए इस समय कुछ रुकावट या देरी हो सकती है; योजनाओं में लचीलापन रखें।"
+   }
+  ],
+  "source": {
+   "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+   "chapter": "Effects of the dashas and antardashas (chapter numbers to confirm)",
+   "note": "Provisional: chapter, verse and page to confirm in expert review",
+   "noteHi": "अस्थायी: अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+  },
+  "notes": [
+   {
+    "text": "Each period is read from its lord: the houses it rules and occupies, its dignity, and for a sub-period its position from the main period lord. These are tendencies, not fixed events.",
+    "textHi": "हर दशा उसके स्वामी से पढ़ी गई है: वह किन भावों का स्वामी है और कहाँ बैठा है, उसकी गरिमा, और उप-दशा में मुख्य दशा स्वामी से उसकी स्थिति। ये प्रवृत्तियाँ हैं, निश्चित घटनाएँ नहीं।"
+   },
+   {
+    "text": "Yogini dasha is a shorter 36-year cycle that many astrologers use alongside Vimshottari to confirm timing.",
+    "textHi": "योगिनी दशा 36 वर्ष का छोटा चक्र है, जिसे कई ज्योतिषी समय की पुष्टि के लिए विंशोत्तरी के साथ देखते हैं।"
+   }
+  ]
+ },
  "doshas": [
   {
+   "code": "manglik",
    "name": "Manglik",
+   "nameHi": "मांगलिक",
+   "source": {
+    "book": "Popular almanac tradition",
+    "note": "Kuja dosha as used in marriage matching; not a single classical verse",
+    "noteHi": "विवाह मिलान में प्रचलित कुज दोष; कोई एक शास्त्रीय श्लोक नहीं"
+   },
    "present": false,
-   "note": "Mars in house 11 from the lagna and 7 from the Moon — mild (from the Moon only)."
+   "status": "mild",
+   "note": "Mars in house 11 from the lagna and 7 from the Moon — mild (from the Moon only).",
+   "noteHi": "मंगल लग्न से भाव 11 और चन्द्र से भाव 7 में — हल्का (केवल चन्द्र से)।",
+   "reductions": [
+    {
+     "text": "Jupiter is with Mars or aspects it.",
+     "textHi": "गुरु मंगल के साथ है या उसे देखता है।"
+    }
+   ]
   },
   {
+   "code": "kaal-sarp",
    "name": "Kaal Sarp",
+   "nameHi": "कालसर्प",
+   "source": {
+    "book": "Popular almanac tradition",
+    "note": "A modern almanac yoga; classical texts do not name it",
+    "noteHi": "आधुनिक पंचांग परंपरा; शास्त्रीय ग्रंथों में इसका नाम नहीं है"
+   },
    "present": false,
-   "note": "Grahas fall on both sides of the Rahu–Ketu axis."
+   "status": "absent",
+   "note": "Grahas fall on both sides of the Rahu–Ketu axis.",
+   "noteHi": "ग्रह राहु–केतु अक्ष के दोनों ओर हैं।",
+   "reductions": []
   },
   {
+   "code": "sade-sati",
    "name": "Sade Sati",
+   "nameHi": "साढ़ेसाती",
+   "source": {
+    "book": "Phaladeepika (Mantreswara)",
+    "chapter": "Ch. 26, Gochara (transits)",
+    "note": "Verse and page to confirm in expert review",
+    "noteHi": "श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   },
    "present": false,
-   "note": "Saturn now transits Meena, house 4 from the Moon — not in Sade Sati."
+   "status": "mild",
+   "note": "Saturn now transits Meena, house 4 from the Moon — Dhaiya (Kantaka Shani, 4th).",
+   "noteHi": "शनि अभी मीन में, चन्द्र से भाव 4 में — ढैया (कंटक शनि, चतुर्थ)।",
+   "reductions": [],
+   "periods": [
+    {
+     "kind": "dhaiya",
+     "houses": [
+      4
+     ],
+     "start": "1995-06-02",
+     "end": "1998-04-17",
+     "current": false
+    },
+    {
+     "kind": "dhaiya",
+     "houses": [
+      8
+     ],
+     "start": "2004-09-06",
+     "end": "2007-07-16",
+     "current": false
+    },
+    {
+     "kind": "sade-sati",
+     "houses": [
+      12,
+      1,
+      2
+     ],
+     "start": "2014-11-02",
+     "end": "2023-01-17",
+     "current": false
+    },
+    {
+     "kind": "dhaiya",
+     "houses": [
+      4
+     ],
+     "start": "2025-03-29",
+     "end": "2028-02-23",
+     "current": true
+    },
+    {
+     "kind": "dhaiya",
+     "houses": [
+      8
+     ],
+     "start": "2034-07-13",
+     "end": "2036-08-27",
+     "current": false
+    },
+    {
+     "kind": "sade-sati",
+     "houses": [
+      12,
+      1,
+      2
+     ],
+     "start": "2043-12-11",
+     "end": "2052-02-25",
+     "current": false
+    },
+    {
+     "kind": "dhaiya",
+     "houses": [
+      4
+     ],
+     "start": "2054-05-14",
+     "end": "2057-04-07",
+     "current": false
+    },
+    {
+     "kind": "dhaiya",
+     "houses": [
+      8
+     ],
+     "start": "2063-08-24",
+     "end": "2066-07-03",
+     "current": false
+    },
+    {
+     "kind": "sade-sati",
+     "houses": [
+      12,
+      1,
+      2
+     ],
+     "start": "2073-02-05",
+     "end": "2082-01-07",
+     "current": false
+    },
+    {
+     "kind": "dhaiya",
+     "houses": [
+      4
+     ],
+     "start": "2084-03-20",
+     "end": "2087-02-08",
+     "current": false
+    },
+    {
+     "kind": "dhaiya",
+     "houses": [
+      8
+     ],
+     "start": "2093-07-02",
+     "end": "2094-08-17",
+     "current": false
+    }
+   ]
+  },
+  {
+   "code": "guru-chandal",
+   "name": "Guru Chandal",
+   "nameHi": "गुरु चाण्डाल",
+   "source": {
+    "book": "Popular almanac tradition",
+    "note": "Jupiter with Rahu, as named in almanacs",
+    "noteHi": "गुरु और राहु की युति, पंचांग परंपरा अनुसार"
+   },
+   "present": true,
+   "status": "present",
+   "note": "Jupiter and Rahu together in Tula (house 3).",
+   "noteHi": "गुरु और राहु तुला (भाव 3) में एक साथ।",
+   "reductions": []
+  },
+  {
+   "code": "grahan",
+   "name": "Grahan",
+   "nameHi": "ग्रहण",
+   "source": {
+    "book": "Popular almanac tradition",
+    "note": "Sun or Moon with Rahu or Ketu, as named in almanacs",
+    "noteHi": "सूर्य या चन्द्र की राहु/केतु से युति, पंचांग परंपरा अनुसार"
+   },
+   "present": false,
+   "status": "absent",
+   "note": "Neither the Sun nor the Moon is with Rahu or Ketu.",
+   "noteHi": "सूर्य या चन्द्र राहु/केतु के साथ नहीं हैं।",
+   "reductions": []
+  }
+ ],
+ "yogas": [
+  {
+   "code": "YOGA-SASA",
+   "category": "mahapurusha",
+   "effect": "shubh",
+   "name": "Sasa yoga",
+   "nameHi": "शश योग",
+   "why": "Saturn in house 7 (a kendra), in its own sign Kumbha.",
+   "whyHi": "शनि भाव 7 (केन्द्र) में, कुम्भ राशि में (स्वराशि)।",
+   "result": "Saturn gives endurance, discipline and the ability to manage people and large tasks.",
+   "resultHi": "शनि धैर्य, अनुशासन और लोगों व बड़े कार्यों को सँभालने की क्षमता देता है।",
+   "grahas": [
+    "Sa"
+   ],
+   "strong": true,
+   "source": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Ch. 75, Pancha Mahapurusha Yogas",
+    "note": "Verse and page to confirm in expert review",
+    "noteHi": "श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  },
+  {
+   "code": "YOGA-AMALA",
+   "category": "other",
+   "effect": "shubh",
+   "name": "Amala yoga",
+   "nameHi": "अमल योग",
+   "why": "Venus in the 10th house from the lagna or the Moon.",
+   "whyHi": "शुक्र लग्न या चन्द्र से दशम भाव में।",
+   "result": "A benefic in the 10th favours a clean reputation and work that earns lasting respect.",
+   "resultHi": "दशम में शुभ ग्रह निर्मल यश और स्थायी सम्मान देने वाले कर्म का संकेत है।",
+   "grahas": [
+    "Ve"
+   ],
+   "strong": true,
+   "source": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Ch. 36, Various Yogas",
+    "note": "Verse and page to confirm in expert review",
+    "noteHi": "श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  },
+  {
+   "code": "YOGA-VESI",
+   "category": "solar",
+   "effect": "shubh",
+   "name": "Vesi yoga",
+   "nameHi": "वेशि योग",
+   "why": "Venus in the 2nd from the Sun.",
+   "whyHi": "सूर्य से द्वितीय में शुक्र।",
+   "result": "A graha after the Sun supports a truthful, balanced nature and steady effort.",
+   "resultHi": "सूर्य से आगे ग्रह सत्यनिष्ठ, संतुलित स्वभाव और निरंतर प्रयास का संकेत है।",
+   "grahas": [
+    "Su"
+   ],
+   "strong": true,
+   "source": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Ch. 38, Solar Yogas",
+    "note": "Verse and page to confirm in expert review",
+    "noteHi": "श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  },
+  {
+   "code": "YOGA-RAJA-KT",
+   "category": "raja",
+   "effect": "shubh",
+   "name": "Raja yoga (kendra–trikona)",
+   "nameHi": "राजयोग (केन्द्र–त्रिकोण)",
+   "why": "Lord of house 1 (Sun) and lord of house 7 (Saturn) aspect each other.",
+   "whyHi": "भाव 1 के स्वामी (सूर्य) और भाव 7 के स्वामी (शनि) एक-दूसरे को देखते हैं।",
+   "result": "The lords of action and fortune joining supports rise in status, especially in their dashas.",
+   "resultHi": "कर्म और भाग्य के स्वामियों का संबंध पद-प्रतिष्ठा में उन्नति देता है, विशेषकर उनकी दशा में।",
+   "grahas": [
+    "Su",
+    "Sa"
+   ],
+   "strong": true,
+   "source": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Ch. 39, Raja Yogas",
+    "note": "Verse and page to confirm in expert review",
+    "noteHi": "श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  },
+  {
+   "code": "YOGA-YOGAKARAKA",
+   "category": "raja",
+   "effect": "shubh",
+   "name": "Yogakaraka graha",
+   "nameHi": "योगकारक ग्रह",
+   "why": "Mars rules houses 4 & 9.",
+   "whyHi": "मंगल भाव 4 & 9 के स्वामी हैं।",
+   "result": "One graha rules both a kendra and a trikona; its dasha and placement carry extra weight for success.",
+   "resultHi": "एक ग्रह केन्द्र और त्रिकोण दोनों का स्वामी है; उसकी दशा और स्थिति सफलता के लिए विशेष महत्त्व रखती है।",
+   "grahas": [
+    "Ma"
+   ],
+   "strong": true,
+   "source": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Ch. 39, Raja Yogas",
+    "note": "Verse and page to confirm in expert review",
+    "noteHi": "श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  },
+  {
+   "code": "YOGA-DHANA",
+   "category": "dhana",
+   "effect": "shubh",
+   "name": "Dhana yoga",
+   "nameHi": "धन योग",
+   "why": "Lord of house 1 (Sun) and lord of house 2 (Mercury) sit together.",
+   "whyHi": "भाव 1 के स्वामी (सूर्य) और भाव 2 के स्वामी (बुध) एक साथ स्थित हैं।",
+   "result": "Wealth houses joining supports earning and saving, more so in the dashas of these lords.",
+   "resultHi": "धन भावों का संबंध कमाई और बचत में सहायक है, विशेषकर इन स्वामियों की दशा में।",
+   "grahas": [
+    "Su",
+    "Me"
+   ],
+   "strong": false,
+   "source": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Ch. 41, Combinations for Wealth",
+    "note": "Verse and page to confirm in expert review",
+    "noteHi": "श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  },
+  {
+   "code": "YOGA-DHANA",
+   "category": "dhana",
+   "effect": "shubh",
+   "name": "Dhana yoga",
+   "nameHi": "धन योग",
+   "why": "Lord of house 1 (Sun) and lord of house 11 (Mercury) sit together.",
+   "whyHi": "भाव 1 के स्वामी (सूर्य) और भाव 11 के स्वामी (बुध) एक साथ स्थित हैं।",
+   "result": "Wealth houses joining supports earning and saving, more so in the dashas of these lords.",
+   "resultHi": "धन भावों का संबंध कमाई और बचत में सहायक है, विशेषकर इन स्वामियों की दशा में।",
+   "grahas": [
+    "Su",
+    "Me"
+   ],
+   "strong": false,
+   "source": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Ch. 41, Combinations for Wealth",
+    "note": "Verse and page to confirm in expert review",
+    "noteHi": "श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  },
+  {
+   "code": "YOGA-NEECHA-BHANGA",
+   "category": "neecha-bhanga",
+   "effect": "shubh",
+   "name": "Neecha Bhanga yoga",
+   "nameHi": "नीचभंग योग",
+   "why": "Venus is debilitated in Kanya, but its sign lord or exaltation lord is in a kendra from the lagna or Moon.",
+   "whyHi": "शुक्र कन्या में नीच है, पर इसका राशि-स्वामी या उच्च-स्वामी लग्न या चन्द्र से केन्द्र में है।",
+   "result": "The weakness of a debilitated graha is cancelled; it can give good results after early struggle.",
+   "resultHi": "नीच ग्रह का दोष भंग होता है; आरंभिक संघर्ष के बाद यह शुभ फल दे सकता है।",
+   "grahas": [
+    "Ve"
+   ],
+   "strong": true,
+   "source": {
+    "book": "Phaladeepika (Mantreswara)",
+    "chapter": "Ch. 7, Raja Yogas (Neecha Bhanga)",
+    "note": "Verse and page to confirm in expert review",
+    "noteHi": "श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  }
+ ],
+ "yogaNotes": [
+  {
+   "text": "Yogas are checked from the D1 chart with classical rules (BPHS, Phaladeepika). A yoga gives its results mostly in the dashas of the grahas that form it.",
+   "textHi": "योग D1 कुंडली से शास्त्रीय नियमों (बृहत् पाराशर होरा शास्त्र, फलदीपिका) द्वारा देखे गए हैं। योग का फल मुख्यतः उसे बनाने वाले ग्रहों की दशा में मिलता है।"
+  },
+  {
+   "text": "A yoga marked \"weak\" has a forming graha that is combust or debilitated, so it gives less.",
+   "textHi": "\"निर्बल\" चिह्नित योग का कोई ग्रह अस्त या नीच है, इसलिए उसका फल कम मिलता है।"
+  },
+  {
+   "text": "Doshas show tendencies to work with, not fixed outcomes; many charts have one. Discuss remedies with a qualified astrologer.",
+   "textHi": "दोष प्रवृत्तियाँ दर्शाते हैं, निश्चित परिणाम नहीं; अनेक कुंडलियों में कोई न कोई दोष होता है। उपाय के लिए योग्य ज्योतिषी से परामर्श करें।"
   }
  ],
  "predictions": [
   {
    "area": "career",
    "title": "Career & status",
+   "titleHi": "करियर और प्रतिष्ठा",
    "tone": "mixed",
    "score": 1,
    "text": "Career shows both support and friction. Progress comes, but usually through persistence rather than quick breaks.",
+   "textHi": "करियर में सहयोग और रुकावट दोनों दिखते हैं। उन्नति होती है, पर प्रायः जल्दी अवसर से नहीं, लगन से।",
    "factors": [
     {
      "text": "10th-house lord Venus is debilitated in Kanya.",
+     "textHi": "भाव 10 के स्वामी शुक्र कन्या में नीच हैं।",
      "points": -2
     },
     {
      "text": "Karaka Saturn (significator of work and standing) is own.",
+     "textHi": "कारक शनि (कार्य और प्रतिष्ठा के कारक) स्वराशि हैं।",
      "points": 1
     },
     {
      "text": "Saturn has enough Shad Bala (1.53× required).",
+     "textHi": "शनि का षड्बल पर्याप्त है (आवश्यक का 1.53 गुना)।",
      "points": 1
     },
     {
      "text": "The 10th house (Vrishabha) has 35 Ashtakavarga bindus — well supported.",
+     "textHi": "भाव 10 (वृषभ) में 35 अष्टकवर्ग बिंदु हैं — अच्छा सहयोग।",
      "points": 1
     }
    ],
    "activeNow": false,
-   "source": "rule"
+   "source": "rule",
+   "citation": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Bhava principles: house lord, karaka, occupants and dasha (chapter numbers to confirm)",
+    "note": "Provisional: our own rules in Parashari terms; chapter, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: पराशरी सिद्धांतों पर आधारित हमारे अपने नियम; अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
   },
   {
    "area": "marriage",
    "title": "Marriage & partnership",
+   "titleHi": "विवाह और साझेदारी",
    "tone": "favourable",
    "score": 2,
    "text": "Partnerships are well supported. Relationships tend to bring help and harmony, and the spouse is likely to be a source of strength.",
+   "textHi": "साझेदारी को अच्छा सहयोग है। संबंध सहायता और सामंजस्य लाते हैं, और जीवनसाथी शक्ति का स्रोत होने की संभावना है।",
    "factors": [
     {
      "text": "7th-house lord Saturn is own in Kumbha.",
+     "textHi": "भाव 7 के स्वामी शनि कुम्भ में स्वराशि हैं।",
      "points": 2
     },
     {
      "text": "7th-house lord Saturn sits in the 7th house, a strong house.",
+     "textHi": "भाव 7 के स्वामी शनि भाव 7 में हैं, जो बलवान भाव है।",
      "points": 1
     },
     {
      "text": "Karaka Venus (significator of partnership) is debilitated.",
+     "textHi": "कारक शुक्र (साझेदारी के कारक) नीच हैं।",
      "points": -1
     },
     {
      "text": "Venus has enough Shad Bala (1.06× required).",
+     "textHi": "शुक्र का षड्बल पर्याप्त है (आवश्यक का 1.06 गुना)।",
      "points": 1
     },
     {
      "text": "Saturn occupies the 7th house and tests it.",
+     "textHi": "शनि भाव 7 में हैं और उसकी परीक्षा लेते हैं।",
      "points": -1
     }
    ],
    "activeNow": false,
-   "source": "rule"
+   "source": "rule",
+   "citation": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Bhava principles: house lord, karaka, occupants and dasha (chapter numbers to confirm)",
+    "note": "Provisional: our own rules in Parashari terms; chapter, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: पराशरी सिद्धांतों पर आधारित हमारे अपने नियम; अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
   },
   {
    "area": "health",
    "title": "Health & vitality",
+   "titleHi": "स्वास्थ्य और ऊर्जा",
    "tone": "favourable",
    "score": 6,
    "text": "Constitution looks sound, with good recovery. Keeping a regular routine helps preserve this strength.",
+   "textHi": "शारीरिक बल अच्छा दिखता है और स्वस्थ होने की क्षमता भी। नियमित दिनचर्या इस बल को बनाए रखती है।",
    "factors": [
     {
      "text": "1st-house lord Sun is own in Simha.",
+     "textHi": "भाव 1 के स्वामी सूर्य सिंह में स्वराशि हैं।",
      "points": 2
     },
     {
      "text": "1st-house lord Sun sits in the 1st house, a strong house.",
+     "textHi": "भाव 1 के स्वामी सूर्य भाव 1 में हैं, जो बलवान भाव है।",
      "points": 1
     },
     {
      "text": "Sun has enough Shad Bala (1.63× required).",
+     "textHi": "सूर्य का षड्बल पर्याप्त है (आवश्यक का 1.63 गुना)।",
      "points": 1
     },
     {
      "text": "The 1st house (Simha) has 29 Ashtakavarga bindus — well supported.",
+     "textHi": "भाव 1 (सिंह) में 29 अष्टकवर्ग बिंदु हैं — अच्छा सहयोग।",
      "points": 1
     },
     {
      "text": "Benefic Mercury occupies the 1st house.",
+     "textHi": "शुभ ग्रह बुध भाव 1 में हैं।",
      "points": 1
     }
    ],
    "activeNow": false,
-   "source": "rule"
+   "source": "rule",
+   "citation": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Bhava principles: house lord, karaka, occupants and dasha (chapter numbers to confirm)",
+    "note": "Provisional: our own rules in Parashari terms; chapter, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: पराशरी सिद्धांतों पर आधारित हमारे अपने नियम; अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
   },
   {
    "area": "finance",
    "title": "Wealth & gains",
+   "titleHi": "धन और लाभ",
    "tone": "mixed",
    "score": 1,
    "text": "Finances rise and dip. Gains come, but planned saving matters more than windfalls.",
+   "textHi": "धन में उतार-चढ़ाव रहता है। लाभ मिलता है, पर अचानक लाभ से अधिक योजनाबद्ध बचत महत्वपूर्ण है।",
    "factors": [
     {
      "text": "2nd-house lord Mercury is friendly in Simha.",
+     "textHi": "भाव 2 के स्वामी बुध सिंह में मित्र-राशिस्थ हैं।",
      "points": 1
     },
     {
      "text": "2nd-house lord Mercury sits in the 1st house, a strong house.",
+     "textHi": "भाव 2 के स्वामी बुध भाव 1 में हैं, जो बलवान भाव है।",
      "points": 1
     },
     {
      "text": "2nd-house lord Mercury is combust (too close to the Sun).",
+     "textHi": "भाव 2 के स्वामी बुध अस्त हैं (सूर्य के बहुत निकट)।",
      "points": -1
     },
     {
      "text": "Karaka Jupiter (significator of savings and gains) is enemy.",
+     "textHi": "कारक गुरु (बचत और लाभ के कारक) शत्रु-राशिस्थ हैं।",
      "points": -1
     },
     {
      "text": "Jupiter has enough Shad Bala (1.16× required).",
+     "textHi": "गुरु का षड्बल पर्याप्त है (आवश्यक का 1.16 गुना)।",
      "points": 1
     },
     {
      "text": "The 2nd house (Kanya) has only 24 Ashtakavarga bindus.",
+     "textHi": "भाव 2 (कन्या) में केवल 24 अष्टकवर्ग बिंदु हैं।",
      "points": -1
     },
     {
      "text": "Benefic Venus occupies the 2nd house.",
+     "textHi": "शुभ ग्रह शुक्र भाव 2 में हैं।",
      "points": 1
     }
    ],
    "activeNow": false,
-   "source": "rule"
+   "source": "rule",
+   "citation": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Bhava principles: house lord, karaka, occupants and dasha (chapter numbers to confirm)",
+    "note": "Provisional: our own rules in Parashari terms; chapter, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: पराशरी सिद्धांतों पर आधारित हमारे अपने नियम; अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
   },
   {
    "area": "education",
    "title": "Education & learning",
+   "titleHi": "शिक्षा और ज्ञान",
    "tone": "mixed",
    "score": 1,
    "text": "Studies show good ability with some interruptions; focus and a fixed routine help. The running dasha touches this area, so study, exams or new skills are likely to be in focus now.",
+   "textHi": "पढ़ाई में अच्छी क्षमता है, कुछ रुकावटों के साथ; एकाग्रता और नियत दिनचर्या सहायक हैं। चल रही दशा इस क्षेत्र को छूती है, इसलिए अभी पढ़ाई, परीक्षा या नए कौशल प्रमुख रहने की संभावना है।",
    "factors": [
     {
      "text": "5th-house lord Jupiter is enemy in Tula.",
+     "textHi": "भाव 5 के स्वामी गुरु तुला में शत्रु-राशिस्थ हैं।",
      "points": -1
     },
     {
      "text": "4th-house lord Mars is enemy in Mithuna.",
+     "textHi": "भाव 4 के स्वामी मंगल मिथुन में शत्रु-राशिस्थ हैं।",
      "points": -1
     },
     {
      "text": "Karaka Mercury (significator of learning and intellect) is friendly.",
+     "textHi": "कारक बुध (विद्या और बुद्धि के कारक) मित्र-राशिस्थ हैं।",
      "points": 1
     },
     {
      "text": "Mercury has enough Shad Bala (1.58× required).",
+     "textHi": "बुध का षड्बल पर्याप्त है (आवश्यक का 1.58 गुना)।",
      "points": 1
     },
     {
      "text": "Benefic Moon occupies the 5th house.",
+     "textHi": "शुभ ग्रह चन्द्र भाव 5 में हैं।",
      "points": 1
     }
    ],
    "activeNow": true,
-   "source": "rule"
+   "source": "rule",
+   "citation": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Bhava principles: house lord, karaka, occupants and dasha (chapter numbers to confirm)",
+    "note": "Provisional: our own rules in Parashari terms; chapter, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: पराशरी सिद्धांतों पर आधारित हमारे अपने नियम; अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
   }
  ],
  "predictionNotes": [
   "Readings come from our own rules: each area is scored from its house lord, its natural significator (karaka), Shad Bala, Sarvashtakavarga bindus, the grahas in the house, and the running Vimshottari dasha.",
   "They show tendencies, not certainties. For important decisions, consult a qualified astrologer."
- ]
+ ],
+ "predictionNotesHi": [
+  "ये फल हमारे अपने नियमों से हैं: हर क्षेत्र को उसके भाव-स्वामी, नैसर्गिक कारक, षड्बल, सर्वाष्टकवर्ग बिंदु, भाव में स्थित ग्रहों और चल रही विंशोत्तरी दशा से आँका गया है।",
+  "ये प्रवृत्तियाँ हैं, निश्चितताएँ नहीं। महत्वपूर्ण निर्णयों के लिए योग्य ज्योतिषी से परामर्श करें।"
+ ],
+ "houseReadings": {
+  "houses": [
+   {
+    "house": 1,
+    "name": "Tanu",
+    "nameHi": "तनु",
+    "theme": "self and health",
+    "themeHi": "स्वयं और स्वास्थ्य",
+    "sign": 5,
+    "signName": "Simha",
+    "signNameHi": "सिंह",
+    "lord": "Su",
+    "lordName": "Sun",
+    "lordNameHi": "सूर्य",
+    "lordHouse": 1,
+    "lordText": "The lord of house 1 (Sun) sits in house 1: self and health stay strong and protected, as the lord sits in its own house.",
+    "lordTextHi": "भाव 1 के स्वामी (सूर्य) भाव 1 में हैं: स्वयं और स्वास्थ्य से जुड़े विषय सुरक्षित और बलवान रहते हैं, क्योंकि स्वामी अपने ही भाव में है।",
+    "lordNotes": [],
+    "occupants": [
+     {
+      "graha": "Su",
+      "name": "Sun",
+      "nameHi": "सूर्य",
+      "text": "Confident and self-reliant, with a natural wish to lead.",
+      "textHi": "आत्मविश्वासी और आत्मनिर्भर, नेतृत्व की स्वाभाविक इच्छा।",
+      "notes": [
+       {
+        "text": "Sun is in its own sign, so these results come with confidence.",
+        "textHi": "सूर्य स्वराशि में है, इसलिए ये फल आत्मविश्वास से मिलते हैं।"
+       }
+      ]
+     },
+     {
+      "graha": "Me",
+      "name": "Mercury",
+      "nameHi": "बुध",
+      "text": "Quick-witted, youthful and good with words.",
+      "textHi": "चतुर, युवा स्वभाव और बात करने में निपुण।",
+      "notes": [
+       {
+        "text": "Mercury is close to the Sun (combust), so its results may come more quietly.",
+        "textHi": "बुध सूर्य के निकट (अस्त) है, इसलिए इसके फल धीरे-धीरे मिल सकते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "house": 2,
+    "name": "Dhana",
+    "nameHi": "धन",
+    "theme": "family, speech and savings",
+    "themeHi": "परिवार, वाणी और संचित धन",
+    "sign": 6,
+    "signName": "Kanya",
+    "signNameHi": "कन्या",
+    "lord": "Me",
+    "lordName": "Mercury",
+    "lordNameHi": "बुध",
+    "lordHouse": 1,
+    "lordText": "The lord of house 2 (Mercury) sits in house 1: family, speech and savings come through your own effort and personality, and stay close to your life.",
+    "lordTextHi": "भाव 2 के स्वामी (बुध) भाव 1 में हैं: परिवार, वाणी और संचित धन से जुड़े विषय आपके अपने प्रयास और व्यक्तित्व से आते हैं और जीवन के निकट रहते हैं।",
+    "lordNotes": [
+     {
+      "text": "Mercury is close to the Sun (combust), so its results may come more quietly.",
+      "textHi": "बुध सूर्य के निकट (अस्त) है, इसलिए इसके फल धीरे-धीरे मिल सकते हैं।"
+     }
+    ],
+    "occupants": [
+     {
+      "graha": "Ve",
+      "name": "Venus",
+      "nameHi": "शुक्र",
+      "text": "Sweet speech; wealth through arts, beauty or fine goods.",
+      "textHi": "मधुर वाणी; कला, सौंदर्य या उत्तम वस्तुओं से धन।",
+      "notes": [
+       {
+        "text": "Venus is debilitated, but the debility is cancelled (neecha bhanga), so results improve with time.",
+        "textHi": "शुक्र नीच का है, पर नीच भंग है, इसलिए समय के साथ फल सुधरते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "house": 3,
+    "name": "Sahaja",
+    "nameHi": "सहज",
+    "theme": "courage, siblings and effort",
+    "themeHi": "पराक्रम, भाई-बहन और प्रयास",
+    "sign": 7,
+    "signName": "Tula",
+    "signNameHi": "तुला",
+    "lord": "Ve",
+    "lordName": "Venus",
+    "lordNameHi": "शुक्र",
+    "lordHouse": 2,
+    "lordText": "The lord of house 3 (Venus) sits in house 2: courage, siblings and effort connect with family, speech and income.",
+    "lordTextHi": "भाव 3 के स्वामी (शुक्र) भाव 2 में हैं: पराक्रम, भाई-बहन और प्रयास से जुड़े विषय परिवार, वाणी और आय से जुड़ते हैं।",
+    "lordNotes": [
+     {
+      "text": "Venus is debilitated, but the debility is cancelled (neecha bhanga), so results improve with time.",
+      "textHi": "शुक्र नीच का है, पर नीच भंग है, इसलिए समय के साथ फल सुधरते हैं।"
+     }
+    ],
+    "occupants": [
+     {
+      "graha": "Ju",
+      "name": "Jupiter",
+      "nameHi": "गुरु",
+      "text": "Thoughtful courage and good relations with siblings; effort brings growth.",
+      "textHi": "विवेकपूर्ण साहस और भाई-बहनों से अच्छे संबंध; प्रयास से उन्नति।",
+      "notes": []
+     },
+     {
+      "graha": "Ra",
+      "name": "Rahu",
+      "nameHi": "राहु",
+      "text": "Bold and adventurous; good with media or technology.",
+      "textHi": "साहसी और जोखिम उठाने वाले; मीडिया या तकनीक में निपुण।",
+      "notes": []
+     }
+    ]
+   },
+   {
+    "house": 4,
+    "name": "Sukha",
+    "nameHi": "सुख",
+    "theme": "home, mother and comforts",
+    "themeHi": "घर, माता और सुख",
+    "sign": 8,
+    "signName": "Vrishchika",
+    "signNameHi": "वृश्चिक",
+    "lord": "Ma",
+    "lordName": "Mars",
+    "lordNameHi": "मंगल",
+    "lordHouse": 11,
+    "lordText": "The lord of house 4 (Mars) sits in house 11: home, mother and comforts bring gains, friends and fulfilled wishes.",
+    "lordTextHi": "भाव 4 के स्वामी (मंगल) भाव 11 में हैं: घर, माता और सुख से जुड़े विषय लाभ, मित्र और पूरी होती इच्छाएँ लाते हैं।",
+    "lordNotes": [],
+    "occupants": []
+   },
+   {
+    "house": 5,
+    "name": "Putra",
+    "nameHi": "पुत्र",
+    "theme": "learning, children and creativity",
+    "themeHi": "विद्या, संतान और रचनात्मकता",
+    "sign": 9,
+    "signName": "Dhanu",
+    "signNameHi": "धनु",
+    "lord": "Ju",
+    "lordName": "Jupiter",
+    "lordNameHi": "गुरु",
+    "lordHouse": 3,
+    "lordText": "The lord of house 5 (Jupiter) sits in house 3: learning, children and creativity grow through effort, courage, short travel and siblings.",
+    "lordTextHi": "भाव 5 के स्वामी (गुरु) भाव 3 में हैं: विद्या, संतान और रचनात्मकता से जुड़े विषय प्रयास, साहस, छोटी यात्राओं और भाई-बहनों से बढ़ते हैं।",
+    "lordNotes": [],
+    "occupants": [
+     {
+      "graha": "Mo",
+      "name": "Moon",
+      "nameHi": "चन्द्र",
+      "text": "Creative and emotionally intelligent; affection for children.",
+      "textHi": "रचनात्मक और भावनात्मक रूप से समझदार; संतान से स्नेह।",
+      "notes": []
+     }
+    ]
+   },
+   {
+    "house": 6,
+    "name": "Ripu",
+    "nameHi": "रिपु",
+    "theme": "work, rivals and health routines",
+    "themeHi": "सेवा, प्रतिस्पर्धा और दिनचर्या",
+    "sign": 10,
+    "signName": "Makara",
+    "signNameHi": "मकर",
+    "lord": "Sa",
+    "lordName": "Saturn",
+    "lordNameHi": "शनि",
+    "lordHouse": 7,
+    "lordText": "The lord of house 6 (Saturn) sits in house 7: work, rivals and health routines connect with partners, marriage and dealings with others.",
+    "lordTextHi": "भाव 6 के स्वामी (शनि) भाव 7 में हैं: सेवा, प्रतिस्पर्धा और दिनचर्या से जुड़े विषय साथी, विवाह और दूसरों से व्यवहार से जुड़ते हैं।",
+    "lordNotes": [
+     {
+      "text": "Saturn is in its own sign, so these results come with confidence.",
+      "textHi": "शनि स्वराशि में है, इसलिए ये फल आत्मविश्वास से मिलते हैं।"
+     },
+     {
+      "text": "Saturn is retrograde, so these matters may be revisited before they settle.",
+      "textHi": "शनि वक्री है, इसलिए ये विषय स्थिर होने से पहले दोबारा सामने आ सकते हैं।"
+     }
+    ],
+    "occupants": []
+   },
+   {
+    "house": 7,
+    "name": "Kalatra",
+    "nameHi": "कलत्र",
+    "theme": "partnership and marriage",
+    "themeHi": "साझेदारी और विवाह",
+    "sign": 11,
+    "signName": "Kumbha",
+    "signNameHi": "कुम्भ",
+    "lord": "Sa",
+    "lordName": "Saturn",
+    "lordNameHi": "शनि",
+    "lordHouse": 7,
+    "lordText": "The lord of house 7 (Saturn) sits in house 7: partnership and marriage stay strong and protected, as the lord sits in its own house.",
+    "lordTextHi": "भाव 7 के स्वामी (शनि) भाव 7 में हैं: साझेदारी और विवाह से जुड़े विषय सुरक्षित और बलवान रहते हैं, क्योंकि स्वामी अपने ही भाव में है।",
+    "lordNotes": [],
+    "occupants": [
+     {
+      "graha": "Sa",
+      "name": "Saturn",
+      "nameHi": "शनि",
+      "text": "A mature, dependable partner; marriage may come later and grows steadier with time.",
+      "textHi": "परिपक्व और भरोसेमंद साथी; विवाह कुछ देर से, समय के साथ स्थिर।",
+      "notes": [
+       {
+        "text": "Saturn is in its own sign, so these results come with confidence.",
+        "textHi": "शनि स्वराशि में है, इसलिए ये फल आत्मविश्वास से मिलते हैं।"
+       },
+       {
+        "text": "Saturn is retrograde, so these matters may be revisited before they settle.",
+        "textHi": "शनि वक्री है, इसलिए ये विषय स्थिर होने से पहले दोबारा सामने आ सकते हैं।"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "house": 8,
+    "name": "Randhra",
+    "nameHi": "रन्ध्र",
+    "theme": "change, research and hidden matters",
+    "themeHi": "परिवर्तन, शोध और रहस्य",
+    "sign": 12,
+    "signName": "Meena",
+    "signNameHi": "मीन",
+    "lord": "Ju",
+    "lordName": "Jupiter",
+    "lordNameHi": "गुरु",
+    "lordHouse": 3,
+    "lordText": "The lord of house 8 (Jupiter) sits in house 3: change, research and hidden matters grow through effort, courage, short travel and siblings.",
+    "lordTextHi": "भाव 8 के स्वामी (गुरु) भाव 3 में हैं: परिवर्तन, शोध और रहस्य से जुड़े विषय प्रयास, साहस, छोटी यात्राओं और भाई-बहनों से बढ़ते हैं।",
+    "lordNotes": [],
+    "occupants": []
+   },
+   {
+    "house": 9,
+    "name": "Dharma",
+    "nameHi": "धर्म",
+    "theme": "fortune, teachers and dharma",
+    "themeHi": "भाग्य, गुरु और धर्म",
+    "sign": 1,
+    "signName": "Mesha",
+    "signNameHi": "मेष",
+    "lord": "Ma",
+    "lordName": "Mars",
+    "lordNameHi": "मंगल",
+    "lordHouse": 11,
+    "lordText": "The lord of house 9 (Mars) sits in house 11: fortune, teachers and dharma bring gains, friends and fulfilled wishes.",
+    "lordTextHi": "भाव 9 के स्वामी (मंगल) भाव 11 में हैं: भाग्य, गुरु और धर्म से जुड़े विषय लाभ, मित्र और पूरी होती इच्छाएँ लाते हैं।",
+    "lordNotes": [],
+    "occupants": [
+     {
+      "graha": "Ke",
+      "name": "Ketu",
+      "nameHi": "केतु",
+      "text": "A spiritual inclination; finds its own path in dharma.",
+      "textHi": "आध्यात्मिक झुकाव; धर्म में अपना मार्ग।",
+      "notes": []
+     }
+    ]
+   },
+   {
+    "house": 10,
+    "name": "Karma",
+    "nameHi": "कर्म",
+    "theme": "career and status",
+    "themeHi": "कर्म और प्रतिष्ठा",
+    "sign": 2,
+    "signName": "Vrishabha",
+    "signNameHi": "वृषभ",
+    "lord": "Ve",
+    "lordName": "Venus",
+    "lordNameHi": "शुक्र",
+    "lordHouse": 2,
+    "lordText": "The lord of house 10 (Venus) sits in house 2: career and status connect with family, speech and income.",
+    "lordTextHi": "भाव 10 के स्वामी (शुक्र) भाव 2 में हैं: कर्म और प्रतिष्ठा से जुड़े विषय परिवार, वाणी और आय से जुड़ते हैं।",
+    "lordNotes": [
+     {
+      "text": "Venus is debilitated, but the debility is cancelled (neecha bhanga), so results improve with time.",
+      "textHi": "शुक्र नीच का है, पर नीच भंग है, इसलिए समय के साथ फल सुधरते हैं।"
+     }
+    ],
+    "occupants": []
+   },
+   {
+    "house": 11,
+    "name": "Labha",
+    "nameHi": "लाभ",
+    "theme": "gains and friends",
+    "themeHi": "लाभ और मित्र",
+    "sign": 3,
+    "signName": "Mithuna",
+    "signNameHi": "मिथुन",
+    "lord": "Me",
+    "lordName": "Mercury",
+    "lordNameHi": "बुध",
+    "lordHouse": 1,
+    "lordText": "The lord of house 11 (Mercury) sits in house 1: gains and friends come through your own effort and personality, and stay close to your life.",
+    "lordTextHi": "भाव 11 के स्वामी (बुध) भाव 1 में हैं: लाभ और मित्र से जुड़े विषय आपके अपने प्रयास और व्यक्तित्व से आते हैं और जीवन के निकट रहते हैं।",
+    "lordNotes": [
+     {
+      "text": "Mercury is close to the Sun (combust), so its results may come more quietly.",
+      "textHi": "बुध सूर्य के निकट (अस्त) है, इसलिए इसके फल धीरे-धीरे मिल सकते हैं।"
+     }
+    ],
+    "occupants": [
+     {
+      "graha": "Ma",
+      "name": "Mars",
+      "nameHi": "मंगल",
+      "text": "Gains through effort, property or technical work; ambitious goals are reached.",
+      "textHi": "परिश्रम, संपत्ति या तकनीकी कार्य से लाभ; बड़े लक्ष्य पूरे होते हैं।",
+      "notes": []
+     }
+    ]
+   },
+   {
+    "house": 12,
+    "name": "Vyaya",
+    "nameHi": "व्यय",
+    "theme": "expenses, travel abroad and rest",
+    "themeHi": "व्यय, विदेश यात्रा और विश्राम",
+    "sign": 4,
+    "signName": "Karka",
+    "signNameHi": "कर्क",
+    "lord": "Mo",
+    "lordName": "Moon",
+    "lordNameHi": "चन्द्र",
+    "lordHouse": 5,
+    "lordText": "The lord of house 12 (Moon) sits in house 5: expenses, travel abroad and rest connect with learning, children and creative intelligence, a fortunate link.",
+    "lordTextHi": "भाव 12 के स्वामी (चन्द्र) भाव 5 में हैं: व्यय, विदेश यात्रा और विश्राम से जुड़े विषय विद्या, संतान और रचनात्मक बुद्धि से जुड़ते हैं, यह शुभ संबंध है।",
+    "lordNotes": [],
+    "occupants": []
+   }
+  ],
+  "sources": {
+   "planets": {
+    "book": "Phaladeepika (Mantreswara)",
+    "chapter": "Effects of the grahas in the twelve houses (chapter number to confirm)",
+    "note": "Provisional: chapter number, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: अध्याय संख्या, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   },
+   "lords": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Effects of the lords of the houses (chapter number to confirm)",
+    "note": "Provisional: chapter number, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: अध्याय संख्या, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  },
+  "notes": [
+   {
+    "text": "Each house is read from its lord (where the lord sits) and from the grahas in it. The house sign follows the lagna (whole-sign houses).",
+    "textHi": "हर भाव उसके स्वामी (स्वामी कहाँ बैठा है) और उसमें स्थित ग्रहों से पढ़ा गया है। भाव की राशि लग्न से क्रम में है (पूर्ण-राशि भाव)।"
+   },
+   {
+    "text": "Readings are short tendencies in our own words after the classical texts; aspects and divisional charts can change them. For decisions, consult a qualified astrologer.",
+    "textHi": "ये शास्त्रों पर आधारित, हमारे अपने शब्दों में संक्षिप्त प्रवृत्तियाँ हैं; दृष्टि और वर्ग कुंडलियाँ इन्हें बदल सकती हैं। निर्णयों के लिए योग्य ज्योतिषी से परामर्श करें।"
+   }
+  ]
+ },
+ "remedies": {
+  "items": [
+   {
+    "graha": "Ma",
+    "name": "Mars",
+    "nameHi": "मंगल",
+    "reasons": [
+     {
+      "code": "manglik",
+      "kind": "dosha",
+      "text": "because Manglik dosha shows in the chart (mild).",
+      "textHi": "क्योंकि कुंडली में मांगलिक दोष है (हल्का)।"
+     }
+    ],
+    "mantra": {
+     "deva": "ॐ क्रां क्रीं क्रौं सः भौमाय नमः",
+     "latin": "Om Krām Krīm Kraum Saḥ Bhaumāya Namaḥ",
+     "count": 10000,
+     "text": "Traditionally 10,000 repetitions over about 40 days; 108 a day (one mala) is a simple daily practice.",
+     "textHi": "परंपरा में लगभग 40 दिनों में 10,000 जप; प्रतिदिन 108 (एक माला) सरल दैनिक साधना है।"
+    },
+    "daan": {
+     "text": "Give red lentils (masoor), jaggery or a red cloth on a Tuesday.",
+     "textHi": "मंगलवार को मसूर दाल, गुड़ या लाल वस्त्र का दान करें।"
+    },
+    "fast": {
+     "text": "A simple fast on Tuesdays.",
+     "textHi": "मंगलवार को साधारण व्रत।"
+    },
+    "practices": [
+     {
+      "text": "Recite the Hanuman Chalisa on Tuesdays.",
+      "textHi": "मंगलवार को हनुमान चालीसा का पाठ करें।"
+     },
+     {
+      "text": "Put energy into regular exercise; help your siblings.",
+      "textHi": "ऊर्जा नियमित व्यायाम में लगाएँ; भाई-बहनों की सहायता करें।"
+     }
+    ],
+    "extras": [
+     {
+      "text": "For Manglik: recite the Hanuman Chalisa on Tuesdays; before marriage, compare both charts with an astrologer.",
+      "textHi": "मांगलिक के लिए: मंगलवार को हनुमान चालीसा पढ़ें; विवाह से पहले दोनों कुंडलियों का मिलान ज्योतिषी से कराएँ।"
+     }
+    ],
+    "gemstoneNote": {
+     "text": "No gemstone suggested: a gemstone strengthens Mars, while this remedy is to calm a dosha; the mantra and daan suit better.",
+     "textHi": "रत्न का सुझाव नहीं: रत्न मंगल को बल देता है, जबकि यह उपाय दोष शांत करने के लिए है; मंत्र और दान अधिक उपयुक्त हैं।"
+    }
+   },
+   {
+    "graha": "Ju",
+    "name": "Jupiter",
+    "nameHi": "गुरु",
+    "reasons": [
+     {
+      "code": "guru-chandal",
+      "kind": "dosha",
+      "text": "because Jupiter and Rahu sit together (Guru Chandal).",
+      "textHi": "क्योंकि गुरु और राहु एक साथ हैं (गुरु चांडाल)।"
+     }
+    ],
+    "mantra": {
+     "deva": "ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः",
+     "latin": "Om Grām Grīm Graum Saḥ Gurave Namaḥ",
+     "count": 19000,
+     "text": "Traditionally 19,000 repetitions over about 40 days; 108 a day (one mala) is a simple daily practice.",
+     "textHi": "परंपरा में लगभग 40 दिनों में 19,000 जप; प्रतिदिन 108 (एक माला) सरल दैनिक साधना है।"
+    },
+    "daan": {
+     "text": "Give chana dal, turmeric, bananas or a yellow cloth on a Thursday.",
+     "textHi": "गुरुवार को चने की दाल, हल्दी, केले या पीला वस्त्र दान करें।"
+    },
+    "fast": {
+     "text": "A simple fast on Thursdays.",
+     "textHi": "गुरुवार को साधारण व्रत।"
+    },
+    "practices": [
+     {
+      "text": "Respect teachers and elders; worship Vishnu on Thursdays.",
+      "textHi": "गुरु और बड़ों का सम्मान करें; गुरुवार को विष्णु पूजा करें।"
+     },
+     {
+      "text": "Share knowledge: teach, or give books to students.",
+      "textHi": "ज्ञान बाँटें: पढ़ाएँ, या विद्यार्थियों को पुस्तकें दें।"
+     }
+    ],
+    "extras": [
+     {
+      "text": "For Guru Chandal: respect teachers and traditions; recite the Vishnu Sahasranama on Thursdays.",
+      "textHi": "गुरु चांडाल के लिए: गुरुजनों और परंपराओं का सम्मान करें; गुरुवार को विष्णु सहस्रनाम पढ़ें।"
+     }
+    ],
+    "gemstoneNote": {
+     "text": "No gemstone suggested: Jupiter rules house 8 (6th, 8th or 12th).",
+     "textHi": "रत्न का सुझाव नहीं: गुरु भाव 8 (षष्ठ, अष्टम या द्वादश) के स्वामी हैं।"
+    }
+   },
+   {
+    "graha": "Sa",
+    "name": "Saturn",
+    "nameHi": "शनि",
+    "reasons": [
+     {
+      "code": "sade-sati",
+      "kind": "dosha",
+      "text": "because Saturn is now passing a sensitive point from your Moon sign (Sade Sati or Dhaiya).",
+      "textHi": "क्योंकि शनि अभी आपकी चन्द्र राशि से संवेदनशील स्थान पर गोचर कर रहे हैं (साढ़े साती या ढैया)।"
+     }
+    ],
+    "mantra": {
+     "deva": "ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः",
+     "latin": "Om Prām Prīm Praum Saḥ Shanaishcharāya Namaḥ",
+     "count": 23000,
+     "text": "Traditionally 23,000 repetitions over about 40 days; 108 a day (one mala) is a simple daily practice.",
+     "textHi": "परंपरा में लगभग 40 दिनों में 23,000 जप; प्रतिदिन 108 (एक माला) सरल दैनिक साधना है।"
+    },
+    "daan": {
+     "text": "Give black sesame, mustard oil, black urad or warm clothes on a Saturday.",
+     "textHi": "शनिवार को काले तिल, सरसों का तेल, काली उड़द या गर्म वस्त्र दान करें।"
+    },
+    "fast": {
+     "text": "A simple fast on Saturdays.",
+     "textHi": "शनिवार को साधारण व्रत।"
+    },
+    "practices": [
+     {
+      "text": "Serve the elderly and working people; be fair and patient with them.",
+      "textHi": "वृद्धों और श्रमिकों की सेवा करें; उनके प्रति न्यायपूर्ण और धैर्यवान रहें।"
+     },
+     {
+      "text": "Light a sesame-oil lamp on Saturday evenings and recite the Hanuman Chalisa.",
+      "textHi": "शनिवार संध्या तिल के तेल का दीपक जलाएँ और हनुमान चालीसा पढ़ें।"
+     }
+    ],
+    "extras": [
+     {
+      "text": "During this Saturn period: keep steady routines, serve the elderly, and light a sesame-oil lamp on Saturdays.",
+      "textHi": "इस शनि काल में: दिनचर्या स्थिर रखें, वृद्धों की सेवा करें, और शनिवार को तिल के तेल का दीपक जलाएँ।"
+     }
+    ],
+    "gemstoneNote": {
+     "text": "No gemstone suggested: Saturn rules house 6 (6th, 8th or 12th).",
+     "textHi": "रत्न का सुझाव नहीं: शनि भाव 6 (षष्ठ, अष्टम या द्वादश) के स्वामी हैं।"
+    }
+   },
+   {
+    "graha": "Ra",
+    "name": "Rahu",
+    "nameHi": "राहु",
+    "reasons": [
+     {
+      "code": "guru-chandal",
+      "kind": "dosha",
+      "text": "because Jupiter and Rahu sit together (Guru Chandal).",
+      "textHi": "क्योंकि गुरु और राहु एक साथ हैं (गुरु चांडाल)।"
+     }
+    ],
+    "mantra": {
+     "deva": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+     "latin": "Om Bhrām Bhrīm Bhraum Saḥ Rāhave Namaḥ",
+     "count": 18000,
+     "text": "Traditionally 18,000 repetitions over about 40 days; 108 a day (one mala) is a simple daily practice.",
+     "textHi": "परंपरा में लगभग 40 दिनों में 18,000 जप; प्रतिदिन 108 (एक माला) सरल दैनिक साधना है।"
+    },
+    "daan": {
+     "text": "Give a blanket, black sesame or urad on a Saturday.",
+     "textHi": "शनिवार को कंबल, काले तिल या उड़द का दान करें।"
+    },
+    "fast": {
+     "text": "A simple fast on Saturdays.",
+     "textHi": "शनिवार को साधारण व्रत।"
+    },
+    "practices": [
+     {
+      "text": "Worship Durga; recite the Durga Chalisa.",
+      "textHi": "दुर्गा पूजा करें; दुर्गा चालीसा का पाठ करें।"
+     },
+     {
+      "text": "Keep to honesty and a clean, steady routine; avoid intoxicants.",
+      "textHi": "ईमानदारी और स्वच्छ, स्थिर दिनचर्या रखें; नशे से दूर रहें।"
+     }
+    ],
+    "extras": [
+     {
+      "text": "For Guru Chandal: respect teachers and traditions; recite the Vishnu Sahasranama on Thursdays.",
+      "textHi": "गुरु चांडाल के लिए: गुरुजनों और परंपराओं का सम्मान करें; गुरुवार को विष्णु सहस्रनाम पढ़ें।"
+     }
+    ],
+    "gemstoneNote": {
+     "text": "No gemstone suggested for Rahu: nodes need a full consultation first.",
+     "textHi": "राहु के लिए रत्न का सुझाव नहीं: छाया ग्रहों के लिए पहले पूरा परामर्श आवश्यक है।"
+    }
+   },
+   {
+    "graha": "Me",
+    "name": "Mercury",
+    "nameHi": "बुध",
+    "reasons": [
+     {
+      "code": "combust",
+      "kind": "weak",
+      "text": "because Mercury is combust (very close to the Sun).",
+      "textHi": "क्योंकि बुध अस्त हैं (सूर्य के बहुत निकट)।"
+     }
+    ],
+    "mantra": {
+     "deva": "ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः",
+     "latin": "Om Brām Brīm Braum Saḥ Budhāya Namaḥ",
+     "count": 9000,
+     "text": "Traditionally 9,000 repetitions over about 40 days; 108 a day (one mala) is a simple daily practice.",
+     "textHi": "परंपरा में लगभग 40 दिनों में 9,000 जप; प्रतिदिन 108 (एक माला) सरल दैनिक साधना है।"
+    },
+    "daan": {
+     "text": "Give green moong, green vegetables or a green cloth on a Wednesday.",
+     "textHi": "बुधवार को हरी मूँग, हरी सब्ज़ी या हरा वस्त्र दान करें।"
+    },
+    "fast": {
+     "text": "A light fast on Wednesdays.",
+     "textHi": "बुधवार को हल्का व्रत।"
+    },
+    "practices": [
+     {
+      "text": "Recite the Vishnu Sahasranama or worship Ganesha on Wednesdays.",
+      "textHi": "बुधवार को विष्णु सहस्रनाम का पाठ या गणेश पूजा करें।"
+     },
+     {
+      "text": "Feed green fodder to cows; keep up reading and learning.",
+      "textHi": "गायों को हरा चारा दें; पढ़ना और सीखना जारी रखें।"
+     }
+    ],
+    "extras": [],
+    "gemstoneNote": {
+     "text": "No gemstone suggested: Mercury does not rule the 1st, 5th or 9th house; the mantra and daan are enough.",
+     "textHi": "रत्न का सुझाव नहीं: बुध प्रथम, पंचम या नवम भाव के स्वामी नहीं हैं; मंत्र और दान पर्याप्त हैं।"
+    }
+   }
+  ],
+  "general": [],
+  "disclaimer": {
+   "text": "Remedies are traditional spiritual practices, offered as optional support. They do not replace medical, legal or financial advice, and no result is guaranteed. No paid puja is needed: sincere personal practice is enough.",
+   "textHi": "उपाय पारंपरिक आध्यात्मिक साधनाएँ हैं, जो वैकल्पिक सहायता के रूप में दिए गए हैं। ये चिकित्सा, कानूनी या आर्थिक सलाह का स्थान नहीं लेते, और किसी परिणाम की गारंटी नहीं है। किसी सशुल्क पूजा की आवश्यकता नहीं: सच्ची व्यक्तिगत साधना पर्याप्त है।"
+  },
+  "sources": {
+   "mantra": {
+    "book": "Popular almanac tradition",
+    "chapter": "Graha shanti practice: beej mantras and japa counts",
+    "note": "Provisional: chapter, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   },
+   "daan": {
+    "book": "Brihat Parashara Hora Shastra (tr. R. Santhanam)",
+    "chapter": "Graha shanti — remedial measures for the grahas (chapter numbers to confirm)",
+    "note": "Provisional: chapter, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   },
+   "practice": {
+    "book": "Popular almanac tradition",
+    "chapter": "Devotional and service practices for the grahas",
+    "note": "Provisional: chapter, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   },
+   "gemstone": {
+    "book": "Popular almanac tradition",
+    "chapter": "Ratna (gemstone) practice",
+    "note": "Provisional: chapter, verse and page to confirm in expert review",
+    "noteHi": "अस्थायी: अध्याय, श्लोक और पृष्ठ की पुष्टि विशेषज्ञ समीक्षा में शेष"
+   }
+  }
+ }
 }

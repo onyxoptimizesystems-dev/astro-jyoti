@@ -8,16 +8,22 @@ import {
   PREDICTION_TONES,
   visibleFactors,
 } from '@/utils/predictions';
+import { bi, KundaliLang } from '@/utils/kundaliYogas';
 import { colors, spacing } from '@/utils/theme';
 
 interface PredictionCardProps {
   prediction: Prediction;
   /** Module colour for the "show all" link. */
   color: string;
+  lang?: KundaliLang;
 }
 
 /** One life-area reading: tone, the reading, and the chart facts behind it. */
-export function PredictionCard({ prediction: p, color }: PredictionCardProps) {
+export function PredictionCard({
+  prediction: p,
+  color,
+  lang = 'en',
+}: PredictionCardProps) {
   const [expanded, setExpanded] = useState(false);
   const tone = PREDICTION_TONES[p.tone];
   const hidden = p.factors.length - FACTORS_PREVIEW;
@@ -26,19 +32,19 @@ export function PredictionCard({ prediction: p, color }: PredictionCardProps) {
     <Card>
       <View style={styles.head}>
         <AppText variant="h3" style={styles.flex}>
-          {p.title}
+          {bi(lang, p.title, p.titleHi)}
         </AppText>
-        <Badge label={tone.label} tone={tone.badge} />
+        <Badge label={bi(lang, tone.label, tone.labelHi)} tone={tone.badge} />
       </View>
       {p.activeNow && (
         <Badge
-          label="Active in the running dasha"
+          label={bi(lang, 'Active in the running dasha', 'चल रही दशा में सक्रिय')}
           tone="info"
           style={styles.active}
         />
       )}
       <AppText variant="body" color={colors.textSecondary}>
-        {p.text}
+        {bi(lang, p.text, p.textHi)}
       </AppText>
       <View style={styles.factors}>
         {visibleFactors(p.factors, expanded).map(f => (
@@ -55,7 +61,7 @@ export function PredictionCard({ prediction: p, color }: PredictionCardProps) {
               color={colors.textSecondary}
               style={styles.flex}
             >
-              {f.text}
+              {bi(lang, f.text, f.textHi)}
             </AppText>
           </View>
         ))}
@@ -69,7 +75,9 @@ export function PredictionCard({ prediction: p, color }: PredictionCardProps) {
           }
         >
           <AppText variant="label" color={color}>
-            {expanded ? 'Show less' : `Show ${hidden} more`}
+            {expanded
+              ? bi(lang, 'Show less', 'कम दिखाएँ')
+              : bi(lang, `Show ${hidden} more`, `${hidden} और दिखाएँ`)}
           </AppText>
         </PressableScale>
       )}

@@ -5,6 +5,11 @@ import type {
   Place,
   Transit,
   KpChart,
+  KpPromises,
+  KpHorary,
+  KpRectification,
+  KpRulingPlanets,
+  KpTimeline,
   Varshphal,
   ChatTurn,
   Milan,
@@ -15,6 +20,11 @@ import sampleProfileJson from '@/data/astrology/sample-profile.json';
 import sampleKundaliJson from '@/data/astrology/sample-kundali.json';
 import sampleTransitJson from '@/data/astrology/sample-transit.json';
 import sampleKpJson from '@/data/astrology/sample-kp.json';
+import sampleKpPromisesJson from '@/data/astrology/sample-kp-promises.json';
+import sampleKpTimelinesJson from '@/data/astrology/sample-kp-timelines.json';
+import sampleKpRulingJson from '@/data/astrology/sample-kp-ruling.json';
+import sampleKpRectifyJson from '@/data/astrology/sample-kp-rectify.json';
+import sampleKpHoraryJson from '@/data/astrology/sample-kp-horary.json';
 import sampleVarshphalJson from '@/data/astrology/sample-varshphal.json';
 import samplePanchangJson from '@/data/astrology/sample-panchang.json';
 import sampleMilanJson from '@/data/astrology/sample-milan.json';
@@ -29,6 +39,35 @@ const placeAliases = placeAliasesJson as Record<string, string[]>;
 const sampleKundali = sampleKundaliJson as unknown as Kundali;
 const sampleTransit = sampleTransitJson as unknown as Transit;
 const sampleKp = sampleKpJson as unknown as KpChart;
+const sampleKpPromises = sampleKpPromisesJson as unknown as KpPromises;
+const sampleKpTimelines = sampleKpTimelinesJson as unknown as Record<
+  string,
+  KpTimeline
+>;
+const sampleKpRuling = sampleKpRulingJson as unknown as KpRulingPlanets;
+/** Exported over a 60-minute window; the route keeps what falls inside the window asked for. */
+const sampleKpRectify = sampleKpRectifyJson as unknown as KpRectification;
+/** One horary chart (number 108, self) and each topic's verdict on it. */
+const sampleKpHorary = sampleKpHoraryJson as unknown as {
+  base: Pick<
+    KpHorary,
+    | 'number'
+    | 'chart'
+    | 'rulers'
+    | 'set'
+    | 'lagna'
+    | 'at'
+    | 'timeZone'
+    | 'place'
+    | 'notes'
+    | 'source'
+  >;
+  byTopic: Record<
+    string,
+    Omit<KpHorary, keyof (typeof sampleKpHorary)['base']>
+  >;
+};
+const DEFAULT_RECTIFY_WINDOW = 30;
 /** A few years around the running varsha at export time, oldest first. */
 const sampleVarshphal = sampleVarshphalJson as unknown as Varshphal[];
 /** The varsha running at export time sits in the middle of the exported years. */
@@ -46,6 +85,12 @@ const profiles: BirthProfile[] = [
   sampleProfileJson as BirthProfile,
   sampleMilan.partner,
 ];
+
+const findProfile = (id: string) => {
+  const p = profiles.find(x => x.id === id);
+  if (!p) throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+  return p;
+};
 
 /**
  * The mock has no ephemeris, so every profile gets the engine-computed sample chart under its
@@ -105,6 +150,8 @@ export const astrologyRoutes = [
       latitude: place.latitude,
       longitude: place.longitude,
       timezone: place.timezone,
+      // Like the server: the first profile saved as "self" becomes the user's own chart.
+      isSelf: body.relation === 'self' && !profiles.some(x => x.isSelf),
     };
     profiles.push(profile);
     const k = kundaliFor(profile);
@@ -119,6 +166,39 @@ export const astrologyRoutes = [
       createdAt: new Date().toISOString(),
     });
     return profile;
+  }),
+  route('PATCH', '/astrology/profiles/:id', ({ params, body }) => {
+    const p = findProfile(params.id);
+    if (body?.placeId !== undefined) {
+      const place = places.find(x => x.id === body.placeId);
+      if (!place)
+        throw new MockHttpError(400, 'Choose a birthplace from the list');
+      Object.assign(p, {
+        place: placeLabel(place),
+        latitude: place.latitude,
+        longitude: place.longitude,
+        timezone: place.timezone,
+      });
+    }
+    if (body?.birthDateTime)
+      p.birthDateTime =
+        body.birthDateTime.length === 16
+          ? `${body.birthDateTime}:00`
+          : body.birthDateTime;
+    if (body?.name) p.name = String(body.name).trim();
+    if (body?.relation) p.relation = body.relation;
+    if (body?.gender) p.gender = body.gender;
+    return p;
+  }),
+  route('DELETE', '/astrology/profiles/:id', ({ params }) => {
+    const p = findProfile(params.id);
+    profiles.splice(profiles.indexOf(p), 1);
+    return { deleted: true };
+  }),
+  route('POST', '/astrology/profiles/:id/self', ({ params }) => {
+    const p = findProfile(params.id);
+    profiles.forEach(x => (x.isSelf = x.id === p.id));
+    return p;
   }),
   route('GET', '/astrology/profiles/:id/kundali', ({ params }) => {
     const p = profiles.find(x => x.id === params.id);
@@ -138,6 +218,43 @@ export const astrologyRoutes = [
     if (!p)
       throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
     return { ...sampleKp, profileId: p.id, name: p.name };
+  }),
+  route('GET', '/astrology/profiles/:id/kp/promises', ({ params }) => {
+    const p = profiles.find(x => x.id === params.id);
+    if (!p)
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    return { ...sampleKpPromises, profileId: p.id, name: p.name };
+  }),
+  // A saved sample (Jaipur at export time), whatever place or time is asked for.
+  route('GET', '/astrology/kp/ruling-planets', () => sampleKpRuling),
+  route('GET', '/astrology/profiles/:id/kp/timeline', ({ params, query }) => {
+    const p = profiles.find(x => x.id === params.id);
+    if (!p)
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    const t = sampleKpTimelines[String(query.matter)];
+    if (!t) throw new MockHttpError(400, 'Unknown matter', 'BAD_REQUEST');
+    return { ...t, profileId: p.id, name: p.name };
+  }),
+  // The mock has one chart (number 108, for oneself); any number or person gets that chart.
+  route('GET', '/astrology/kp/horary', ({ query }) => {
+    const t = sampleKpHorary.byTopic[String(query.topic)];
+    if (!t) throw new MockHttpError(400, 'Unknown topic', 'BAD_REQUEST');
+    return { ...sampleKpHorary.base, ...t };
+  }),
+  route('GET', '/astrology/profiles/:id/kp/rectify', ({ params, query }) => {
+    const p = profiles.find(x => x.id === params.id);
+    if (!p)
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    const windowMinutes = Number(query.windowMinutes) || DEFAULT_RECTIFY_WINDOW;
+    return {
+      ...sampleKpRectify,
+      profileId: p.id,
+      name: p.name,
+      windowMinutes,
+      candidates: sampleKpRectify.candidates.filter(
+        c => Math.abs(c.offsetMinutes) <= windowMinutes,
+      ),
+    };
   }),
   route('GET', '/astrology/profiles/:id/varshphal', ({ params, query }) => {
     const p = profiles.find(x => x.id === params.id);

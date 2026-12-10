@@ -1,8 +1,16 @@
 import { useCallback } from 'react';
 import { Linking } from 'react-native';
-import { useCameraDevice, useCameraPermission, usePhotoOutput } from 'react-native-vision-camera';
+import {
+  useCameraDevice,
+  useCameraPermission,
+  usePhotoOutput,
+} from 'react-native-vision-camera';
 
-export type ScanCameraState = 'ready' | 'needs-permission' | 'blocked' | 'unavailable';
+export type ScanCameraState =
+  | 'ready'
+  | 'needs-permission'
+  | 'blocked'
+  | 'unavailable';
 
 /**
  * Camera for guided scans: permission, device and a photo output.
@@ -11,17 +19,18 @@ export type ScanCameraState = 'ready' | 'needs-permission' | 'blocked' | 'unavai
  * On the iOS Simulator there is no camera, so `state` is `unavailable`.
  */
 export function useScanCamera(position: 'front' | 'back') {
-  const { hasPermission, canRequestPermission, requestPermission } = useCameraPermission();
+  const { hasPermission, canRequestPermission, requestPermission } =
+    useCameraPermission();
   const device = useCameraDevice(position);
   const photoOutput = usePhotoOutput({ qualityPrioritization: 'balanced' });
 
   const state: ScanCameraState = !device
     ? 'unavailable'
     : hasPermission
-      ? 'ready'
-      : canRequestPermission
-        ? 'needs-permission'
-        : 'blocked';
+    ? 'ready'
+    : canRequestPermission
+    ? 'needs-permission'
+    : 'blocked';
 
   const takePhoto = useCallback(async () => {
     const file = await photoOutput.capturePhotoToFile({}, {});
@@ -30,5 +39,12 @@ export function useScanCamera(position: 'front' | 'back') {
 
   const openSettings = useCallback(() => Linking.openSettings(), []);
 
-  return { state, device, photoOutput, requestPermission, openSettings, takePhoto };
+  return {
+    state,
+    device,
+    photoOutput,
+    requestPermission,
+    openSettings,
+    takePhoto,
+  };
 }

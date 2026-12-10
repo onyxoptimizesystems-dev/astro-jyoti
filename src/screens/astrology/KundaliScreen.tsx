@@ -3,6 +3,7 @@ import { StyleSheet, View } from 'react-native';
 import {
   CalendarDays,
   FileText,
+  Menu,
   MessageCircle,
   Moon,
   Sparkles,
@@ -12,13 +13,13 @@ import {
 } from 'lucide-react-native';
 import {
   AppText,
-  Badge,
   Card,
   ChipGroup,
   Divider,
   EmptyState,
   FadeInView,
   HeroHeader,
+  IconButton,
   InfoNote,
   ListItem,
   QueryView,
@@ -32,17 +33,25 @@ import {
   AshtakavargaTable,
   BhavaTable,
   ChartLegend,
-  DashaTimeline,
+  KundaliDashaPanel,
+  KundaliReadingsPanel,
   DetailList,
   FriendshipGrid,
   KundaliChart,
+  KundaliDrawer,
+  KpReportView,
+  KundaliYogasPanel,
   PlanetRow,
-  PredictionCard,
+  ProfileActions,
   ShadbalaList,
   TransitPanel,
 } from '@/components/astrology';
+import { useKpReport } from '@/hooks/useKpReport';
 import { useOpenKundaliPdf } from '@/hooks/useOpenKundaliPdf';
+import { useProfileActions } from '@/hooks/useProfileActions';
 import { ROUTES } from '@/navigation/routes';
+import { useAppDispatch, useAppSelector } from '@/redux/hooks';
+import { setLanguage } from '@/redux/slices/appSlice';
 import type { MainScreenProps } from '@/navigation/types';
 import { Kundali, useGetKundaliQuery } from '@/services/api/modules/astrology';
 import {
@@ -57,14 +66,26 @@ import {
   karakaRows,
   TRANSIT_CHOICE,
 } from '@/utils/kundaliCharts';
+import {
+  activeMenuId,
+  birthLine,
+  KundaliMenuItem,
+  KundaliSystem,
+  KundaliTab,
+  placeLine,
+  systemOptions,
+} from '@/utils/kundaliMenu';
+import { KpSection, kpSectionOptions } from '@/utils/kpSections';
+import { KUNDALI_LANGS } from '@/utils/kundaliYogas';
 import { DISCLAIMER } from '@/utils/modules';
 import { colors, moduleColors, spacing } from '@/utils/theme';
 
 const C = moduleColors.astrology;
-type Tab = 'chart' | 'planets' | 'dasha' | 'details' | 'predictions';
+type Tab = KundaliTab;
 const TABS = [
   { value: 'chart', label: 'Chart' },
   { value: 'planets', label: 'Planets' },
+  { value: 'yogas', label: 'Yogas' },
   { value: 'dasha', label: 'Dasha' },
   { value: 'details', label: 'Details' },
   { value: 'predictions', label: 'Insights' },
@@ -79,11 +100,51 @@ export function KundaliScreen({
   const [chartKey, setChartKey] = useState('lagna');
   const k = query.data;
   const pdf = useOpenKundaliPdf(route.params.profileId);
+  const actions = useProfileActions(route.params.profileId, () =>
+    navigation.goBack(),
+  );
+  const language = useAppSelector(s => s.app.language);
+  const dispatch = useAppDispatch();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [system, setSystem] = useState<KundaliSystem>('vedic');
+  const [kpSection, setKpSection] = useState<KpSection>('chart');
+  const kp = useKpReport(
+    route.params.profileId,
+    system === 'kp' ? [kpSection] : [],
+  );
+  const openKp = (section: KpSection) => {
+    setSystem('kp');
+    setKpSection(section);
+  };
   const openChat = () =>
     navigation.navigate(ROUTES.ASTRO_CHAT, {
       profileId: route.params.profileId,
       name: k?.name ?? 'Kundali',
     });
+  const profileId = route.params.profileId;
+  const runMenu = ({ action }: KundaliMenuItem) => {
+    switch (action.kind) {
+      case 'tab':
+        setSystem('vedic');
+        setTab(action.tab);
+        if (action.chartKey) setChartKey(action.chartKey);
+        return;
+      case 'kp':
+        return openKp(action.section);
+      case 'kpRectify':
+        return navigation.navigate(ROUTES.KP_RECTIFY, { profileId });
+      case 'kpHorary':
+        return navigation.navigate(ROUTES.KP_HORARY);
+      case 'varshphal':
+        return navigation.navigate(ROUTES.VARSHPHAL, { profileId });
+      case 'milan':
+        return navigation.navigate(ROUTES.KUNDLI_MILAN);
+      case 'chat':
+        return openChat();
+      case 'pdf':
+        return pdf.open();
+    }
+  };
 
   return (
     <Screen
@@ -96,6 +157,32 @@ export function KundaliScreen({
           }
           from={C.dark}
           to={C.main}
+          right={
+            <View style={styles.row}>
+              {actions.profile && (
+                <ProfileActions
+                  isSelf={actions.isSelf}
+                  onSelf={actions.markSelf}
+                  onEdit={() =>
+                    navigation.navigate(ROUTES.KUNDALI_FORM, {
+                      profileId: route.params.profileId,
+                    })
+                  }
+                  onDelete={actions.confirmDelete}
+                />
+              )}
+              {k && (
+                <IconButton
+                  icon={Menu}
+                  accessibilityLabel="Open menu"
+                  onPress={() => setMenuOpen(true)}
+                  color={colors.textOnDark}
+                  background="rgba(255,255,255,0.14)"
+                  size={36}
+                />
+              )}
+            </View>
+          }
         />
       }
     >
@@ -123,206 +210,243 @@ export function KundaliScreen({
               />
             </FadeInView>
 
-            <SegmentedControl
-              segments={TABS}
-              value={tab}
-              onChange={setTab}
+            <ChipGroup
+              options={systemOptions(language)}
+              value={system}
+              onChange={setSystem}
               color={C.main}
             />
 
-            {tab === 'chart' && (
+            {system === 'kp' && (
               <FadeInView style={styles.gap}>
                 <ChipGroup
-                  options={chartChoices(data)}
-                  value={chartKey}
-                  onChange={setChartKey}
+                  options={kpSectionOptions(language)}
+                  value={kpSection}
+                  onChange={setKpSection}
                   color={C.main}
                   scroll
                 />
-                {chartKey === TRANSIT_CHOICE ? (
-                  <TransitPanel profileId={data.profileId} />
-                ) : (
-                  <ChartCard data={data} chartKey={chartKey} />
-                )}
-                {chartKey === 'chalit' && (
-                  <Card>
-                    <SectionHeader
-                      title="Bhava madhya and sandhi"
-                      subtitle="Where each house starts, peaks and ends"
+                <SegmentedControl
+                  segments={KUNDALI_LANGS}
+                  value={language}
+                  onChange={l => dispatch(setLanguage(l))}
+                  color={C.main}
+                />
+                <KpReportView
+                  report={kp}
+                  sections={[kpSection]}
+                  lang={language}
+                  onRectify={() =>
+                    navigation.navigate(ROUTES.KP_RECTIFY, { profileId })
+                  }
+                  onHorary={() => navigation.navigate(ROUTES.KP_HORARY)}
+                />
+              </FadeInView>
+            )}
+
+            {system === 'vedic' && (
+              <>
+                <SegmentedControl
+                  segments={TABS}
+                  value={tab}
+                  onChange={setTab}
+                  color={C.main}
+                />
+
+                {tab === 'chart' && (
+                  <FadeInView style={styles.gap}>
+                    <ChipGroup
+                      options={chartChoices(data)}
+                      value={chartKey}
+                      onChange={setChartKey}
+                      color={C.main}
+                      scroll
                     />
-                    <BhavaTable bhavas={data.bhavas} />
-                  </Card>
-                )}
-                <Card>
-                  <SectionHeader title="More systems" />
-                  <ListItem
-                    title="KP chart"
-                    subtitle="Placidus cusps, star and sub lords, significators"
-                    icon={Target}
-                    iconColor={C.main}
-                    iconBackground={C.light}
-                    onPress={() =>
-                      navigation.navigate(ROUTES.KP_CHART, {
-                        profileId: data.profileId,
-                      })
-                    }
-                  />
-                  <Divider inset={52} />
-                  <ListItem
-                    title="Varshphal"
-                    subtitle="Annual chart from each birthday, Muntha, office-bearers"
-                    icon={CalendarDays}
-                    iconColor={C.main}
-                    iconBackground={C.light}
-                    onPress={() =>
-                      navigation.navigate(ROUTES.VARSHPHAL, {
-                        profileId: data.profileId,
-                      })
-                    }
-                  />
-                  <Divider inset={52} />
-                  <ReportActions
-                    onChat={openChat}
-                    onPdf={pdf.open}
-                    pdfLoading={pdf.isLoading}
-                  />
-                </Card>
-                <Card>
-                  <SectionHeader title="Doshas" />
-                  {data.doshas.map((d, i) => (
-                    <View key={d.name}>
-                      {i > 0 && <Divider />}
-                      <View style={styles.dosha}>
-                        <View style={styles.flex}>
-                          <AppText variant="bodyStrong">{d.name}</AppText>
-                          <AppText variant="small" color={colors.textMuted}>
-                            {d.note}
-                          </AppText>
-                        </View>
-                        <Badge
-                          label={d.present ? 'Present' : 'Not present'}
-                          tone={d.present ? 'warning' : 'success'}
+                    {chartKey === TRANSIT_CHOICE ? (
+                      <TransitPanel profileId={data.profileId} />
+                    ) : (
+                      <ChartCard data={data} chartKey={chartKey} />
+                    )}
+                    {chartKey === 'chalit' && (
+                      <Card>
+                        <SectionHeader
+                          title="Bhava madhya and sandhi"
+                          subtitle="Where each house starts, peaks and ends"
                         />
-                      </View>
-                    </View>
-                  ))}
-                </Card>
-              </FadeInView>
-            )}
+                        <BhavaTable bhavas={data.bhavas} />
+                      </Card>
+                    )}
+                    <Card>
+                      <SectionHeader title="More systems" />
+                      <ListItem
+                        title="KP chart"
+                        subtitle="Placidus cusps, star and sub lords, significators"
+                        icon={Target}
+                        iconColor={C.main}
+                        iconBackground={C.light}
+                        onPress={() => openKp('chart')}
+                      />
+                      <Divider inset={52} />
+                      <ListItem
+                        title="Varshphal"
+                        subtitle="Annual chart from each birthday, Muntha, office-bearers"
+                        icon={CalendarDays}
+                        iconColor={C.main}
+                        iconBackground={C.light}
+                        onPress={() =>
+                          navigation.navigate(ROUTES.VARSHPHAL, {
+                            profileId: data.profileId,
+                          })
+                        }
+                      />
+                      <Divider inset={52} />
+                      <ReportActions
+                        onChat={openChat}
+                        onPdf={pdf.open}
+                        pdfLoading={pdf.isLoading}
+                      />
+                    </Card>
+                  </FadeInView>
+                )}
 
-            {tab === 'planets' && (
-              <FadeInView style={styles.gap}>
-                <Card>
-                  {data.planets.map((p, i) => (
-                    <View key={p.code}>
-                      {i > 0 && <Divider inset={52} />}
-                      <PlanetRow planet={p} />
-                    </View>
-                  ))}
-                </Card>
-                <Card>
-                  <SectionHeader title="Planet friendship" />
-                  <FriendshipGrid friendship={data.friendship} />
-                </Card>
-                <Card>
-                  <SectionHeader
-                    title="Chara karakas"
-                    subtitle="Jaimini: ranked by degree within the sign"
-                  />
-                  <DetailList rows={karakaRows(data.jaimini)} />
-                </Card>
-                <Card>
-                  <SectionHeader
-                    title="Ashtakavarga"
-                    subtitle="Bindus each graha gives every sign"
-                  />
-                  <AshtakavargaTable ashtakavarga={data.ashtakavarga} />
-                </Card>
-                <Card>
-                  <SectionHeader
-                    title="Shad Bala"
-                    subtitle="Six-fold strength against each graha's required rupas"
-                  />
-                  <ShadbalaList shadbala={data.shadbala} />
-                </Card>
-                {data.shadbala.notes.map(n => (
-                  <InfoNote key={n} text={n} />
-                ))}
-              </FadeInView>
-            )}
+                {tab === 'planets' && (
+                  <FadeInView style={styles.gap}>
+                    <Card>
+                      {data.planets.map((p, i) => (
+                        <View key={p.code}>
+                          {i > 0 && <Divider inset={52} />}
+                          <PlanetRow planet={p} />
+                        </View>
+                      ))}
+                    </Card>
+                    <Card>
+                      <SectionHeader title="Planet friendship" />
+                      <FriendshipGrid friendship={data.friendship} />
+                    </Card>
+                    <Card>
+                      <SectionHeader
+                        title="Chara karakas"
+                        subtitle="Jaimini: ranked by degree within the sign"
+                      />
+                      <DetailList rows={karakaRows(data.jaimini)} />
+                    </Card>
+                    <Card>
+                      <SectionHeader
+                        title="Ashtakavarga"
+                        subtitle="Bindus each graha gives every sign"
+                      />
+                      <AshtakavargaTable ashtakavarga={data.ashtakavarga} />
+                    </Card>
+                    <Card>
+                      <SectionHeader
+                        title="Shad Bala"
+                        subtitle="Six-fold strength against each graha's required rupas"
+                      />
+                      <ShadbalaList shadbala={data.shadbala} />
+                    </Card>
+                    {data.shadbala.notes.map(n => (
+                      <InfoNote key={n} text={n} />
+                    ))}
+                  </FadeInView>
+                )}
 
-            {tab === 'details' && (
-              <FadeInView style={styles.gap}>
-                <Card>
-                  <SectionHeader
-                    title="Panchang at birth"
-                    subtitle="The Hindu day starts at sunrise"
-                  />
-                  <DetailList rows={panchangRows(data.panchang)} />
-                </Card>
-                <Card>
-                  <SectionHeader
-                    title="Avakhada chakra"
-                    subtitle="From the Moon's sign and nakshatra"
-                  />
-                  <DetailList rows={avakhadaRows(data.avakhada)} />
-                </Card>
-                <Card>
-                  <SectionHeader
-                    title="Ghatak chakra"
-                    subtitle="Times to avoid for important beginnings; traditions differ on some columns"
-                  />
-                  <DetailList rows={ghatakRows(data.ghatak)} />
-                </Card>
-              </FadeInView>
-            )}
-
-            {tab === 'dasha' && (
-              <FadeInView>
-                <Card>
-                  <SectionHeader title="Vimshottari dasha" />
-                  <DashaTimeline dashas={data.dashas} />
-                </Card>
-              </FadeInView>
-            )}
-
-            {tab === 'predictions' && (
-              <View style={styles.gap}>
-                <FadeInView>
-                  <Card>
-                    <ReportActions
-                      onChat={openChat}
-                      onPdf={pdf.open}
-                      pdfLoading={pdf.isLoading}
-                    />
-                  </Card>
-                </FadeInView>
-                {data.predictions.length === 0 ? (
-                  <Card>
-                    <EmptyState
-                      icon={Sparkles}
-                      title="No readings yet"
-                      message="Career, marriage, health and finance readings from your chart will appear here."
+                {tab === 'yogas' && (
+                  <FadeInView>
+                    <KundaliYogasPanel
+                      kundali={data}
+                      initialLang={language}
                       color={C.main}
                     />
-                  </Card>
-                ) : (
-                  data.predictions.map((p, i) => (
-                    <FadeInView key={p.area} index={i + 1}>
-                      <PredictionCard prediction={p} color={C.main} />
+                  </FadeInView>
+                )}
+
+                {tab === 'details' && (
+                  <FadeInView style={styles.gap}>
+                    <Card>
+                      <SectionHeader
+                        title="Panchang at birth"
+                        subtitle="The Hindu day starts at sunrise"
+                      />
+                      <DetailList rows={panchangRows(data.panchang)} />
+                    </Card>
+                    <Card>
+                      <SectionHeader
+                        title="Avakhada chakra"
+                        subtitle="From the Moon's sign and nakshatra"
+                      />
+                      <DetailList rows={avakhadaRows(data.avakhada)} />
+                    </Card>
+                    <Card>
+                      <SectionHeader
+                        title="Ghatak chakra"
+                        subtitle="Times to avoid for important beginnings; traditions differ on some columns"
+                      />
+                      <DetailList rows={ghatakRows(data.ghatak)} />
+                    </Card>
+                  </FadeInView>
+                )}
+
+                {tab === 'dasha' && (
+                  <FadeInView>
+                    <KundaliDashaPanel
+                      kundali={data}
+                      initialLang={language}
+                      color={C.main}
+                    />
+                  </FadeInView>
+                )}
+
+                {tab === 'predictions' && (
+                  <View style={styles.gap}>
+                    <FadeInView>
+                      <Card>
+                        <ReportActions
+                          onChat={openChat}
+                          onPdf={pdf.open}
+                          pdfLoading={pdf.isLoading}
+                        />
+                      </Card>
                     </FadeInView>
-                  ))
+                    {data.predictions.length === 0 ? (
+                      <Card>
+                        <EmptyState
+                          icon={Sparkles}
+                          title="No readings yet"
+                          message="Career, marriage, health and finance readings from your chart will appear here."
+                          color={C.main}
+                        />
+                      </Card>
+                    ) : (
+                      <FadeInView index={1}>
+                        <KundaliReadingsPanel
+                          kundali={data}
+                          initialLang={language}
+                          color={C.main}
+                        />
+                      </FadeInView>
+                    )}
+                  </View>
                 )}
-                {data.predictionNotes.length > 0 && (
-                  <InfoNote text={data.predictionNotes.join(' ')} />
-                )}
-              </View>
+              </>
             )}
 
             <InfoNote text={DISCLAIMER} />
           </>
         )}
       </QueryView>
+      {k && (
+        <KundaliDrawer
+          visible={menuOpen}
+          onClose={() => setMenuOpen(false)}
+          name={k.name}
+          birth={actions.profile && birthLine(actions.profile.birthDateTime)}
+          place={actions.profile && placeLine(actions.profile)}
+          lang={language}
+          onLangChange={l => dispatch(setLanguage(l))}
+          activeId={activeMenuId({ system, tab, chartKey, kpSection })}
+          onSelect={runMenu}
+        />
+      )}
     </Screen>
   );
 }
@@ -350,7 +474,7 @@ function ReportActions({
       <Divider inset={52} />
       <ListItem
         title={pdfLoading ? 'Preparing PDF…' : 'Kundali PDF report'}
-        subtitle="Charts, planets, dasha, doshas and readings — open or share"
+        subtitle="Charts, planets, dasha, yogas, doshas and readings — open or share"
         icon={FileText}
         iconColor={C.main}
         iconBackground={C.light}

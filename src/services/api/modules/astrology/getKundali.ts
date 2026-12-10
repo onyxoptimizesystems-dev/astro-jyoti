@@ -9,7 +9,7 @@ export const getKundaliApi = baseApi.injectEndpoints({
       query: profileId => `/astrology/profiles/${profileId}/kundali`,
       transformResponse: (res: ApiEnvelope<Kundali>) => unwrap(res),
       providesTags: (_r, _e, id) => [{ type: 'Kundali', id }],
-      // A kundali never changes — keep it for the whole session.
+      // A kundali changes only when its profile is edited (that refetches it): keep it an hour.
       keepUnusedDataFor: 3600,
     }),
   }),

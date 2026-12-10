@@ -320,12 +320,17 @@
     12
    ],
    "c": [
-    4,
-    9
+    7,
+    6,
+    2,
+    3,
+    10,
+    4
    ],
    "d": [
     1
-   ]
+   ],
+   "noneInStar": true
   },
   {
    "graha": "Mo",
@@ -336,12 +341,17 @@
     4
    ],
    "c": [
-    4,
-    9
+    7,
+    6,
+    2,
+    3,
+    10,
+    4
    ],
    "d": [
     12
-   ]
+   ],
+   "noneInStar": false
   },
   {
    "graha": "Ma",
@@ -358,7 +368,8 @@
    "d": [
     4,
     9
-   ]
+   ],
+   "noneInStar": false
   },
   {
    "graha": "Me",
@@ -369,13 +380,18 @@
     12
    ],
    "c": [
-    4,
-    9
+    7,
+    6,
+    2,
+    3,
+    10,
+    4
    ],
    "d": [
     2,
     11
-   ]
+   ],
+   "noneInStar": true
   },
   {
    "graha": "Ju",
@@ -386,13 +402,16 @@
     3
    ],
    "c": [
-    3,
+    5,
+    8,
+    2,
     10
    ],
    "d": [
     5,
     8
-   ]
+   ],
+   "noneInStar": false
   },
   {
    "graha": "Ve",
@@ -408,7 +427,8 @@
    "d": [
     3,
     10
-   ]
+   ],
+   "noneInStar": false
   },
   {
    "graha": "Sa",
@@ -419,13 +439,16 @@
     7
    ],
    "c": [
-    3,
+    5,
+    8,
+    2,
     10
    ],
    "d": [
     6,
     7
-   ]
+   ],
+   "noneInStar": true
   },
   {
    "graha": "Ra",
@@ -440,9 +463,12 @@
     8
    ],
    "d": [
-    3,
+    5,
+    8,
+    2,
     10
-   ]
+   ],
+   "noneInStar": false
   },
   {
    "graha": "Ke",
@@ -457,9 +483,14 @@
     10
    ],
    "d": [
-    4,
-    9
-   ]
+    7,
+    6,
+    2,
+    3,
+    10,
+    4
+   ],
+   "noneInStar": false
   }
  ],
  "houseSignificators": [
@@ -480,9 +511,17 @@
    "b": [
     "Ve"
    ],
-   "c": [],
+   "c": [
+    "Su",
+    "Mo",
+    "Me",
+    "Ju",
+    "Sa"
+   ],
    "d": [
-    "Me"
+    "Me",
+    "Ra",
+    "Ke"
    ]
   },
   {
@@ -497,13 +536,14 @@
     "Ra"
    ],
    "c": [
-    "Ju",
-    "Sa",
+    "Su",
+    "Mo",
+    "Me",
     "Ke"
    ],
    "d": [
     "Ve",
-    "Ra"
+    "Ke"
    ]
   },
   {
@@ -530,19 +570,27 @@
    "a": [],
    "b": [],
    "c": [
+    "Ju",
+    "Sa",
     "Ra"
    ],
    "d": [
-    "Ju"
+    "Ju",
+    "Ra"
    ]
   },
   {
    "house": 6,
    "a": [],
    "b": [],
-   "c": [],
+   "c": [
+    "Su",
+    "Mo",
+    "Me"
+   ],
    "d": [
-    "Sa"
+    "Sa",
+    "Ke"
    ]
   },
   {
@@ -551,9 +599,14 @@
    "b": [
     "Sa"
    ],
-   "c": [],
+   "c": [
+    "Su",
+    "Mo",
+    "Me"
+   ],
    "d": [
-    "Sa"
+    "Sa",
+    "Ke"
    ]
   },
   {
@@ -561,10 +614,13 @@
    "a": [],
    "b": [],
    "c": [
+    "Ju",
+    "Sa",
     "Ra"
    ],
    "d": [
-    "Ju"
+    "Ju",
+    "Ra"
    ]
   },
   {
@@ -578,14 +634,10 @@
     "Ke"
    ],
    "c": [
-    "Su",
-    "Mo",
-    "Ma",
-    "Me"
+    "Ma"
    ],
    "d": [
-    "Ma",
-    "Ke"
+    "Ma"
    ]
   },
   {
@@ -597,13 +649,17 @@
     "Ma"
    ],
    "c": [
+    "Su",
+    "Mo",
+    "Me",
     "Ju",
     "Sa",
     "Ke"
    ],
    "d": [
     "Ve",
-    "Ra"
+    "Ra",
+    "Ke"
    ]
   },
   {
@@ -627,6 +683,560 @@
    ],
    "d": [
     "Mo"
+   ]
+  }
+ ],
+ "nodeAgency": [
+  {
+   "node": "Ra",
+   "agents": [
+    {
+     "via": "conjunction",
+     "graha": "Ju",
+     "houses": [
+      3,
+      5,
+      8
+     ]
+    },
+    {
+     "via": "sign-lord",
+     "graha": "Ve",
+     "houses": [
+      2,
+      3,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "node": "Ke",
+   "agents": [
+    {
+     "via": "aspect",
+     "graha": "Sa",
+     "houses": [
+      7,
+      6
+     ]
+    },
+    {
+     "via": "star-lord",
+     "graha": "Ve",
+     "houses": [
+      2,
+      3,
+      10
+     ]
+    },
+    {
+     "via": "sign-lord",
+     "graha": "Ma",
+     "houses": [
+      10,
+      4,
+      9
+     ]
+    }
+   ]
+  }
+ ],
+ "fourFold": [
+  {
+   "graha": "Su",
+   "chain": [
+    {
+     "level": "planet",
+     "graha": "Su",
+     "houses": [
+      9,
+      12,
+      7,
+      6,
+      2,
+      3,
+      10,
+      4,
+      1
+     ]
+    },
+    {
+     "level": "star",
+     "graha": "Ke",
+     "houses": [
+      2,
+      9,
+      3,
+      10,
+      7,
+      6,
+      4
+     ]
+    },
+    {
+     "level": "sub",
+     "graha": "Ke",
+     "houses": [
+      2,
+      9,
+      3,
+      10,
+      7,
+      6,
+      4
+     ]
+    },
+    {
+     "level": "subSub",
+     "graha": "Mo",
+     "houses": [
+      9,
+      4,
+      7,
+      6,
+      2,
+      3,
+      10,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "graha": "Mo",
+   "chain": [
+    {
+     "level": "planet",
+     "graha": "Mo",
+     "houses": [
+      9,
+      4,
+      7,
+      6,
+      2,
+      3,
+      10,
+      12
+     ]
+    },
+    {
+     "level": "star",
+     "graha": "Ke",
+     "houses": [
+      2,
+      9,
+      3,
+      10,
+      7,
+      6,
+      4
+     ]
+    },
+    {
+     "level": "sub",
+     "graha": "Ra",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    },
+    {
+     "level": "subSub",
+     "graha": "Ke",
+     "houses": [
+      2,
+      9,
+      3,
+      10,
+      7,
+      6,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "graha": "Ma",
+   "chain": [
+    {
+     "level": "planet",
+     "graha": "Ma",
+     "houses": [
+      10,
+      4,
+      9
+     ]
+    },
+    {
+     "level": "star",
+     "graha": "Ma",
+     "houses": [
+      10,
+      4,
+      9
+     ]
+    },
+    {
+     "level": "sub",
+     "graha": "Mo",
+     "houses": [
+      9,
+      4,
+      7,
+      6,
+      2,
+      3,
+      10,
+      12
+     ]
+    },
+    {
+     "level": "subSub",
+     "graha": "Ve",
+     "houses": [
+      4,
+      2,
+      12,
+      3,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "graha": "Me",
+   "chain": [
+    {
+     "level": "planet",
+     "graha": "Me",
+     "houses": [
+      9,
+      12,
+      7,
+      6,
+      2,
+      3,
+      10,
+      4,
+      11
+     ]
+    },
+    {
+     "level": "star",
+     "graha": "Ke",
+     "houses": [
+      2,
+      9,
+      3,
+      10,
+      7,
+      6,
+      4
+     ]
+    },
+    {
+     "level": "sub",
+     "graha": "Mo",
+     "houses": [
+      9,
+      4,
+      7,
+      6,
+      2,
+      3,
+      10,
+      12
+     ]
+    },
+    {
+     "level": "subSub",
+     "graha": "Me",
+     "houses": [
+      9,
+      12,
+      7,
+      6,
+      2,
+      3,
+      10,
+      4,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "graha": "Ju",
+   "chain": [
+    {
+     "level": "planet",
+     "graha": "Ju",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    },
+    {
+     "level": "star",
+     "graha": "Ra",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    },
+    {
+     "level": "sub",
+     "graha": "Me",
+     "houses": [
+      9,
+      12,
+      7,
+      6,
+      2,
+      3,
+      10,
+      4,
+      11
+     ]
+    },
+    {
+     "level": "subSub",
+     "graha": "Ju",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "graha": "Ve",
+   "chain": [
+    {
+     "level": "planet",
+     "graha": "Ve",
+     "houses": [
+      4,
+      2,
+      12,
+      3,
+      10
+     ]
+    },
+    {
+     "level": "star",
+     "graha": "Mo",
+     "houses": [
+      9,
+      4,
+      7,
+      6,
+      2,
+      3,
+      10,
+      12
+     ]
+    },
+    {
+     "level": "sub",
+     "graha": "Sa",
+     "houses": [
+      3,
+      7,
+      5,
+      8,
+      2,
+      10,
+      6
+     ]
+    },
+    {
+     "level": "subSub",
+     "graha": "Me",
+     "houses": [
+      9,
+      12,
+      7,
+      6,
+      2,
+      3,
+      10,
+      4,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "graha": "Sa",
+   "chain": [
+    {
+     "level": "planet",
+     "graha": "Sa",
+     "houses": [
+      3,
+      7,
+      5,
+      8,
+      2,
+      10,
+      6
+     ]
+    },
+    {
+     "level": "star",
+     "graha": "Ra",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    },
+    {
+     "level": "sub",
+     "graha": "Ve",
+     "houses": [
+      4,
+      2,
+      12,
+      3,
+      10
+     ]
+    },
+    {
+     "level": "subSub",
+     "graha": "Ju",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "graha": "Ra",
+   "chain": [
+    {
+     "level": "planet",
+     "graha": "Ra",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    },
+    {
+     "level": "star",
+     "graha": "Ju",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    },
+    {
+     "level": "sub",
+     "graha": "Me",
+     "houses": [
+      9,
+      12,
+      7,
+      6,
+      2,
+      3,
+      10,
+      4,
+      11
+     ]
+    },
+    {
+     "level": "subSub",
+     "graha": "Ju",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "graha": "Ke",
+   "chain": [
+    {
+     "level": "planet",
+     "graha": "Ke",
+     "houses": [
+      2,
+      9,
+      3,
+      10,
+      7,
+      6,
+      4
+     ]
+    },
+    {
+     "level": "star",
+     "graha": "Ve",
+     "houses": [
+      4,
+      2,
+      12,
+      3,
+      10
+     ]
+    },
+    {
+     "level": "sub",
+     "graha": "Me",
+     "houses": [
+      9,
+      12,
+      7,
+      6,
+      2,
+      3,
+      10,
+      4,
+      11
+     ]
+    },
+    {
+     "level": "subSub",
+     "graha": "Ra",
+     "houses": [
+      3,
+      5,
+      8,
+      2,
+      10
+     ]
+    }
    ]
   }
  ],
@@ -705,7 +1315,17 @@
   ]
  },
  "notes": [
-  "Krishnamurti ayanamsa and Placidus cusps.",
-  "Rahu and Ketu also signify the houses owned by their sign lord (the agent rule, simplified)."
+  {
+   "text": "Krishnamurti ayanamsa and Placidus cusps.",
+   "textHi": "कृष्णमूर्ति अयनांश और प्लेसिडस भाव-संधि।"
+  },
+  {
+   "text": "Rahu and Ketu act for grahas conjoined with or aspecting them, then their star lord and sign lord (Ketu: no conjunction, only special aspects of Mars, Jupiter and Saturn).",
+   "textHi": "राहु और केतु पहले अपने साथ बैठे या दृष्टि डालने वाले ग्रहों का, फिर अपने नक्षत्र-स्वामी और राशि-स्वामी का फल देते हैं (केतु: युति नहीं, केवल मंगल, गुरु और शनि की विशेष दृष्टि)।"
+  },
+  {
+   "text": "A graha with no planet in its stars gives its own houses strongly.",
+   "textHi": "जिस ग्रह के नक्षत्रों में कोई ग्रह नहीं, वह अपने भावों का फल प्रबलता से देता है।"
+  }
  ]
 }

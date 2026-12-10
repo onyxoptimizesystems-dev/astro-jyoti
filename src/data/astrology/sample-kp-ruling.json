@@ -1,0 +1,225 @@
+{
+ "at": "2026-12-10T17:18",
+ "timeZone": "Asia/Kolkata",
+ "place": {
+  "id": "1269515",
+  "name": "Jaipur, Rajasthan"
+ },
+ "weekday": "Thursday",
+ "lagna": {
+  "longitude": 51.473223,
+  "sign": "Vrishabha",
+  "lords": {
+   "sign": "Ve",
+   "star": "Mo",
+   "sub": "Ve",
+   "subSub": "Ra"
+  }
+ },
+ "moon": {
+  "longitude": 250.142851,
+  "sign": "Dhanu",
+  "nakshatra": "Mula",
+  "lords": {
+   "sign": "Ju",
+   "star": "Ke",
+   "sub": "Sa",
+   "subSub": "Ve"
+  }
+ },
+ "rulers": [
+  {
+   "graha": "Mo",
+   "roles": [
+    "lagna-star"
+   ],
+   "node": null,
+   "retrograde": false,
+   "rejected": false
+  },
+  {
+   "graha": "Ve",
+   "roles": [
+    "lagna-sign",
+    "lagna-sub"
+   ],
+   "node": null,
+   "retrograde": false,
+   "rejected": false
+  },
+  {
+   "graha": "Ke",
+   "roles": [
+    "moon-star"
+   ],
+   "node": null,
+   "retrograde": false,
+   "rejected": false
+  },
+  {
+   "graha": "Ju",
+   "roles": [
+    "moon-sign",
+    "day"
+   ],
+   "node": null,
+   "retrograde": false,
+   "rejected": false
+  }
+ ],
+ "set": [
+  "Mo",
+  "Ve",
+  "Ke",
+  "Ju"
+ ],
+ "days": [
+  {
+   "date": "2026-12-10",
+   "dayLord": "Ju",
+   "moonStar": "Ke",
+   "moonSign": "Ju",
+   "from": "17:18"
+  },
+  {
+   "date": "2026-12-11",
+   "dayLord": "Ve",
+   "moonStar": "Ve",
+   "moonSign": "Ju",
+   "from": "07:05"
+  },
+  {
+   "date": "2026-12-17",
+   "dayLord": "Ju",
+   "moonStar": "Ju",
+   "moonSign": "Ju",
+   "from": "09:09"
+  },
+  {
+   "date": "2026-12-25",
+   "dayLord": "Ve",
+   "moonStar": "Ju",
+   "moonSign": "Mo",
+   "from": "19:13"
+  },
+  {
+   "date": "2027-01-07",
+   "dayLord": "Ju",
+   "moonStar": "Ve",
+   "moonSign": "Ju",
+   "from": "07:17"
+  },
+  {
+   "date": "2027-01-08",
+   "dayLord": "Ve",
+   "moonStar": "Ve",
+   "moonSign": "Ju",
+   "from": "07:17"
+  }
+ ],
+ "lagnaWindows": [
+  {
+   "start": "2026-12-10T17:18",
+   "end": "2026-12-10T17:23",
+   "sign": "Ve",
+   "star": "Mo",
+   "sub": "Ve"
+  },
+  {
+   "start": "2026-12-10T20:08",
+   "end": "2026-12-10T20:11",
+   "sign": "Mo",
+   "star": "Ju",
+   "sub": "Mo"
+  },
+  {
+   "start": "2026-12-11T04:28",
+   "end": "2026-12-11T04:37",
+   "sign": "Ve",
+   "star": "Ju",
+   "sub": "Ju"
+  },
+  {
+   "start": "2026-12-11T04:55",
+   "end": "2026-12-11T04:59",
+   "sign": "Ve",
+   "star": "Ju",
+   "sub": "Ke"
+  },
+  {
+   "start": "2026-12-11T04:59",
+   "end": "2026-12-11T05:09",
+   "sign": "Ve",
+   "star": "Ju",
+   "sub": "Ve"
+  },
+  {
+   "start": "2026-12-11T05:12",
+   "end": "2026-12-11T05:15",
+   "sign": "Ve",
+   "star": "Ju",
+   "sub": "Mo"
+  },
+  {
+   "start": "2026-12-11T07:33",
+   "end": "2026-12-11T07:36",
+   "sign": "Ju",
+   "star": "Ke",
+   "sub": "Ke"
+  },
+  {
+   "start": "2026-12-11T07:36",
+   "end": "2026-12-11T07:46",
+   "sign": "Ju",
+   "star": "Ke",
+   "sub": "Ve"
+  },
+  {
+   "start": "2026-12-11T07:49",
+   "end": "2026-12-11T07:54",
+   "sign": "Ju",
+   "star": "Ke",
+   "sub": "Mo"
+  },
+  {
+   "start": "2026-12-11T08:06",
+   "end": "2026-12-11T08:13",
+   "sign": "Ju",
+   "star": "Ke",
+   "sub": "Ju"
+  },
+  {
+   "start": "2026-12-11T08:30",
+   "end": "2026-12-11T08:40",
+   "sign": "Ju",
+   "star": "Ve",
+   "sub": "Ve"
+  },
+  {
+   "start": "2026-12-11T08:42",
+   "end": "2026-12-11T08:47",
+   "sign": "Ju",
+   "star": "Ve",
+   "sub": "Mo"
+  }
+ ],
+ "notes": [
+  {
+   "text": "Ruling Planets are the lords of the moment: lagna star and sign, Moon star and sign, the day, and the lagna sub.",
+   "textHi": "शासक ग्रह इस क्षण के स्वामी हैं: लग्न का नक्षत्र और राशि, चंद्र का नक्षत्र और राशि, वार, और लग्न का उप-स्वामी।"
+  },
+  {
+   "text": "A matter happens in the periods of its significators that are also Ruling Planets (fruitful significators).",
+   "textHi": "विषय उन कारकों की दशा में होता है जो शासक ग्रह भी हैं (फलदायी कारक)।"
+  },
+  {
+   "text": "Rahu or Ketu linked to a Ruling Planet acts for it and is stronger. A Ruling Planet in a retrograde planet’s star is left out.",
+   "textHi": "शासक ग्रह से जुड़ा राहु या केतु उसका प्रतिनिधि बनता है और अधिक बलवान होता है। वक्री ग्रह के नक्षत्र में स्थित शासक ग्रह छोड़ दिया जाता है।"
+  }
+ ],
+ "source": {
+  "book": "Astro Secrets & KP",
+  "part": 2,
+  "pages": "117–130; Part 6 PDF pp.31, 67–71, 135–140"
+ }
+}

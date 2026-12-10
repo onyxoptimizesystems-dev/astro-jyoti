@@ -18,8 +18,14 @@ import {
   SkeletonCard,
   SkeletonGrid,
 } from '@/components/common';
-import { ModuleCard, PanchangCard, ReportCard } from '@/components/home';
+import {
+  ModuleCard,
+  PanchangCard,
+  ReportCard,
+  SelfChartCard,
+} from '@/components/home';
 import { useOpenReport } from '@/hooks/useOpenReport';
+import { useSelfChart } from '@/hooks/useSelfChart';
 import { Mandala } from '@/images';
 import { ROUTES } from '@/navigation/routes';
 import { selectUser, useAppSelector } from '@/redux/hooks';
@@ -50,13 +56,22 @@ export function HomeScreen() {
   // Today at the default place (Jaipur); the backend picks the date in the place's time zone.
   const panchang = useGetDailyPanchangQuery();
   const openReport = useOpenReport();
+  // The user's own chart: running dasha, or a prompt to choose / add it.
+  const self = useSelfChart();
+  const language = useAppSelector(s => s.app.language);
   const refresh = () => {
     feed.refetch();
     panchang.refetch();
+    self.profiles.refetch();
   };
 
   return (
-    <Screen inTabs safeTop onRefresh={refresh} refreshing={feed.isFetching && !feed.isLoading}>
+    <Screen
+      inTabs
+      safeTop
+      onRefresh={refresh}
+      refreshing={feed.isFetching && !feed.isLoading}
+    >
       <View style={styles.top}>
         <Avatar name={user?.name ?? 'Guest'} />
         <View style={styles.flex}>
@@ -80,7 +95,10 @@ export function HomeScreen() {
           <>
             {user?.plan !== 'plus' && (
               <FadeInView>
-                <PressableScale onPress={() => navigation.navigate(ROUTES.PRICING)} style={styles.plus}>
+                <PressableScale
+                  onPress={() => navigation.navigate(ROUTES.PRICING)}
+                  style={styles.plus}
+                >
                   <GradientBackground from={colors.primary} to="#4A2C8F" />
                   <View style={styles.plusArt}>
                     <Mandala size={150} color={colors.gold} opacity={0.35} />
@@ -97,13 +115,39 @@ export function HomeScreen() {
             )}
 
             <FadeInView index={1}>
-              <SectionHeader title="Explore" actionLabel="See all" onAction={() => navigation.navigate(ROUTES.TABS, { screen: ROUTES.EXPLORE })} />
+              <SectionHeader
+                title="Explore"
+                actionLabel="See all"
+                onAction={() =>
+                  navigation.navigate(ROUTES.TABS, { screen: ROUTES.EXPLORE })
+                }
+              />
               <Grid columns={2}>
                 {APP_MODULES.slice(0, 4).map(m => (
-                  <ModuleCard key={m.key} module={m} onPress={() => navigation.navigate(m.route)} />
+                  <ModuleCard
+                    key={m.key}
+                    module={m}
+                    onPress={() => navigation.navigate(m.route)}
+                  />
                 ))}
               </Grid>
             </FadeInView>
+
+            {self.state && (
+              <FadeInView index={2}>
+                <SelfChartCard
+                  state={self.state}
+                  kundali={self.kundali.data}
+                  loading={self.kundali.isLoading}
+                  lang={language}
+                  onOpen={profileId =>
+                    navigation.navigate(ROUTES.KUNDALI, { profileId })
+                  }
+                  onChoose={self.choose}
+                  onAdd={() => navigation.navigate(ROUTES.KUNDALI_FORM)}
+                />
+              </FadeInView>
+            )}
 
             <FadeInView index={2}>
               <QueryView query={panchang} skeleton={<SkeletonCard />}>
@@ -119,7 +163,11 @@ export function HomeScreen() {
                     {data.dailyTip.title}
                   </AppText>
                 </View>
-                <AppText variant="small" color={colors.textSecondary} style={styles.tipBody}>
+                <AppText
+                  variant="small"
+                  color={colors.textSecondary}
+                  style={styles.tipBody}
+                >
                   {data.dailyTip.body}
                 </AppText>
               </Card>
@@ -130,11 +178,17 @@ export function HomeScreen() {
                 <SectionHeader
                   title="Recent reports"
                   actionLabel="All reports"
-                  onAction={() => navigation.navigate(ROUTES.TABS, { screen: ROUTES.REPORTS })}
+                  onAction={() =>
+                    navigation.navigate(ROUTES.TABS, { screen: ROUTES.REPORTS })
+                  }
                 />
                 <View style={styles.list}>
                   {data.recentReports.map(r => (
-                    <ReportCard key={r.id} report={r} onPress={() => openReport(r)} />
+                    <ReportCard
+                      key={r.id}
+                      report={r}
+                      onPress={() => openReport(r)}
+                    />
                   ))}
                 </View>
               </FadeInView>
@@ -150,7 +204,12 @@ const styles = StyleSheet.create({
   top: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   flex: { flex: 1 },
   skeleton: { gap: spacing.xl },
-  plus: { gap: spacing.xs, padding: spacing.xl, borderRadius: radius.xl, overflow: 'hidden' },
+  plus: {
+    gap: spacing.xs,
+    padding: spacing.xl,
+    borderRadius: radius.xl,
+    overflow: 'hidden',
+  },
   plusArt: { position: 'absolute', right: -30, top: -20 },
   tipRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   tipBody: { marginTop: spacing.xs },
