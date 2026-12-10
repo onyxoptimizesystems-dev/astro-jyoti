@@ -1,0 +1,1429 @@
+{
+ "marriage": {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "matter": "marriage",
+  "title": "Marriage",
+  "titleHi": "विवाह",
+  "status": "mixed",
+  "significators": [
+   {
+    "graha": "Ke",
+    "houses": [
+     2,
+     7
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Sa",
+    "houses": [
+     2,
+     7
+    ],
+    "level": "b"
+   },
+   {
+    "graha": "Ve",
+    "houses": [
+     2
+    ],
+    "level": "b"
+   },
+   {
+    "graha": "Me",
+    "houses": [
+     2,
+     7,
+     11
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Su",
+    "houses": [
+     2,
+     7
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Mo",
+    "houses": [
+     2,
+     7
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ju",
+    "houses": [
+     2
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ra",
+    "houses": [
+     2
+    ],
+    "level": "d"
+   }
+  ],
+  "now": {
+   "dasa": "Mo",
+   "bhukti": "Ra",
+   "antara": "Ma",
+   "active": false,
+   "end": "2026-12-19"
+  },
+  "windows": [
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ju",
+    "start": "2026-12-19",
+    "end": "2027-02-22",
+    "covers": [
+     2,
+     7
+    ],
+    "strength": "partial",
+    "sunDate": "2026-12-19",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Jupiter antara: houses 2, 7 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › गुरु अंतर: भाव 2, 7 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Sa",
+    "start": "2027-02-22",
+    "end": "2027-05-10",
+    "covers": [
+     2,
+     7
+    ],
+    "strength": "partial",
+    "sunDate": "2027-02-22",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Saturn antara: houses 2, 7 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शनि अंतर: भाव 2, 7 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Me",
+    "start": "2027-05-10",
+    "end": "2027-07-18",
+    "covers": [
+     2,
+     7,
+     11
+    ],
+    "strength": "partial",
+    "sunDate": "2027-05-16",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Mercury antara: houses 2, 7, 11 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › बुध अंतर: भाव 2, 7, 11 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ke",
+    "start": "2027-07-18",
+    "end": "2027-08-15",
+    "covers": [
+     2,
+     7
+    ],
+    "strength": "partial",
+    "sunDate": "2027-07-18",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Ketu antara: houses 2, 7 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › केतु अंतर: भाव 2, 7 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ve",
+    "start": "2027-08-15",
+    "end": "2027-11-04",
+    "covers": [
+     2,
+     7
+    ],
+    "strength": "partial",
+    "sunDate": "2027-08-15",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Venus antara: houses 2, 7 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शुक्र अंतर: भाव 2, 7 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Su",
+    "start": "2027-11-04",
+    "end": "2027-11-29",
+    "covers": [
+     2,
+     7
+    ],
+    "strength": "partial",
+    "sunDate": "2027-11-04",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Sun antara: houses 2, 7 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › सूर्य अंतर: भाव 2, 7 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Mo",
+    "start": "2027-11-29",
+    "end": "2028-01-08",
+    "covers": [
+     2,
+     7
+    ],
+    "strength": "partial",
+    "sunDate": "2027-12-17",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Moon antara: houses 2, 7 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › चन्द्र अंतर: भाव 2, 7 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ra",
+    "start": "2028-02-06",
+    "end": "2028-04-19",
+    "covers": [
+     2,
+     7
+    ],
+    "strength": "partial",
+    "sunDate": "2028-02-06",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Rahu antara: houses 2, 7 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › राहु अंतर: भाव 2, 7 सक्रिय।"
+   }
+  ],
+  "notes": [
+   {
+    "text": "A window opens when the dasa, bhukti and antara lords all signify the matter; the dasa lord decides first.",
+    "textHi": "जब दशा, भुक्ति और अंतर के स्वामी तीनों इस विषय के भाव दर्शाते हैं, तब समय बनता है; दशा स्वामी प्रमुख है।"
+   },
+   {
+    "text": "The Sun date narrows the month: the Sun is then in a sign and star whose lords signify the matter.",
+    "textHi": "सूर्य की तिथि महीना बताती है: तब सूर्य ऐसी राशि और नक्षत्र में होता है जिनके स्वामी इस विषय को दर्शाते हैं।"
+   },
+   {
+    "text": "These are windows of opportunity, not fixed dates; effort and circumstances still matter.",
+    "textHi": "ये अवसर की अवधियाँ हैं, निश्चित तिथियाँ नहीं; प्रयास और परिस्थितियाँ भी महत्वपूर्ण हैं।"
+   }
+  ],
+  "source": {
+   "book": "Astro Secrets & KP",
+   "part": 5,
+   "pages": "118–123, 230–232; Part 1 pp.127–130, 293"
+  }
+ },
+ "children": {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "matter": "children",
+  "title": "Children",
+  "titleHi": "संतान",
+  "status": "mixed",
+  "significators": [
+   {
+    "graha": "Ke",
+    "houses": [
+     2
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Ve",
+    "houses": [
+     2
+    ],
+    "level": "b"
+   },
+   {
+    "graha": "Me",
+    "houses": [
+     2,
+     11
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ju",
+    "houses": [
+     2,
+     5
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Sa",
+    "houses": [
+     2,
+     5
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ra",
+    "houses": [
+     2,
+     5
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Su",
+    "houses": [
+     2
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Mo",
+    "houses": [
+     2
+    ],
+    "level": "c"
+   }
+  ],
+  "now": {
+   "dasa": "Mo",
+   "bhukti": "Ra",
+   "antara": "Ma",
+   "active": false,
+   "end": "2026-12-19"
+  },
+  "windows": [
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ju",
+    "start": "2026-12-19",
+    "end": "2027-02-22",
+    "covers": [
+     2,
+     5
+    ],
+    "strength": "partial",
+    "sunDate": "2026-12-19",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Jupiter antara: houses 2, 5 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › गुरु अंतर: भाव 2, 5 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Sa",
+    "start": "2027-02-22",
+    "end": "2027-05-10",
+    "covers": [
+     2,
+     5
+    ],
+    "strength": "partial",
+    "sunDate": "2027-02-22",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Saturn antara: houses 2, 5 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शनि अंतर: भाव 2, 5 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Me",
+    "start": "2027-05-10",
+    "end": "2027-07-18",
+    "covers": [
+     2,
+     5,
+     11
+    ],
+    "strength": "partial",
+    "sunDate": "2027-05-16",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Mercury antara: houses 2, 5, 11 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › बुध अंतर: भाव 2, 5, 11 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ke",
+    "start": "2027-07-18",
+    "end": "2027-08-15",
+    "covers": [
+     2,
+     5
+    ],
+    "strength": "partial",
+    "sunDate": "2027-07-18",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Ketu antara: houses 2, 5 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › केतु अंतर: भाव 2, 5 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ve",
+    "start": "2027-08-15",
+    "end": "2027-11-04",
+    "covers": [
+     2,
+     5
+    ],
+    "strength": "partial",
+    "sunDate": "2027-08-15",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Venus antara: houses 2, 5 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शुक्र अंतर: भाव 2, 5 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Su",
+    "start": "2027-11-04",
+    "end": "2027-11-29",
+    "covers": [
+     2,
+     5
+    ],
+    "strength": "partial",
+    "sunDate": "2027-11-04",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Sun antara: houses 2, 5 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › सूर्य अंतर: भाव 2, 5 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Mo",
+    "start": "2027-11-29",
+    "end": "2028-01-08",
+    "covers": [
+     2,
+     5
+    ],
+    "strength": "partial",
+    "sunDate": "2027-12-17",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Moon antara: houses 2, 5 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › चन्द्र अंतर: भाव 2, 5 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ra",
+    "start": "2028-02-06",
+    "end": "2028-04-19",
+    "covers": [
+     2,
+     5
+    ],
+    "strength": "partial",
+    "sunDate": "2028-02-06",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Rahu antara: houses 2, 5 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › राहु अंतर: भाव 2, 5 सक्रिय।"
+   }
+  ],
+  "notes": [
+   {
+    "text": "A window opens when the dasa, bhukti and antara lords all signify the matter; the dasa lord decides first.",
+    "textHi": "जब दशा, भुक्ति और अंतर के स्वामी तीनों इस विषय के भाव दर्शाते हैं, तब समय बनता है; दशा स्वामी प्रमुख है।"
+   },
+   {
+    "text": "The Sun date narrows the month: the Sun is then in a sign and star whose lords signify the matter.",
+    "textHi": "सूर्य की तिथि महीना बताती है: तब सूर्य ऐसी राशि और नक्षत्र में होता है जिनके स्वामी इस विषय को दर्शाते हैं।"
+   },
+   {
+    "text": "These are windows of opportunity, not fixed dates; effort and circumstances still matter.",
+    "textHi": "ये अवसर की अवधियाँ हैं, निश्चित तिथियाँ नहीं; प्रयास और परिस्थितियाँ भी महत्वपूर्ण हैं।"
+   }
+  ],
+  "source": {
+   "book": "Astro Secrets & KP",
+   "part": 5,
+   "pages": "118–123, 230–232; Part 1 pp.127–130, 293"
+  }
+ },
+ "job": {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "matter": "job",
+  "title": "Job and profession",
+  "titleHi": "नौकरी और व्यवसाय",
+  "status": "promised",
+  "significators": [
+   {
+    "graha": "Ke",
+    "houses": [
+     2,
+     6,
+     10
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Ma",
+    "houses": [
+     10
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Ve",
+    "houses": [
+     2,
+     10
+    ],
+    "level": "b"
+   },
+   {
+    "graha": "Me",
+    "houses": [
+     2,
+     6,
+     10,
+     11
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Su",
+    "houses": [
+     2,
+     6,
+     10
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Mo",
+    "houses": [
+     2,
+     6,
+     10
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Sa",
+    "houses": [
+     2,
+     6,
+     10
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ju",
+    "houses": [
+     2,
+     10
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ra",
+    "houses": [
+     2,
+     10
+    ],
+    "level": "d"
+   }
+  ],
+  "now": {
+   "dasa": "Mo",
+   "bhukti": "Ra",
+   "antara": "Ma",
+   "active": true,
+   "end": "2026-12-19"
+  },
+  "windows": [
+   {
+    "dasa": "Mo",
+    "bhukti": "Ra",
+    "antara": "Ma",
+    "start": "2026-12-10",
+    "end": "2026-12-19",
+    "covers": [
+     2,
+     6,
+     10
+    ],
+    "strength": "partial",
+    "sunDate": "2026-12-10",
+    "retrograde": [],
+    "text": "Moon dasa › Rahu bhukti › Mars antara: houses 2, 6, 10 active.",
+    "textHi": "चन्द्र दशा › राहु भुक्ति › मंगल अंतर: भाव 2, 6, 10 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ju",
+    "start": "2026-12-19",
+    "end": "2027-02-22",
+    "covers": [
+     2,
+     6,
+     10
+    ],
+    "strength": "partial",
+    "sunDate": "2026-12-19",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Jupiter antara: houses 2, 6, 10 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › गुरु अंतर: भाव 2, 6, 10 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Sa",
+    "start": "2027-02-22",
+    "end": "2027-05-10",
+    "covers": [
+     2,
+     6,
+     10
+    ],
+    "strength": "partial",
+    "sunDate": "2027-02-22",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Saturn antara: houses 2, 6, 10 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शनि अंतर: भाव 2, 6, 10 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Me",
+    "start": "2027-05-10",
+    "end": "2027-07-18",
+    "covers": [
+     2,
+     6,
+     10,
+     11
+    ],
+    "strength": "partial",
+    "sunDate": "2027-05-10",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Mercury antara: houses 2, 6, 10, 11 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › बुध अंतर: भाव 2, 6, 10, 11 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ke",
+    "start": "2027-07-18",
+    "end": "2027-08-15",
+    "covers": [
+     2,
+     6,
+     10
+    ],
+    "strength": "partial",
+    "sunDate": "2027-07-18",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Ketu antara: houses 2, 6, 10 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › केतु अंतर: भाव 2, 6, 10 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ve",
+    "start": "2027-08-15",
+    "end": "2027-11-04",
+    "covers": [
+     2,
+     6,
+     10
+    ],
+    "strength": "partial",
+    "sunDate": "2027-08-15",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Venus antara: houses 2, 6, 10 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शुक्र अंतर: भाव 2, 6, 10 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Su",
+    "start": "2027-11-04",
+    "end": "2027-11-29",
+    "covers": [
+     2,
+     6,
+     10
+    ],
+    "strength": "partial",
+    "sunDate": "2027-11-04",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Sun antara: houses 2, 6, 10 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › सूर्य अंतर: भाव 2, 6, 10 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Mo",
+    "start": "2027-11-29",
+    "end": "2028-01-08",
+    "covers": [
+     2,
+     6,
+     10
+    ],
+    "strength": "partial",
+    "sunDate": "2027-11-29",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Moon antara: houses 2, 6, 10 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › चन्द्र अंतर: भाव 2, 6, 10 सक्रिय।"
+   }
+  ],
+  "notes": [
+   {
+    "text": "A window opens when the dasa, bhukti and antara lords all signify the matter; the dasa lord decides first.",
+    "textHi": "जब दशा, भुक्ति और अंतर के स्वामी तीनों इस विषय के भाव दर्शाते हैं, तब समय बनता है; दशा स्वामी प्रमुख है।"
+   },
+   {
+    "text": "The Sun date narrows the month: the Sun is then in a sign and star whose lords signify the matter.",
+    "textHi": "सूर्य की तिथि महीना बताती है: तब सूर्य ऐसी राशि और नक्षत्र में होता है जिनके स्वामी इस विषय को दर्शाते हैं।"
+   },
+   {
+    "text": "These are windows of opportunity, not fixed dates; effort and circumstances still matter.",
+    "textHi": "ये अवसर की अवधियाँ हैं, निश्चित तिथियाँ नहीं; प्रयास और परिस्थितियाँ भी महत्वपूर्ण हैं।"
+   }
+  ],
+  "source": {
+   "book": "Astro Secrets & KP",
+   "part": 5,
+   "pages": "118–123, 230–232; Part 1 pp.127–130, 293"
+  }
+ },
+ "property": {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "matter": "property",
+  "title": "House and land",
+  "titleHi": "मकान और भूमि",
+  "status": "mixed",
+  "significators": [
+   {
+    "graha": "Ve",
+    "houses": [
+     4,
+     12
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Me",
+    "houses": [
+     4,
+     11,
+     12
+    ],
+    "level": "b"
+   },
+   {
+    "graha": "Su",
+    "houses": [
+     4,
+     12
+    ],
+    "level": "b"
+   },
+   {
+    "graha": "Mo",
+    "houses": [
+     4,
+     12
+    ],
+    "level": "b"
+   },
+   {
+    "graha": "Ma",
+    "houses": [
+     4
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ke",
+    "houses": [
+     4
+    ],
+    "level": "d"
+   }
+  ],
+  "now": {
+   "dasa": "Mo",
+   "bhukti": "Ra",
+   "antara": "Ma",
+   "active": false,
+   "end": "2026-12-19"
+  },
+  "windows": [
+   {
+    "dasa": "Mo",
+    "bhukti": "Me",
+    "antara": "Me",
+    "start": "2029-11-18",
+    "end": "2030-01-30",
+    "covers": [
+     4,
+     11,
+     12
+    ],
+    "strength": "partial",
+    "sunDate": "2029-12-03",
+    "retrograde": [],
+    "text": "Moon dasa › Mercury bhukti › Mercury antara: houses 4, 11, 12 active.",
+    "textHi": "चन्द्र दशा › बुध भुक्ति › बुध अंतर: भाव 4, 11, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Me",
+    "antara": "Ke",
+    "start": "2030-01-30",
+    "end": "2030-03-01",
+    "covers": [
+     4,
+     11,
+     12
+    ],
+    "strength": "partial",
+    "sunDate": null,
+    "retrograde": [],
+    "text": "Moon dasa › Mercury bhukti › Ketu antara: houses 4, 11, 12 active.",
+    "textHi": "चन्द्र दशा › बुध भुक्ति › केतु अंतर: भाव 4, 11, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Me",
+    "antara": "Ve",
+    "start": "2030-03-01",
+    "end": "2030-05-27",
+    "covers": [
+     4,
+     11,
+     12
+    ],
+    "strength": "partial",
+    "sunDate": "2030-04-14",
+    "retrograde": [],
+    "text": "Moon dasa › Mercury bhukti › Venus antara: houses 4, 11, 12 active.",
+    "textHi": "चन्द्र दशा › बुध भुक्ति › शुक्र अंतर: भाव 4, 11, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Me",
+    "antara": "Su",
+    "start": "2030-05-27",
+    "end": "2030-06-22",
+    "covers": [
+     4,
+     11,
+     12
+    ],
+    "strength": "partial",
+    "sunDate": "2030-05-27",
+    "retrograde": [],
+    "text": "Moon dasa › Mercury bhukti › Sun antara: houses 4, 11, 12 active.",
+    "textHi": "चन्द्र दशा › बुध भुक्ति › सूर्य अंतर: भाव 4, 11, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Me",
+    "antara": "Mo",
+    "start": "2030-06-22",
+    "end": "2030-08-04",
+    "covers": [
+     4,
+     11,
+     12
+    ],
+    "strength": "partial",
+    "sunDate": "2030-06-22",
+    "retrograde": [],
+    "text": "Moon dasa › Mercury bhukti › Moon antara: houses 4, 11, 12 active.",
+    "textHi": "चन्द्र दशा › बुध भुक्ति › चन्द्र अंतर: भाव 4, 11, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Me",
+    "antara": "Ma",
+    "start": "2030-08-04",
+    "end": "2030-09-03",
+    "covers": [
+     4,
+     11,
+     12
+    ],
+    "strength": "partial",
+    "sunDate": "2030-08-04",
+    "retrograde": [],
+    "text": "Moon dasa › Mercury bhukti › Mars antara: houses 4, 11, 12 active.",
+    "textHi": "चन्द्र दशा › बुध भुक्ति › मंगल अंतर: भाव 4, 11, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ke",
+    "antara": "Ke",
+    "start": "2031-04-19",
+    "end": "2031-05-02",
+    "covers": [
+     4,
+     12
+    ],
+    "strength": "partial",
+    "sunDate": "2031-04-19",
+    "retrograde": [],
+    "text": "Moon dasa › Ketu bhukti › Ketu antara: houses 4, 12 active.",
+    "textHi": "चन्द्र दशा › केतु भुक्ति › केतु अंतर: भाव 4, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ke",
+    "antara": "Ve",
+    "start": "2031-05-02",
+    "end": "2031-06-06",
+    "covers": [
+     4,
+     12
+    ],
+    "strength": "partial",
+    "sunDate": "2031-05-02",
+    "retrograde": [],
+    "text": "Moon dasa › Ketu bhukti › Venus antara: houses 4, 12 active.",
+    "textHi": "चन्द्र दशा › केतु भुक्ति › शुक्र अंतर: भाव 4, 12 सक्रिय।"
+   }
+  ],
+  "notes": [
+   {
+    "text": "A window opens when the dasa, bhukti and antara lords all signify the matter; the dasa lord decides first.",
+    "textHi": "जब दशा, भुक्ति और अंतर के स्वामी तीनों इस विषय के भाव दर्शाते हैं, तब समय बनता है; दशा स्वामी प्रमुख है।"
+   },
+   {
+    "text": "The Sun date narrows the month: the Sun is then in a sign and star whose lords signify the matter.",
+    "textHi": "सूर्य की तिथि महीना बताती है: तब सूर्य ऐसी राशि और नक्षत्र में होता है जिनके स्वामी इस विषय को दर्शाते हैं।"
+   },
+   {
+    "text": "These are windows of opportunity, not fixed dates; effort and circumstances still matter.",
+    "textHi": "ये अवसर की अवधियाँ हैं, निश्चित तिथियाँ नहीं; प्रयास और परिस्थितियाँ भी महत्वपूर्ण हैं।"
+   }
+  ],
+  "source": {
+   "book": "Astro Secrets & KP",
+   "part": 5,
+   "pages": "118–123, 230–232; Part 1 pp.127–130, 293"
+  }
+ },
+ "foreign": {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "matter": "foreign",
+  "title": "Foreign travel",
+  "titleHi": "विदेश यात्रा",
+  "status": "promised",
+  "significators": [
+   {
+    "graha": "Su",
+    "houses": [
+     3,
+     9,
+     12
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Mo",
+    "houses": [
+     3,
+     9,
+     12
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Me",
+    "houses": [
+     3,
+     9,
+     12
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Ju",
+    "houses": [
+     3
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Sa",
+    "houses": [
+     3
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Ra",
+    "houses": [
+     3
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Ke",
+    "houses": [
+     3,
+     9
+    ],
+    "level": "b"
+   },
+   {
+    "graha": "Ve",
+    "houses": [
+     3,
+     12
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ma",
+    "houses": [
+     9
+    ],
+    "level": "c"
+   }
+  ],
+  "now": {
+   "dasa": "Mo",
+   "bhukti": "Ra",
+   "antara": "Ma",
+   "active": true,
+   "end": "2026-12-19"
+  },
+  "windows": [
+   {
+    "dasa": "Mo",
+    "bhukti": "Ra",
+    "antara": "Ma",
+    "start": "2026-12-10",
+    "end": "2026-12-19",
+    "covers": [
+     3,
+     9,
+     12
+    ],
+    "strength": "strong",
+    "sunDate": "2026-12-10",
+    "retrograde": [],
+    "text": "Moon dasa › Rahu bhukti › Mars antara: houses 3, 9, 12 active.",
+    "textHi": "चन्द्र दशा › राहु भुक्ति › मंगल अंतर: भाव 3, 9, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ju",
+    "start": "2026-12-19",
+    "end": "2027-02-22",
+    "covers": [
+     3,
+     9,
+     12
+    ],
+    "strength": "strong",
+    "sunDate": "2026-12-19",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Jupiter antara: houses 3, 9, 12 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › गुरु अंतर: भाव 3, 9, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Sa",
+    "start": "2027-02-22",
+    "end": "2027-05-10",
+    "covers": [
+     3,
+     9,
+     12
+    ],
+    "strength": "strong",
+    "sunDate": "2027-02-22",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Saturn antara: houses 3, 9, 12 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शनि अंतर: भाव 3, 9, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Me",
+    "start": "2027-05-10",
+    "end": "2027-07-18",
+    "covers": [
+     3,
+     9,
+     12
+    ],
+    "strength": "partial",
+    "sunDate": "2027-05-10",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Mercury antara: houses 3, 9, 12 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › बुध अंतर: भाव 3, 9, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ke",
+    "start": "2027-07-18",
+    "end": "2027-08-15",
+    "covers": [
+     3,
+     9,
+     12
+    ],
+    "strength": "strong",
+    "sunDate": "2027-07-18",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Ketu antara: houses 3, 9, 12 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › केतु अंतर: भाव 3, 9, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ve",
+    "start": "2027-08-15",
+    "end": "2027-11-04",
+    "covers": [
+     3,
+     9,
+     12
+    ],
+    "strength": "strong",
+    "sunDate": "2027-08-15",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Venus antara: houses 3, 9, 12 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शुक्र अंतर: भाव 3, 9, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Su",
+    "start": "2027-11-04",
+    "end": "2027-11-29",
+    "covers": [
+     3,
+     9,
+     12
+    ],
+    "strength": "strong",
+    "sunDate": "2027-11-04",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Sun antara: houses 3, 9, 12 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › सूर्य अंतर: भाव 3, 9, 12 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Mo",
+    "start": "2027-11-29",
+    "end": "2028-01-08",
+    "covers": [
+     3,
+     9,
+     12
+    ],
+    "strength": "strong",
+    "sunDate": "2027-11-29",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Moon antara: houses 3, 9, 12 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › चन्द्र अंतर: भाव 3, 9, 12 सक्रिय।"
+   }
+  ],
+  "notes": [
+   {
+    "text": "A window opens when the dasa, bhukti and antara lords all signify the matter; the dasa lord decides first.",
+    "textHi": "जब दशा, भुक्ति और अंतर के स्वामी तीनों इस विषय के भाव दर्शाते हैं, तब समय बनता है; दशा स्वामी प्रमुख है।"
+   },
+   {
+    "text": "The Sun date narrows the month: the Sun is then in a sign and star whose lords signify the matter.",
+    "textHi": "सूर्य की तिथि महीना बताती है: तब सूर्य ऐसी राशि और नक्षत्र में होता है जिनके स्वामी इस विषय को दर्शाते हैं।"
+   },
+   {
+    "text": "These are windows of opportunity, not fixed dates; effort and circumstances still matter.",
+    "textHi": "ये अवसर की अवधियाँ हैं, निश्चित तिथियाँ नहीं; प्रयास और परिस्थितियाँ भी महत्वपूर्ण हैं।"
+   }
+  ],
+  "source": {
+   "book": "Astro Secrets & KP",
+   "part": 5,
+   "pages": "118–123, 230–232; Part 1 pp.127–130, 293"
+  }
+ },
+ "wealth": {
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "matter": "wealth",
+  "title": "Wealth and gains",
+  "titleHi": "धन और लाभ",
+  "status": "mixed",
+  "significators": [
+   {
+    "graha": "Ke",
+    "houses": [
+     2,
+     6
+    ],
+    "level": "a"
+   },
+   {
+    "graha": "Ve",
+    "houses": [
+     2
+    ],
+    "level": "b"
+   },
+   {
+    "graha": "Me",
+    "houses": [
+     2,
+     6,
+     11
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Su",
+    "houses": [
+     2,
+     6
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Mo",
+    "houses": [
+     2,
+     6
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Sa",
+    "houses": [
+     2,
+     6
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ju",
+    "houses": [
+     2
+    ],
+    "level": "c"
+   },
+   {
+    "graha": "Ra",
+    "houses": [
+     2
+    ],
+    "level": "d"
+   }
+  ],
+  "now": {
+   "dasa": "Mo",
+   "bhukti": "Ra",
+   "antara": "Ma",
+   "active": false,
+   "end": "2026-12-19"
+  },
+  "windows": [
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ju",
+    "start": "2026-12-19",
+    "end": "2027-02-22",
+    "covers": [
+     2,
+     6
+    ],
+    "strength": "partial",
+    "sunDate": "2026-12-19",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Jupiter antara: houses 2, 6 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › गुरु अंतर: भाव 2, 6 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Sa",
+    "start": "2027-02-22",
+    "end": "2027-05-10",
+    "covers": [
+     2,
+     6
+    ],
+    "strength": "partial",
+    "sunDate": "2027-02-22",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Saturn antara: houses 2, 6 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शनि अंतर: भाव 2, 6 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Me",
+    "start": "2027-05-10",
+    "end": "2027-07-18",
+    "covers": [
+     2,
+     6,
+     11
+    ],
+    "strength": "partial",
+    "sunDate": "2027-05-16",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Mercury antara: houses 2, 6, 11 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › बुध अंतर: भाव 2, 6, 11 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ke",
+    "start": "2027-07-18",
+    "end": "2027-08-15",
+    "covers": [
+     2,
+     6
+    ],
+    "strength": "partial",
+    "sunDate": "2027-07-18",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Ketu antara: houses 2, 6 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › केतु अंतर: भाव 2, 6 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ve",
+    "start": "2027-08-15",
+    "end": "2027-11-04",
+    "covers": [
+     2,
+     6
+    ],
+    "strength": "partial",
+    "sunDate": "2027-08-15",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Venus antara: houses 2, 6 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › शुक्र अंतर: भाव 2, 6 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Su",
+    "start": "2027-11-04",
+    "end": "2027-11-29",
+    "covers": [
+     2,
+     6
+    ],
+    "strength": "partial",
+    "sunDate": "2027-11-04",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Sun antara: houses 2, 6 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › सूर्य अंतर: भाव 2, 6 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Mo",
+    "start": "2027-11-29",
+    "end": "2028-01-08",
+    "covers": [
+     2,
+     6
+    ],
+    "strength": "partial",
+    "sunDate": "2027-12-17",
+    "retrograde": [],
+    "text": "Moon dasa › Jupiter bhukti › Moon antara: houses 2, 6 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › चन्द्र अंतर: भाव 2, 6 सक्रिय।"
+   },
+   {
+    "dasa": "Mo",
+    "bhukti": "Ju",
+    "antara": "Ra",
+    "start": "2028-02-06",
+    "end": "2028-04-19",
+    "covers": [
+     2,
+     6
+    ],
+    "strength": "partial",
+    "sunDate": "2028-02-06",
+    "retrograde": [
+     "Ju"
+    ],
+    "text": "Moon dasa › Jupiter bhukti › Rahu antara: houses 2, 6 active.",
+    "textHi": "चन्द्र दशा › गुरु भुक्ति › राहु अंतर: भाव 2, 6 सक्रिय।"
+   }
+  ],
+  "notes": [
+   {
+    "text": "A window opens when the dasa, bhukti and antara lords all signify the matter; the dasa lord decides first.",
+    "textHi": "जब दशा, भुक्ति और अंतर के स्वामी तीनों इस विषय के भाव दर्शाते हैं, तब समय बनता है; दशा स्वामी प्रमुख है।"
+   },
+   {
+    "text": "The Sun date narrows the month: the Sun is then in a sign and star whose lords signify the matter.",
+    "textHi": "सूर्य की तिथि महीना बताती है: तब सूर्य ऐसी राशि और नक्षत्र में होता है जिनके स्वामी इस विषय को दर्शाते हैं।"
+   },
+   {
+    "text": "These are windows of opportunity, not fixed dates; effort and circumstances still matter.",
+    "textHi": "ये अवसर की अवधियाँ हैं, निश्चित तिथियाँ नहीं; प्रयास और परिस्थितियाँ भी महत्वपूर्ण हैं।"
+   }
+  ],
+  "source": {
+   "book": "Astro Secrets & KP",
+   "part": 5,
+   "pages": "118–123, 230–232; Part 1 pp.127–130, 293"
+  }
+ }
+}

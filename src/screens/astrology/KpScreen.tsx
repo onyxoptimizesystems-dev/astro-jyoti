@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { StyleSheet } from 'react-native';
 import {
   AppText,
@@ -11,11 +11,24 @@ import {
   SectionHeader,
   SkeletonReport,
 } from '@/components/common';
-import { ChartLegend, DataTable, KundaliChart } from '@/components/astrology';
+import {
+  ChartLegend,
+  DataTable,
+  KpPromisesPanel,
+  KpTimelinePanel,
+  KpTimelineView,
+  KundaliChart,
+} from '@/components/astrology';
 import { ROUTES } from '@/navigation/routes';
 import type { MainScreenProps } from '@/navigation/types';
-import { useGetKpChartQuery } from '@/services/api/modules/astrology';
+import {
+  useGetKpChartQuery,
+  useGetKpPromisesQuery,
+  useGetKpTimelineQuery,
+} from '@/services/api/modules/astrology';
 import { formatDegrees } from '@/utils/astrology';
+import { kpMatterOptions } from '@/utils/kpTimeline';
+import { KundaliLang } from '@/utils/kundaliYogas';
 import {
   KP_LORD_HEADERS,
   kpCuspRows,
@@ -31,6 +44,13 @@ const LORD_FLEX = [0.7, 1.6, 0.8, 0.8, 0.8, 0.8];
 
 export function KpScreen({ route }: MainScreenProps<typeof ROUTES.KP_CHART>) {
   const query = useGetKpChartQuery(route.params.profileId);
+  const promises = useGetKpPromisesQuery(route.params.profileId);
+  const [lang, setLang] = useState<KundaliLang>('en');
+  const [matter, setMatter] = useState('marriage');
+  const timeline = useGetKpTimelineQuery({
+    profileId: route.params.profileId,
+    matter,
+  });
   return (
     <Screen
       header={
@@ -59,6 +79,27 @@ export function KpScreen({ route }: MainScreenProps<typeof ROUTES.KP_CHART>) {
                 Krishnamurti ayanamsa {formatDegrees(kp.ayanamsa)}
               </AppText>
             </Card>
+            <QueryView query={promises} skeleton={<SkeletonReport />}>
+              {p => (
+                <>
+                  <KpPromisesPanel
+                    data={p}
+                    lang={lang}
+                    onLangChange={setLang}
+                  />
+                  <KpTimelinePanel
+                    matters={kpMatterOptions(p.promises, lang)}
+                    matter={matter}
+                    onMatterChange={setMatter}
+                    lang={lang}
+                  >
+                    <QueryView query={timeline} skeleton={<SkeletonReport />}>
+                      {t => <KpTimelineView data={t} lang={lang} />}
+                    </QueryView>
+                  </KpTimelinePanel>
+                </>
+              )}
+            </QueryView>
             <Card>
               <SectionHeader
                 title="Cusps"

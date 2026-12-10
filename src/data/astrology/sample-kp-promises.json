@@ -1,0 +1,439 @@
+{
+ "profileId": "bp_self",
+ "name": "Aarav Sharma",
+ "promises": [
+  {
+   "matter": "marriage",
+   "title": "Marriage",
+   "titleHi": "विवाह",
+   "cusp": 7,
+   "cuspSubLord": "Ra",
+   "starLord": "Ju",
+   "subLord": "Me",
+   "starHouses": [
+    3,
+    5,
+    8
+   ],
+   "ownHouses": [
+    2,
+    3,
+    5,
+    8,
+    10
+   ],
+   "subLordHouses": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "favourable": [
+    2,
+    7,
+    11
+   ],
+   "negating": [
+    6,
+    10,
+    12
+   ],
+   "status": "mixed",
+   "summary": "Promised, but with delays or obstacles on the way.",
+   "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+   "reasons": [
+    {
+     "text": "Cusp 7 sub lord is Rahu, in the star of Jupiter.",
+     "textHi": "भाव 7 का उप-स्वामी राहु है, गुरु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Jupiter it signifies houses 3, 5, 8; by itself 2, 3, 5, 8, 10.",
+     "textHi": "गुरु के द्वारा यह भाव 3, 5, 8 दर्शाता है; स्वयं भाव 2, 3, 5, 8, 10।"
+    },
+    {
+     "text": "Needed: 2, 7, 11 — found 2. Against: 6, 10, 12 — found 10.",
+     "textHi": "आवश्यक: 2, 7, 11 — मिले 2। विरोधी: 6, 10, 12 — मिले 10।"
+    },
+    {
+     "text": "Its own sub lord Mercury signifies 2, 3, 4, 6, 7, 9, 10, 11, 12.",
+     "textHi": "इसका उप-स्वामी बुध भाव 2, 3, 4, 6, 7, 9, 10, 11, 12 दर्शाता है।"
+    }
+   ],
+   "hints": [
+    {
+     "text": "A 5th-house link points to a love marriage.",
+     "textHi": "पंचम भाव का संबंध प्रेम विवाह की ओर संकेत करता है।"
+    }
+   ],
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 1,
+    "pages": "164–170, 179–180"
+   }
+  },
+  {
+   "matter": "children",
+   "title": "Children",
+   "titleHi": "संतान",
+   "cusp": 5,
+   "cuspSubLord": "Ju",
+   "starLord": "Ra",
+   "subLord": "Me",
+   "starHouses": [
+    2,
+    3,
+    5,
+    8,
+    10
+   ],
+   "ownHouses": [
+    3,
+    5,
+    8
+   ],
+   "subLordHouses": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "favourable": [
+    2,
+    5,
+    11
+   ],
+   "negating": [
+    4,
+    6,
+    10,
+    12
+   ],
+   "status": "mixed",
+   "summary": "Promised, but with delays or obstacles on the way.",
+   "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+   "reasons": [
+    {
+     "text": "Cusp 5 sub lord is Jupiter, in the star of Rahu.",
+     "textHi": "भाव 5 का उप-स्वामी गुरु है, राहु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Rahu it signifies houses 2, 3, 5, 8, 10; by itself 3, 5, 8.",
+     "textHi": "राहु के द्वारा यह भाव 2, 3, 5, 8, 10 दर्शाता है; स्वयं भाव 3, 5, 8।"
+    },
+    {
+     "text": "Needed: 2, 5, 11 — found 2, 5. Against: 4, 6, 10, 12 — found 10.",
+     "textHi": "आवश्यक: 2, 5, 11 — मिले 2, 5। विरोधी: 4, 6, 10, 12 — मिले 10।"
+    },
+    {
+     "text": "Its own sub lord Mercury signifies 2, 3, 4, 6, 7, 9, 10, 11, 12.",
+     "textHi": "इसका उप-स्वामी बुध भाव 2, 3, 4, 6, 7, 9, 10, 11, 12 दर्शाता है।"
+    }
+   ],
+   "hints": [],
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 1,
+    "pages": "147–152"
+   }
+  },
+  {
+   "matter": "job",
+   "title": "Job and profession",
+   "titleHi": "नौकरी और व्यवसाय",
+   "cusp": 10,
+   "cuspSubLord": "Me",
+   "starLord": "Ke",
+   "subLord": "Mo",
+   "starHouses": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "ownHouses": [
+    2,
+    11,
+    12
+   ],
+   "subLordHouses": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    12
+   ],
+   "favourable": [
+    2,
+    6,
+    10,
+    11
+   ],
+   "negating": [
+    5,
+    8,
+    12
+   ],
+   "status": "promised",
+   "summary": "The birth chart promises this. The dasa periods show when.",
+   "summaryHi": "जन्म कुंडली इसका वादा करती है। समय दशा से तय होगा।",
+   "reasons": [
+    {
+     "text": "Cusp 10 sub lord is Mercury, in the star of Ketu.",
+     "textHi": "भाव 10 का उप-स्वामी बुध है, केतु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Ketu it signifies houses 2, 3, 4, 6, 7, 9, 10; by itself 2, 11, 12.",
+     "textHi": "केतु के द्वारा यह भाव 2, 3, 4, 6, 7, 9, 10 दर्शाता है; स्वयं भाव 2, 11, 12।"
+    },
+    {
+     "text": "Needed: 2, 6, 10, 11 — found 2, 6, 10, 11. Against: 5, 8, 12 — found 12.",
+     "textHi": "आवश्यक: 2, 6, 10, 11 — मिले 2, 6, 10, 11। विरोधी: 5, 8, 12 — मिले 12।"
+    },
+    {
+     "text": "Its own sub lord Moon signifies 2, 3, 4, 6, 7, 9, 10, 12.",
+     "textHi": "इसका उप-स्वामी चन्द्र भाव 2, 3, 4, 6, 7, 9, 10, 12 दर्शाता है।"
+    }
+   ],
+   "hints": [
+    {
+     "text": "A 6th-house link points to a paid job (service).",
+     "textHi": "षष्ठ भाव का संबंध नौकरी की ओर संकेत करता है।"
+    },
+    {
+     "text": "A 7th-house link points to own business or partnership.",
+     "textHi": "सप्तम भाव का संबंध स्वयं के व्यवसाय या साझेदारी की ओर संकेत करता है।"
+    }
+   ],
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 1,
+    "pages": "192–194"
+   }
+  },
+  {
+   "matter": "property",
+   "title": "House and land",
+   "titleHi": "मकान और भूमि",
+   "cusp": 4,
+   "cuspSubLord": "Me",
+   "starLord": "Ke",
+   "subLord": "Mo",
+   "starHouses": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "ownHouses": [
+    2,
+    11,
+    12
+   ],
+   "subLordHouses": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    12
+   ],
+   "favourable": [
+    4,
+    11,
+    12
+   ],
+   "negating": [
+    3,
+    10
+   ],
+   "status": "mixed",
+   "summary": "Promised, but with delays or obstacles on the way.",
+   "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+   "reasons": [
+    {
+     "text": "Cusp 4 sub lord is Mercury, in the star of Ketu.",
+     "textHi": "भाव 4 का उप-स्वामी बुध है, केतु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Ketu it signifies houses 2, 3, 4, 6, 7, 9, 10; by itself 2, 11, 12.",
+     "textHi": "केतु के द्वारा यह भाव 2, 3, 4, 6, 7, 9, 10 दर्शाता है; स्वयं भाव 2, 11, 12।"
+    },
+    {
+     "text": "Needed: 4, 11, 12 — found 4, 11, 12. Against: 3, 10 — found 3, 10.",
+     "textHi": "आवश्यक: 4, 11, 12 — मिले 4, 11, 12। विरोधी: 3, 10 — मिले 3, 10।"
+    },
+    {
+     "text": "Its own sub lord Moon signifies 2, 3, 4, 6, 7, 9, 10, 12.",
+     "textHi": "इसका उप-स्वामी चन्द्र भाव 2, 3, 4, 6, 7, 9, 10, 12 दर्शाता है।"
+    },
+    {
+     "text": "Mars is not linked to the cusp sub lord.",
+     "textHi": "मंगल उप-स्वामी से नहीं जुड़ा है।"
+    }
+   ],
+   "hints": [],
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 1,
+    "pages": "142–143, 191–192"
+   }
+  },
+  {
+   "matter": "foreign",
+   "title": "Foreign travel",
+   "titleHi": "विदेश यात्रा",
+   "cusp": 12,
+   "cuspSubLord": "Ve",
+   "starLord": "Mo",
+   "subLord": "Sa",
+   "starHouses": [
+    4,
+    12
+   ],
+   "ownHouses": [
+    2,
+    3,
+    10
+   ],
+   "subLordHouses": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    10
+   ],
+   "favourable": [
+    3,
+    9,
+    12
+   ],
+   "negating": [
+    11
+   ],
+   "status": "promised",
+   "summary": "The birth chart promises this. The dasa periods show when.",
+   "summaryHi": "जन्म कुंडली इसका वादा करती है। समय दशा से तय होगा।",
+   "reasons": [
+    {
+     "text": "Cusp 12 sub lord is Venus, in the star of Moon.",
+     "textHi": "भाव 12 का उप-स्वामी शुक्र है, चन्द्र के नक्षत्र में।"
+    },
+    {
+     "text": "Through Moon it signifies houses 4, 12; by itself 2, 3, 10.",
+     "textHi": "चन्द्र के द्वारा यह भाव 4, 12 दर्शाता है; स्वयं भाव 2, 3, 10।"
+    },
+    {
+     "text": "Needed: 3, 9, 12 — found 3, 12. Against: 11 — found —.",
+     "textHi": "आवश्यक: 3, 9, 12 — मिले 3, 12। विरोधी: 11 — मिले —।"
+    },
+    {
+     "text": "Its own sub lord Saturn signifies 2, 3, 5, 6, 7, 8, 10.",
+     "textHi": "इसका उप-स्वामी शनि भाव 2, 3, 5, 6, 7, 8, 10 दर्शाता है।"
+    }
+   ],
+   "hints": [],
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 1,
+    "pages": "112, 201–203, 208–209"
+   }
+  },
+  {
+   "matter": "wealth",
+   "title": "Wealth and gains",
+   "titleHi": "धन और लाभ",
+   "cusp": 2,
+   "cuspSubLord": "Sa",
+   "starLord": "Ra",
+   "subLord": "Ve",
+   "starHouses": [
+    2,
+    3,
+    5,
+    8,
+    10
+   ],
+   "ownHouses": [
+    6,
+    7
+   ],
+   "subLordHouses": [
+    2,
+    3,
+    4,
+    10,
+    12
+   ],
+   "favourable": [
+    2,
+    6,
+    11
+   ],
+   "negating": [
+    5,
+    8,
+    12
+   ],
+   "status": "mixed",
+   "summary": "Promised, but with delays or obstacles on the way.",
+   "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+   "reasons": [
+    {
+     "text": "Cusp 2 sub lord is Saturn, in the star of Rahu.",
+     "textHi": "भाव 2 का उप-स्वामी शनि है, राहु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Rahu it signifies houses 2, 3, 5, 8, 10; by itself 6, 7.",
+     "textHi": "राहु के द्वारा यह भाव 2, 3, 5, 8, 10 दर्शाता है; स्वयं भाव 6, 7।"
+    },
+    {
+     "text": "Needed: 2, 6, 11 — found 2, 6. Against: 5, 8, 12 — found 5, 8.",
+     "textHi": "आवश्यक: 2, 6, 11 — मिले 2, 6। विरोधी: 5, 8, 12 — मिले 5, 8।"
+    },
+    {
+     "text": "Its own sub lord Venus signifies 2, 3, 4, 10, 12.",
+     "textHi": "इसका उप-स्वामी शुक्र भाव 2, 3, 4, 10, 12 दर्शाता है।"
+    }
+   ],
+   "hints": [],
+   "source": {
+    "book": "Astro Secrets & KP",
+    "part": 1,
+    "pages": "119–121, 131"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "text": "KP judges each matter from the sub lord of its cusp: through its star lord first, then by itself.",
+   "textHi": "केपी में हर विषय उसके भाव-संधि के उप-स्वामी से देखा जाता है: पहले उसके नक्षत्र-स्वामी से, फिर स्वयं से।"
+  },
+  {
+   "text": "Sub lords change every few minutes of birth time, so an accurate birth time matters (KP1 p.280–282).",
+   "textHi": "जन्म समय के कुछ मिनटों में उप-स्वामी बदल जाता है, इसलिए सही जन्म समय आवश्यक है (KP1 पृ. 280–282)।"
+  }
+ ]
+}

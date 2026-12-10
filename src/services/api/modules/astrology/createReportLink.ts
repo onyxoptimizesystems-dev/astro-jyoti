@@ -1,14 +1,18 @@
 import { baseApi } from '../../baseApi';
 import { ApiEnvelope, unwrap } from '../../types';
-import { ReportLink } from './types';
+import { ReportLang, ReportLink } from './types';
 
-/** POST /astrology/profiles/:id/report-link — a signed 10-minute link to the kundali PDF. */
+/** POST /astrology/profiles/:id/report-link?lang= — a signed 10-minute link to the kundali PDF. */
 export const createReportLinkApi = baseApi.injectEndpoints({
   endpoints: build => ({
-    createReportLink: build.mutation<ReportLink, string>({
-      query: profileId => ({
+    createReportLink: build.mutation<
+      ReportLink,
+      { profileId: string; lang: ReportLang }
+    >({
+      query: ({ profileId, lang }) => ({
         url: `/astrology/profiles/${profileId}/report-link`,
         method: 'POST',
+        params: { lang },
       }),
       transformResponse: (res: ApiEnvelope<ReportLink>) => unwrap(res),
     }),

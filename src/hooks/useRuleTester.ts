@@ -3,7 +3,12 @@ import { errorMessage } from '@/components/common';
 import { useTestRuleMutation } from '@/services/api/modules/rules';
 import { parseJsonObject, pretty } from '@/utils/rules';
 
-const SAMPLE_FACTS = pretty({ type: 'kitchen', zone8: 'SE', zone16: 'SSE', floorNumber: 0 });
+const SAMPLE_FACTS = pretty({
+  type: 'kitchen',
+  zone8: 'SE',
+  zone16: 'SSE',
+  floorNumber: 0,
+});
 
 /**
  * Try a rule condition against sample facts (POST /rules/test). The result is

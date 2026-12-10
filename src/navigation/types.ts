@@ -56,7 +56,8 @@ export type MainStackParamList = {
   [ROUTES.PALM_SCAN]: undefined;
   [ROUTES.PALM_REPORT]: { reportId: string };
 
-  [ROUTES.KUNDALI_FORM]: undefined;
+  /** With a profile id: edit that profile (prefilled); without: add a new one. */
+  [ROUTES.KUNDALI_FORM]: { profileId?: string } | undefined;
   [ROUTES.KUNDALI]: { profileId: string };
   [ROUTES.KP_CHART]: { profileId: string };
   [ROUTES.VARSHPHAL]: { profileId: string };

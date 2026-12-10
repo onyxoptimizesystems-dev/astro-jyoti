@@ -36,21 +36,30 @@ export function useAddPlan(projectId: string) {
   const [error, setError] = useState<string | null>(null);
 
   const add = useCallback(
-    async (floor: number, fileType: PlanFileType | null, picked: PickedFile | null): Promise<VastuPlan | null> => {
+    async (
+      floor: number,
+      fileType: PlanFileType | null,
+      picked: PickedFile | null,
+    ): Promise<VastuPlan | null> => {
       setError(null);
-      const file = fileType ? picked ?? (config.useMocks ? DEMO_FILES[fileType] : null) : null;
+      const file = fileType
+        ? picked ?? (config.useMocks ? DEMO_FILES[fileType] : null)
+        : null;
       if (fileType && !file) {
         setError('Choose the plan file first.');
         return null;
       }
-      const contentType = fileType && file ? planContentType(fileType, file) : null;
+      const contentType =
+        fileType && file ? planContentType(fileType, file) : null;
       try {
         setStage('creating');
         const res = await createPlan({
           projectId,
           floorNumber: floor,
           floorLabel: floorLabel(floor),
-          ...(fileType && file && contentType ? { fileType, fileName: safeFileName(file.name), contentType } : {}),
+          ...(fileType && file && contentType
+            ? { fileType, fileName: safeFileName(file.name), contentType }
+            : {}),
         }).unwrap();
         if (!res.upload || !file || !contentType) return res.plan;
         if (config.useMocks) return res.plan;
@@ -59,14 +68,21 @@ export function useAddPlan(projectId: string) {
           await putToSignedUrl(res.upload, file, contentType);
         } catch {
           // Don't leave the floor stuck waiting for a file: remove it so the user can simply retry.
-          await deletePlan({ planId: res.plan.id, projectId }).unwrap().catch(() => undefined);
-          setError('The file could not be uploaded. Check your connection and try again.');
+          await deletePlan({ planId: res.plan.id, projectId })
+            .unwrap()
+            .catch(() => undefined);
+          setError(
+            'The file could not be uploaded. Check your connection and try again.',
+          );
           return null;
         }
         setStage('finishing');
         return await completeUpload(res.plan.id).unwrap();
       } catch (e) {
-        setError(errorMessage(e as Parameters<typeof errorMessage>[0]) ?? 'Could not add the plan.');
+        setError(
+          errorMessage(e as Parameters<typeof errorMessage>[0]) ??
+            'Could not add the plan.',
+        );
         return null;
       } finally {
         setStage('idle');

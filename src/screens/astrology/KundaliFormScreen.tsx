@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import {
   HeartHandshake,
@@ -37,9 +37,11 @@ import {
   useCreateBirthProfileMutation,
   useGetBirthProfilesQuery,
   useSearchPlacesQuery,
+  useUpdateBirthProfileMutation,
 } from '@/services/api/modules/astrology';
 import { placeDescription, placeLabel } from '@/utils/astrology';
 import { capitalize, formatDate } from '@/utils/format';
+import { profileChanges, splitBirthDateTime } from '@/utils/selfChart';
 import { colors, moduleColors, spacing } from '@/utils/theme';
 
 const C = moduleColors.astrology;
@@ -86,8 +88,13 @@ const maskTime = (v: string) => {
 
 export function KundaliFormScreen({
   navigation,
+  route,
 }: MainScreenProps<typeof ROUTES.KUNDALI_FORM>) {
   const profiles = useGetBirthProfilesQuery();
+  const editId = route.params?.profileId;
+  const editing = editId
+    ? profiles.data?.find(p => p.id === editId)
+    : undefined;
   const [name, setName] = useState('');
   const [relation, setRelation] = useState<BirthProfile['relation']>('self');
   const [gender, setGender] = useState<BirthProfile['gender']>('male');
@@ -95,17 +102,53 @@ export function KundaliFormScreen({
   const [time, setTime] = useState('');
   const [placeQuery, setPlaceQuery] = useState('');
   const [place, setPlace] = useState<Place | null>(null);
+  /** Editing: the saved birthplace, kept until another place is searched for. */
+  const [keptPlace, setKeptPlace] = useState<string | null>(null);
+  const prefilled = useRef(false);
+  useEffect(() => {
+    if (!editing || prefilled.current) return;
+    prefilled.current = true;
+    const { date: d, time: t } = splitBirthDateTime(editing.birthDateTime);
+    setName(editing.name);
+    setRelation(editing.relation);
+    setGender(editing.gender);
+    setDate(d);
+    setTime(t);
+    setKeptPlace(editing.place);
+  }, [editing]);
   const debounced = useDebouncedValue(placeQuery);
   const places = useSearchPlacesQuery(debounced, {
     skip: debounced.trim().length < 2 || !!place,
   });
-  const [create, { isLoading, error }] = useCreateBirthProfileMutation();
+  const [create, created] = useCreateBirthProfileMutation();
+  const [update, updated] = useUpdateBirthProfileMutation();
+  const isLoading = created.isLoading || updated.isLoading;
+  const error = created.error ?? updated.error;
 
   const iso = toIso(date, time);
-  const valid = name.trim().length >= 2 && !!iso && !!place;
+  const valid =
+    name.trim().length >= 2 && !!iso && (!!place || (!!editing && !!keptPlace));
 
   const submit = async () => {
-    if (!iso || !place) return;
+    if (!iso) return;
+    if (editing) {
+      const changes = profileChanges(editing, {
+        name: name.trim(),
+        relation,
+        gender,
+        birthDateTime: iso,
+        placeId: place?.id,
+      });
+      try {
+        if (Object.keys(changes).length)
+          await update({ id: editing.id, ...changes }).unwrap();
+        navigation.goBack();
+      } catch {
+        // shown below
+      }
+      return;
+    }
+    if (!place) return;
     try {
       const p = await create({
         name: name.trim(),
@@ -126,8 +169,12 @@ export function KundaliFormScreen({
       header={
         <HeroHeader
           eyebrow="जन्म कुंडली"
-          title="Janam Kundali"
-          subtitle="Birth chart, planets, dasha and predictions."
+          title={editId ? 'Edit birth details' : 'Janam Kundali'}
+          subtitle={
+            editId
+              ? 'A new date, time or place redraws the whole chart.'
+              : 'Birth chart, planets, dasha and predictions.'
+          }
           from={C.dark}
           to={C.main}
           art={<Mandala size={200} />}
@@ -135,7 +182,7 @@ export function KundaliFormScreen({
       }
       footer={
         <Button
-          title="Make my kundali"
+          title={editId ? 'Save changes' : 'Make my kundali'}
           icon={Sparkles}
           color={C.main}
           onPress={submit}
@@ -147,7 +194,7 @@ export function KundaliFormScreen({
       <QueryView
         query={profiles}
         skeleton={<SkeletonList count={1} />}
-        isEmpty={d => d.length === 0}
+        isEmpty={d => d.length === 0 || !!editId}
         empty={<></>}
       >
         {items => (
@@ -162,9 +209,9 @@ export function KundaliFormScreen({
                     iconColor={C.main}
                     iconBackground={C.light}
                     title={p.name}
-                    subtitle={`${capitalize(p.relation)} · ${formatDate(
-                      p.birthDateTime,
-                    )} · ${p.place}`}
+                    subtitle={`${
+                      p.isSelf ? 'Your chart' : capitalize(p.relation)
+                    } · ${formatDate(p.birthDateTime)} · ${p.place}`}
                     onPress={() =>
                       navigation.navigate(ROUTES.KUNDALI, { profileId: p.id })
                     }
@@ -190,7 +237,7 @@ export function KundaliFormScreen({
 
       <FadeInView index={1} style={styles.form}>
         <SectionHeader
-          title="New birth details"
+          title={editId ? 'Birth details' : 'New birth details'}
           subtitle="Exact birth time gives the most accurate chart"
         />
         <Input
@@ -245,9 +292,10 @@ export function KundaliFormScreen({
         <Input
           label="Birthplace"
           icon={MapPin}
-          value={place ? placeLabel(place) : placeQuery}
+          value={place ? placeLabel(place) : keptPlace ?? placeQuery}
           onChangeText={v => {
             setPlace(null);
+            setKeptPlace(null);
             setPlaceQuery(v);
           }}
           placeholder="Search city, town or village"

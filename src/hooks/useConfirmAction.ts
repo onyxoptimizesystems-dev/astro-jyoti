@@ -12,10 +12,23 @@ interface ConfirmOptions {
 
 /** Native "are you sure?" dialog before an irreversible action. */
 export function useConfirmAction() {
-  return useCallback(({ title, message, confirmLabel, destructive = true, onConfirm }: ConfirmOptions) => {
-    Alert.alert(title, message, [
-      { text: 'Cancel', style: 'cancel' },
-      { text: confirmLabel, style: destructive ? 'destructive' : 'default', onPress: onConfirm },
-    ]);
-  }, []);
+  return useCallback(
+    ({
+      title,
+      message,
+      confirmLabel,
+      destructive = true,
+      onConfirm,
+    }: ConfirmOptions) => {
+      Alert.alert(title, message, [
+        { text: 'Cancel', style: 'cancel' },
+        {
+          text: confirmLabel,
+          style: destructive ? 'destructive' : 'default',
+          onPress: onConfirm,
+        },
+      ]);
+    },
+    [],
+  );
 }

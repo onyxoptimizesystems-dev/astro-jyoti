@@ -10,13 +10,21 @@ export function useOpenReport() {
     (r: ReportSummary) => {
       switch (r.module) {
         case 'vastu':
-          return navigation.navigate(ROUTES.VASTU_ANALYSIS, { analysisId: r.targetId });
+          return navigation.navigate(ROUTES.VASTU_ANALYSIS, {
+            analysisId: r.targetId,
+          });
         case 'prashna':
-          return navigation.navigate(ROUTES.PRASHNA_ANSWER, { questionId: r.targetId });
+          return navigation.navigate(ROUTES.PRASHNA_ANSWER, {
+            questionId: r.targetId,
+          });
         case 'samudrik':
-          return navigation.navigate(ROUTES.SAMUDRIK_REPORT, { reportId: r.targetId });
+          return navigation.navigate(ROUTES.SAMUDRIK_REPORT, {
+            reportId: r.targetId,
+          });
         case 'hastRekha':
-          return navigation.navigate(ROUTES.PALM_REPORT, { reportId: r.targetId });
+          return navigation.navigate(ROUTES.PALM_REPORT, {
+            reportId: r.targetId,
+          });
         case 'astrology':
           return navigation.navigate(ROUTES.KUNDALI, { profileId: r.targetId });
       }

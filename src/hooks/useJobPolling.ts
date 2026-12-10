@@ -13,7 +13,10 @@ export function useJobPolling(intervalMs = 2000) {
   return { interval: running ? intervalMs : 0, setRunning };
 }
 
-export function useRunningEffect(poll: ReturnType<typeof useJobPolling>, running: boolean) {
+export function useRunningEffect(
+  poll: ReturnType<typeof useJobPolling>,
+  running: boolean,
+) {
   const { setRunning } = poll;
   useEffect(() => setRunning(running), [running, setRunning]);
 }

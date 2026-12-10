@@ -1,7 +1,7 @@
 {
  "profileId": "bp_self",
- "at": "2026-12-03T12:22:07.688Z",
- "date": "2026-12-03",
+ "at": "2026-12-10T10:37:22.733Z",
+ "date": "2026-12-10",
  "natalLagnaSign": "Simha",
  "natalMoonSign": "Dhanu",
  "chart": {
@@ -30,9 +30,9 @@
    },
    {
     "code": "Mo",
-    "sign": 6,
+    "sign": 9,
     "retrograde": false,
-    "house": 2
+    "house": 5
    },
    {
     "code": "Ma",
@@ -66,15 +66,15 @@
    },
    {
     "code": "Ra",
-    "sign": 11,
+    "sign": 10,
     "retrograde": true,
-    "house": 7
+    "house": 6
    },
    {
     "code": "Ke",
-    "sign": 5,
+    "sign": 4,
     "retrograde": true,
-    "house": 1
+    "house": 12
    }
   ]
  },
@@ -84,7 +84,7 @@
    "name": "Sun",
    "signNumber": 8,
    "sign": "Vrishchika",
-   "degree": "17°06′22″",
+   "degree": "24°08′24″",
    "nakshatra": "Jyeshtha",
    "retrograde": false,
    "houseFromLagna": 4,
@@ -93,20 +93,20 @@
   {
    "code": "Mo",
    "name": "Moon",
-   "signNumber": 6,
-   "sign": "Kanya",
-   "degree": "14°33′00″",
-   "nakshatra": "Hasta",
+   "signNumber": 9,
+   "sign": "Dhanu",
+   "degree": "09°27′39″",
+   "nakshatra": "Mula",
    "retrograde": false,
-   "houseFromLagna": 2,
-   "houseFromMoon": 10
+   "houseFromLagna": 5,
+   "houseFromMoon": 1
   },
   {
    "code": "Ma",
    "name": "Mars",
    "signNumber": 5,
    "sign": "Simha",
-   "degree": "08°36′47″",
+   "degree": "10°55′16″",
    "nakshatra": "Magha",
    "retrograde": false,
    "houseFromLagna": 1,
@@ -117,8 +117,8 @@
    "name": "Mercury",
    "signNumber": 8,
    "sign": "Vrishchika",
-   "degree": "01°30′18″",
-   "nakshatra": "Vishakha",
+   "degree": "11°58′57″",
+   "nakshatra": "Anuradha",
    "retrograde": false,
    "houseFromLagna": 4,
    "houseFromMoon": 12
@@ -128,7 +128,7 @@
    "name": "Jupiter",
    "signNumber": 5,
    "sign": "Simha",
-   "degree": "02°38′26″",
+   "degree": "02°46′37″",
    "nakshatra": "Magha",
    "retrograde": false,
    "houseFromLagna": 1,
@@ -139,8 +139,8 @@
    "name": "Venus",
    "signNumber": 7,
    "sign": "Tula",
-   "degree": "05°14′41″",
-   "nakshatra": "Chitra",
+   "degree": "10°00′52″",
+   "nakshatra": "Swati",
    "retrograde": false,
    "houseFromLagna": 3,
    "houseFromMoon": 11
@@ -150,7 +150,7 @@
    "name": "Saturn",
    "signNumber": 12,
    "sign": "Meena",
-   "degree": "13°44′37″",
+   "degree": "13°41′33″",
    "nakshatra": "Uttara Bhadrapada",
    "retrograde": true,
    "houseFromLagna": 8,
@@ -159,24 +159,24 @@
   {
    "code": "Ra",
    "name": "Rahu",
-   "signNumber": 11,
-   "sign": "Kumbha",
-   "degree": "00°06′59″",
+   "signNumber": 10,
+   "sign": "Makara",
+   "degree": "29°44′57″",
    "nakshatra": "Dhanishta",
    "retrograde": true,
-   "houseFromLagna": 7,
-   "houseFromMoon": 3
+   "houseFromLagna": 6,
+   "houseFromMoon": 2
   },
   {
    "code": "Ke",
    "name": "Ketu",
-   "signNumber": 5,
-   "sign": "Simha",
-   "degree": "00°06′59″",
-   "nakshatra": "Magha",
+   "signNumber": 4,
+   "sign": "Karka",
+   "degree": "29°44′57″",
+   "nakshatra": "Ashlesha",
    "retrograde": true,
-   "houseFromLagna": 1,
-   "houseFromMoon": 9
+   "houseFromLagna": 12,
+   "houseFromMoon": 8
   }
  ]
 }

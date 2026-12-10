@@ -44,10 +44,10 @@ describe('predictions helpers', () => {
 
   it('signs and previews factors', () => {
     const fs = [
-      { text: 'a', points: 2 },
-      { text: 'b', points: -1 },
-      { text: 'c', points: 1 },
-      { text: 'd', points: 1 },
+      { text: 'a', textHi: 'a', points: 2 },
+      { text: 'b', textHi: 'b', points: -1 },
+      { text: 'c', textHi: 'c', points: 1 },
+      { text: 'd', textHi: 'd', points: 1 },
     ];
     expect(fs.map(factorSign)).toEqual(['+', '−', '+', '+']);
     expect(visibleFactors(fs, false)).toHaveLength(3);

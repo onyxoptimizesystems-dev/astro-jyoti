@@ -6,14 +6,22 @@ import type { DashaPeriod } from '@/services/api/modules/astrology';
 import { formatDate } from '@/utils/format';
 import { colors, moduleColors, radius, spacing } from '@/utils/theme';
 
-const keyOf = (d: DashaPeriod) => `${d.planet}${d.start}`;
+const keyOf = (d: { planet: string; start: string }) => `${d.planet}${d.start}`;
 
-/** Vimshottari mahadashas as a vertical timeline; tap one to see its antardashas (the current one starts open). */
+/**
+ * Vimshottari mahadashas as a vertical timeline; tap one to see its antardashas (the current one
+ * starts open). Pratyantars come only for the running mahadasha: the running antardasha starts
+ * open and the others in that mahadasha open on tap.
+ */
 export function DashaTimeline({ dashas }: { dashas: DashaPeriod[] }) {
   const a = moduleColors.astrology;
   const current = dashas.find(d => d.current);
   const [open, setOpen] = useState<string | null>(
     current ? keyOf(current) : null,
+  );
+  const runningAntar = current?.antardashas.find(ad => ad.current);
+  const [openAntar, setOpenAntar] = useState<string | null>(
+    runningAntar ? keyOf(runningAntar) : null,
   );
 
   return (
@@ -62,26 +70,73 @@ export function DashaTimeline({ dashas }: { dashas: DashaPeriod[] }) {
               </PressableScale>
               {expanded && (
                 <View style={styles.sub}>
-                  {d.antardashas.map(ad => (
-                    <View
-                      key={ad.planet + ad.start}
-                      style={[
-                        styles.subRow,
-                        ad.current && { backgroundColor: a.light },
-                      ]}
-                    >
-                      <AppText
-                        variant="small"
-                        weight={ad.current ? '700' : '400'}
-                        color={ad.current ? a.dark : colors.textSecondary}
+                  {d.antardashas.map(ad => {
+                    const adKey = keyOf(ad);
+                    const pts = ad.pratyantars ?? [];
+                    const adOpen = pts.length > 0 && openAntar === adKey;
+                    const row = (
+                      <View
+                        style={[
+                          styles.subRow,
+                          ad.current && { backgroundColor: a.light },
+                        ]}
                       >
-                        {d.planet} / {ad.planet}
-                      </AppText>
-                      <AppText variant="caption" color={colors.textMuted}>
-                        until {formatDate(ad.end)}
-                      </AppText>
-                    </View>
-                  ))}
+                        <AppText
+                          variant="small"
+                          weight={ad.current ? '700' : '400'}
+                          color={ad.current ? a.dark : colors.textSecondary}
+                        >
+                          {d.planet} / {ad.planet}
+                          {pts.length > 0 ? (adOpen ? '  ▾' : '  ▸') : ''}
+                        </AppText>
+                        <AppText variant="caption" color={colors.textMuted}>
+                          until {formatDate(ad.end)}
+                        </AppText>
+                      </View>
+                    );
+                    return (
+                      <View key={adKey}>
+                        {pts.length > 0 ? (
+                          <PressableScale
+                            onPress={() =>
+                              setOpenAntar(adOpen ? null : adKey)
+                            }
+                            accessibilityRole="button"
+                            accessibilityState={{ expanded: adOpen }}
+                            accessibilityLabel={`${d.planet} ${ad.planet} antardasha until ${formatDate(
+                              ad.end,
+                            )}, show pratyantars`}
+                          >
+                            {row}
+                          </PressableScale>
+                        ) : (
+                          row
+                        )}
+                        {adOpen &&
+                          pts.map(pd => (
+                            <View
+                              key={keyOf(pd)}
+                              style={[
+                                styles.subRow,
+                                styles.pratyantar,
+                                pd.current && { backgroundColor: a.light },
+                              ]}
+                            >
+                              <AppText
+                                variant="caption"
+                                weight={pd.current ? '700' : '400'}
+                                color={pd.current ? a.dark : colors.textMuted}
+                              >
+                                {ad.planet} / {pd.planet}
+                              </AppText>
+                              <AppText variant="caption" color={colors.textMuted}>
+                                until {formatDate(pd.end)}
+                              </AppText>
+                            </View>
+                          ))}
+                      </View>
+                    );
+                  })}
                 </View>
               )}
             </View>
@@ -113,4 +168,5 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.xs,
     borderRadius: radius.sm,
   },
+  pratyantar: { marginLeft: spacing.lg },
 });

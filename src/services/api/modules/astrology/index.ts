@@ -1,11 +1,16 @@
 export * from './types';
 export { useGetBirthProfilesQuery } from './getBirthProfiles';
 export { useCreateBirthProfileMutation } from './createBirthProfile';
+export { useUpdateBirthProfileMutation } from './updateBirthProfile';
+export { useDeleteBirthProfileMutation } from './deleteBirthProfile';
+export { useSetSelfProfileMutation } from './setSelfProfile';
 export { useSearchPlacesQuery } from './searchPlaces';
 export { useGetKundaliQuery } from './getKundali';
 export { useGetTransitQuery } from './getTransit';
 export { useGetDailyPanchangQuery } from './getDailyPanchang';
 export { useGetKpChartQuery } from './getKpChart';
+export { useGetKpPromisesQuery } from './getKpPromises';
+export { useGetKpTimelineQuery } from './getKpTimeline';
 export { useGetVarshphalQuery } from './getVarshphal';
 export { useCreateReportLinkMutation } from './createReportLink';
 export { useAskAstroChatMutation } from './askAstroChat';

@@ -12,7 +12,6 @@ import {
 } from 'lucide-react-native';
 import {
   AppText,
-  Badge,
   Card,
   ChipGroup,
   Divider,
@@ -32,17 +31,21 @@ import {
   AshtakavargaTable,
   BhavaTable,
   ChartLegend,
-  DashaTimeline,
+  KundaliDashaPanel,
+  KundaliReadingsPanel,
   DetailList,
   FriendshipGrid,
   KundaliChart,
+  KundaliYogasPanel,
   PlanetRow,
-  PredictionCard,
+  ProfileActions,
   ShadbalaList,
   TransitPanel,
 } from '@/components/astrology';
 import { useOpenKundaliPdf } from '@/hooks/useOpenKundaliPdf';
+import { useProfileActions } from '@/hooks/useProfileActions';
 import { ROUTES } from '@/navigation/routes';
+import { useAppSelector } from '@/redux/hooks';
 import type { MainScreenProps } from '@/navigation/types';
 import { Kundali, useGetKundaliQuery } from '@/services/api/modules/astrology';
 import {
@@ -61,10 +64,11 @@ import { DISCLAIMER } from '@/utils/modules';
 import { colors, moduleColors, spacing } from '@/utils/theme';
 
 const C = moduleColors.astrology;
-type Tab = 'chart' | 'planets' | 'dasha' | 'details' | 'predictions';
+type Tab = 'chart' | 'planets' | 'yogas' | 'dasha' | 'details' | 'predictions';
 const TABS = [
   { value: 'chart', label: 'Chart' },
   { value: 'planets', label: 'Planets' },
+  { value: 'yogas', label: 'Yogas' },
   { value: 'dasha', label: 'Dasha' },
   { value: 'details', label: 'Details' },
   { value: 'predictions', label: 'Insights' },
@@ -79,6 +83,10 @@ export function KundaliScreen({
   const [chartKey, setChartKey] = useState('lagna');
   const k = query.data;
   const pdf = useOpenKundaliPdf(route.params.profileId);
+  const actions = useProfileActions(route.params.profileId, () =>
+    navigation.goBack(),
+  );
+  const language = useAppSelector(s => s.app.language);
   const openChat = () =>
     navigation.navigate(ROUTES.ASTRO_CHAT, {
       profileId: route.params.profileId,
@@ -96,6 +104,20 @@ export function KundaliScreen({
           }
           from={C.dark}
           to={C.main}
+          right={
+            actions.profile && (
+              <ProfileActions
+                isSelf={actions.isSelf}
+                onSelf={actions.markSelf}
+                onEdit={() =>
+                  navigation.navigate(ROUTES.KUNDALI_FORM, {
+                    profileId: route.params.profileId,
+                  })
+                }
+                onDelete={actions.confirmDelete}
+              />
+            )
+          }
         />
       }
     >
@@ -187,26 +209,6 @@ export function KundaliScreen({
                     pdfLoading={pdf.isLoading}
                   />
                 </Card>
-                <Card>
-                  <SectionHeader title="Doshas" />
-                  {data.doshas.map((d, i) => (
-                    <View key={d.name}>
-                      {i > 0 && <Divider />}
-                      <View style={styles.dosha}>
-                        <View style={styles.flex}>
-                          <AppText variant="bodyStrong">{d.name}</AppText>
-                          <AppText variant="small" color={colors.textMuted}>
-                            {d.note}
-                          </AppText>
-                        </View>
-                        <Badge
-                          label={d.present ? 'Present' : 'Not present'}
-                          tone={d.present ? 'warning' : 'success'}
-                        />
-                      </View>
-                    </View>
-                  ))}
-                </Card>
               </FadeInView>
             )}
 
@@ -251,6 +253,16 @@ export function KundaliScreen({
               </FadeInView>
             )}
 
+            {tab === 'yogas' && (
+              <FadeInView>
+                <KundaliYogasPanel
+                  kundali={data}
+                  initialLang={language}
+                  color={C.main}
+                />
+              </FadeInView>
+            )}
+
             {tab === 'details' && (
               <FadeInView style={styles.gap}>
                 <Card>
@@ -279,10 +291,11 @@ export function KundaliScreen({
 
             {tab === 'dasha' && (
               <FadeInView>
-                <Card>
-                  <SectionHeader title="Vimshottari dasha" />
-                  <DashaTimeline dashas={data.dashas} />
-                </Card>
+                <KundaliDashaPanel
+                  kundali={data}
+                  initialLang={language}
+                  color={C.main}
+                />
               </FadeInView>
             )}
 
@@ -307,14 +320,13 @@ export function KundaliScreen({
                     />
                   </Card>
                 ) : (
-                  data.predictions.map((p, i) => (
-                    <FadeInView key={p.area} index={i + 1}>
-                      <PredictionCard prediction={p} color={C.main} />
-                    </FadeInView>
-                  ))
-                )}
-                {data.predictionNotes.length > 0 && (
-                  <InfoNote text={data.predictionNotes.join(' ')} />
+                  <FadeInView index={1}>
+                    <KundaliReadingsPanel
+                      kundali={data}
+                      initialLang={language}
+                      color={C.main}
+                    />
+                  </FadeInView>
                 )}
               </View>
             )}
@@ -350,7 +362,7 @@ function ReportActions({
       <Divider inset={52} />
       <ListItem
         title={pdfLoading ? 'Preparing PDF…' : 'Kundali PDF report'}
-        subtitle="Charts, planets, dasha, doshas and readings — open or share"
+        subtitle="Charts, planets, dasha, yogas, doshas and readings — open or share"
         icon={FileText}
         iconColor={C.main}
         iconBackground={C.light}
