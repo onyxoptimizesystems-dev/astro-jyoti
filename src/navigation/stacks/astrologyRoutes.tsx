@@ -1,6 +1,8 @@
 import React from 'react';
 import {
   AstroChatScreen,
+  KpHoraryScreen,
+  KpRectifyScreen,
   KpScreen,
   KundaliFormScreen,
   KundaliScreen,
@@ -25,6 +27,16 @@ export const astrologyRoutes = (
     <MainStack.Screen
       name={ROUTES.KP_CHART}
       component={KpScreen}
+      options={reportScreen}
+    />
+    <MainStack.Screen
+      name={ROUTES.KP_RECTIFY}
+      component={KpRectifyScreen}
+      options={reportScreen}
+    />
+    <MainStack.Screen
+      name={ROUTES.KP_HORARY}
+      component={KpHoraryScreen}
       options={reportScreen}
     />
     <MainStack.Screen

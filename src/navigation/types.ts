@@ -60,6 +60,8 @@ export type MainStackParamList = {
   [ROUTES.KUNDALI_FORM]: { profileId?: string } | undefined;
   [ROUTES.KUNDALI]: { profileId: string };
   [ROUTES.KP_CHART]: { profileId: string };
+  [ROUTES.KP_RECTIFY]: { profileId: string };
+  [ROUTES.KP_HORARY]: undefined;
   [ROUTES.VARSHPHAL]: { profileId: string };
   [ROUTES.ASTRO_CHAT]: { profileId: string; name: string };
   [ROUTES.KUNDLI_MILAN]: undefined;

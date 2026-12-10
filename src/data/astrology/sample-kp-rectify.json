@@ -1,0 +1,233 @@
+{
+ "profileId": "bp_self",
+ "name": "Aarav Sharma",
+ "recorded": {
+  "time": "1994-08-17T06:40:00",
+  "lagnaLongitude": 128.333271,
+  "lagnaSign": "Simha",
+  "lords": {
+   "sign": "Su",
+   "star": "Ke",
+   "sub": "Ju",
+   "subSub": "Ke"
+  },
+  "checks": {
+   "sign": false,
+   "star": true,
+   "sub": true,
+   "subSub": true,
+   "birthStar": true,
+   "retrograde": false
+  },
+  "score": 3,
+  "verdict": "fits"
+ },
+ "judgement": {
+  "at": "2026-12-10T17:18",
+  "timeZone": "Asia/Kolkata",
+  "place": {
+   "id": "1269515",
+   "name": "Jaipur, Rajasthan"
+  },
+  "weekday": "Thursday",
+  "rulers": [
+   {
+    "graha": "Mo",
+    "roles": [
+     "lagna-star"
+    ],
+    "node": null,
+    "retrograde": false,
+    "rejected": false
+   },
+   {
+    "graha": "Ve",
+    "roles": [
+     "lagna-sign",
+     "lagna-sub"
+    ],
+    "node": null,
+    "retrograde": false,
+    "rejected": false
+   },
+   {
+    "graha": "Ke",
+    "roles": [
+     "moon-star"
+    ],
+    "node": null,
+    "retrograde": false,
+    "rejected": false
+   },
+   {
+    "graha": "Ju",
+    "roles": [
+     "moon-sign",
+     "day"
+    ],
+    "node": null,
+    "retrograde": false,
+    "rejected": false
+   }
+  ],
+  "set": [
+   "Mo",
+   "Ve",
+   "Ke",
+   "Ju"
+  ]
+ },
+ "windowMinutes": 60,
+ "warTime": null,
+ "candidates": [
+  {
+   "clock": "recorded",
+   "start": "1994-08-17T06:36:30",
+   "end": "1994-08-17T06:44:35",
+   "suggested": "1994-08-17T06:42:35",
+   "profileTime": "1994-08-17T06:42:35",
+   "offsetMinutes": 3,
+   "includesRecorded": true,
+   "lords": {
+    "sign": "Su",
+    "star": "Ke",
+    "sub": "Ju",
+    "subSub": "Mo"
+   },
+   "lagnaLongitude": 128.901725,
+   "lagnaSign": "Simha",
+   "checks": {
+    "sign": false,
+    "star": true,
+    "sub": true,
+    "subSub": true,
+    "birthStar": true,
+    "retrograde": false
+   },
+   "score": 3
+  },
+  {
+   "clock": "recorded",
+   "start": "1994-08-17T06:18:45",
+   "end": "1994-08-17T06:23:50",
+   "suggested": "1994-08-17T06:23:10",
+   "profileTime": "1994-08-17T06:23:10",
+   "offsetMinutes": -17,
+   "includesRecorded": false,
+   "lords": {
+    "sign": "Su",
+    "star": "Ke",
+    "sub": "Mo",
+    "subSub": "Ve"
+   },
+   "lagnaLongitude": 124.637769,
+   "lagnaSign": "Simha",
+   "checks": {
+    "sign": false,
+    "star": true,
+    "sub": true,
+    "subSub": true,
+    "birthStar": true,
+    "retrograde": false
+   },
+   "score": 3
+  },
+  {
+   "clock": "recorded",
+   "start": "1994-08-17T06:02:00",
+   "end": "1994-08-17T06:05:35",
+   "suggested": "1994-08-17T06:03:08",
+   "profileTime": "1994-08-17T06:03:08",
+   "offsetMinutes": -37,
+   "includesRecorded": false,
+   "lords": {
+    "sign": "Su",
+    "star": "Ke",
+    "sub": "Ke",
+    "subSub": "Mo"
+   },
+   "lagnaLongitude": 120.259281,
+   "lagnaSign": "Simha",
+   "checks": {
+    "sign": false,
+    "star": true,
+    "sub": true,
+    "subSub": true,
+    "birthStar": true,
+    "retrograde": false
+   },
+   "score": 3
+  },
+  {
+   "clock": "recorded",
+   "start": "1994-08-17T07:15:45",
+   "end": "1994-08-17T07:20:45",
+   "suggested": "1994-08-17T07:19:33",
+   "profileTime": "1994-08-17T07:19:33",
+   "offsetMinutes": 40,
+   "includesRecorded": false,
+   "lords": {
+    "sign": "Su",
+    "star": "Ve",
+    "sub": "Mo",
+    "subSub": "Ke"
+   },
+   "lagnaLongitude": 137.072736,
+   "lagnaSign": "Simha",
+   "checks": {
+    "sign": false,
+    "star": true,
+    "sub": true,
+    "subSub": true,
+    "birthStar": true,
+    "retrograde": false
+   },
+   "score": 3
+  },
+  {
+   "clock": "recorded",
+   "start": "1994-08-17T07:33:15",
+   "end": "1994-08-17T07:40:05",
+   "suggested": "1994-08-17T07:39:15",
+   "profileTime": "1994-08-17T07:39:15",
+   "offsetMinutes": 59,
+   "includesRecorded": false,
+   "lords": {
+    "sign": "Su",
+    "star": "Ve",
+    "sub": "Ju",
+    "subSub": "Mo"
+   },
+   "lagnaLongitude": 141.452263,
+   "lagnaSign": "Simha",
+   "checks": {
+    "sign": false,
+    "star": true,
+    "sub": true,
+    "subSub": true,
+    "birthStar": true,
+    "retrograde": false
+   },
+   "score": 3
+  }
+ ],
+ "notes": [
+  {
+   "text": "The Ruling Planets at the moment you ask are the lords of your true birth lagna: its sign, star, sub and sub-sub.",
+   "textHi": "पूछने के क्षण के शासक ग्रह ही आपके सही जन्म लग्न के स्वामी होते हैं: राशि, नक्षत्र, उप और उप-उप।"
+  },
+  {
+   "text": "The lagna sub lord should show your birth star or Moon sign lord. A lagna whose sub lord sits in a retrograde planet’s star is left out.",
+   "textHi": "लग्न का उप-स्वामी आपके जन्म नक्षत्र या चंद्र राशि के स्वामी से जुड़ा होना चाहिए। जिस लग्न का उप-स्वामी वक्री ग्रह के नक्षत्र में हो, उसे छोड़ दिया जाता है।"
+  },
+  {
+   "text": "The lagna sub lord changes every few minutes, so a small correction can change the reading. Check a suggested time against past events before you save it.",
+   "textHi": "लग्न का उप-स्वामी कुछ ही मिनटों में बदल जाता है, इसलिए छोटा सुधार भी फल बदल सकता है। सुझाया समय सहेजने से पहले पिछली घटनाओं से मिलाकर देखें।"
+  }
+ ],
+ "source": {
+  "book": "Astro Secrets & KP",
+  "part": 4,
+  "pages": "1–56, 62–76, 81; Part 1 pp.59–66, 80–85; Part 2 pp.173–179"
+ }
+}

@@ -6,6 +6,9 @@ import type {
   Transit,
   KpChart,
   KpPromises,
+  KpHorary,
+  KpRectification,
+  KpRulingPlanets,
   KpTimeline,
   Varshphal,
   ChatTurn,
@@ -19,6 +22,9 @@ import sampleTransitJson from '@/data/astrology/sample-transit.json';
 import sampleKpJson from '@/data/astrology/sample-kp.json';
 import sampleKpPromisesJson from '@/data/astrology/sample-kp-promises.json';
 import sampleKpTimelinesJson from '@/data/astrology/sample-kp-timelines.json';
+import sampleKpRulingJson from '@/data/astrology/sample-kp-ruling.json';
+import sampleKpRectifyJson from '@/data/astrology/sample-kp-rectify.json';
+import sampleKpHoraryJson from '@/data/astrology/sample-kp-horary.json';
 import sampleVarshphalJson from '@/data/astrology/sample-varshphal.json';
 import samplePanchangJson from '@/data/astrology/sample-panchang.json';
 import sampleMilanJson from '@/data/astrology/sample-milan.json';
@@ -38,6 +44,30 @@ const sampleKpTimelines = sampleKpTimelinesJson as unknown as Record<
   string,
   KpTimeline
 >;
+const sampleKpRuling = sampleKpRulingJson as unknown as KpRulingPlanets;
+/** Exported over a 60-minute window; the route keeps what falls inside the window asked for. */
+const sampleKpRectify = sampleKpRectifyJson as unknown as KpRectification;
+/** One horary chart (number 108, self) and each topic's verdict on it. */
+const sampleKpHorary = sampleKpHoraryJson as unknown as {
+  base: Pick<
+    KpHorary,
+    | 'number'
+    | 'chart'
+    | 'rulers'
+    | 'set'
+    | 'lagna'
+    | 'at'
+    | 'timeZone'
+    | 'place'
+    | 'notes'
+    | 'source'
+  >;
+  byTopic: Record<
+    string,
+    Omit<KpHorary, keyof (typeof sampleKpHorary)['base']>
+  >;
+};
+const DEFAULT_RECTIFY_WINDOW = 30;
 /** A few years around the running varsha at export time, oldest first. */
 const sampleVarshphal = sampleVarshphalJson as unknown as Varshphal[];
 /** The varsha running at export time sits in the middle of the exported years. */
@@ -195,6 +225,8 @@ export const astrologyRoutes = [
       throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
     return { ...sampleKpPromises, profileId: p.id, name: p.name };
   }),
+  // A saved sample (Jaipur at export time), whatever place or time is asked for.
+  route('GET', '/astrology/kp/ruling-planets', () => sampleKpRuling),
   route('GET', '/astrology/profiles/:id/kp/timeline', ({ params, query }) => {
     const p = profiles.find(x => x.id === params.id);
     if (!p)
@@ -202,6 +234,27 @@ export const astrologyRoutes = [
     const t = sampleKpTimelines[String(query.matter)];
     if (!t) throw new MockHttpError(400, 'Unknown matter', 'BAD_REQUEST');
     return { ...t, profileId: p.id, name: p.name };
+  }),
+  // The mock has one chart (number 108, for oneself); any number or person gets that chart.
+  route('GET', '/astrology/kp/horary', ({ query }) => {
+    const t = sampleKpHorary.byTopic[String(query.topic)];
+    if (!t) throw new MockHttpError(400, 'Unknown topic', 'BAD_REQUEST');
+    return { ...sampleKpHorary.base, ...t };
+  }),
+  route('GET', '/astrology/profiles/:id/kp/rectify', ({ params, query }) => {
+    const p = profiles.find(x => x.id === params.id);
+    if (!p)
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    const windowMinutes = Number(query.windowMinutes) || DEFAULT_RECTIFY_WINDOW;
+    return {
+      ...sampleKpRectify,
+      profileId: p.id,
+      name: p.name,
+      windowMinutes,
+      candidates: sampleKpRectify.candidates.filter(
+        c => Math.abs(c.offsetMinutes) <= windowMinutes,
+      ),
+    };
   }),
   route('GET', '/astrology/profiles/:id/varshphal', ({ params, query }) => {
     const p = profiles.find(x => x.id === params.id);

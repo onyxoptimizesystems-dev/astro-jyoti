@@ -9,7 +9,8 @@ import { KpPromiseCard } from './KpPromiseCard';
 interface KpPromisesPanelProps {
   data: KpPromises;
   lang: KundaliLang;
-  onLangChange: (lang: KundaliLang) => void;
+  /** Shows an English / Hindi switch when given. */
+  onLangChange?: (lang: KundaliLang) => void;
 }
 
 /** KP promises for each life matter, with an English / Hindi switch. */
@@ -28,12 +29,14 @@ export function KpPromisesPanel({
           'क्या भाव का उप-स्वामी इस विषय का वादा करता है?',
         )}
       />
-      <SegmentedControl
-        segments={KUNDALI_LANGS}
-        value={lang}
-        onChange={onLangChange}
-        color={moduleColors.astrology.main}
-      />
+      {onLangChange && (
+        <SegmentedControl
+          segments={KUNDALI_LANGS}
+          value={lang}
+          onChange={onLangChange}
+          color={moduleColors.astrology.main}
+        />
+      )}
       {data.promises.map(p => (
         <KpPromiseCard key={p.matter} promise={p} lang={lang} />
       ))}

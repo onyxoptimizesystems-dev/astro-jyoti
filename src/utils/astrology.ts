@@ -23,6 +23,25 @@ const SIGN_NAMES = [
   'Meena',
 ];
 
+const SIGN_NAMES_HI = [
+  'मेष',
+  'वृषभ',
+  'मिथुन',
+  'कर्क',
+  'सिंह',
+  'कन्या',
+  'तुला',
+  'वृश्चिक',
+  'धनु',
+  'मकर',
+  'कुंभ',
+  'मीन',
+];
+
+/** "Simha" → "सिंह"; unknown names come back unchanged. */
+export const signNameHi = (name: string): string =>
+  SIGN_NAMES_HI[SIGN_NAMES.indexOf(name)] ?? name;
+
 /** 1 = Mesha … 12 = Meena. */
 export const signName = (sign: number): string =>
   SIGN_NAMES[(sign - 1 + 12) % 12] ?? '';

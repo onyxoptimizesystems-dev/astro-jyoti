@@ -62,6 +62,8 @@ export const ROUTES = {
   KUNDALI_FORM: 'KundaliForm',
   KUNDALI: 'Kundali',
   KP_CHART: 'KpChart',
+  KP_RECTIFY: 'KpRectify',
+  KP_HORARY: 'KpHorary',
   VARSHPHAL: 'Varshphal',
   ASTRO_CHAT: 'AstroChat',
   KUNDLI_MILAN: 'KundliMilan',

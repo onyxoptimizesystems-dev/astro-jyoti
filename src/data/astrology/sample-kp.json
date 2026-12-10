@@ -1315,8 +1315,17 @@
   ]
  },
  "notes": [
-  "Krishnamurti ayanamsa and Placidus cusps.",
-  "Rahu and Ketu act for grahas conjoined with or aspecting them, then their star lord and sign lord (Ketu: no conjunction, only special aspects of Mars, Jupiter and Saturn).",
-  "A graha with no planet in its stars gives its own houses strongly."
+  {
+   "text": "Krishnamurti ayanamsa and Placidus cusps.",
+   "textHi": "कृष्णमूर्ति अयनांश और प्लेसिडस भाव-संधि।"
+  },
+  {
+   "text": "Rahu and Ketu act for grahas conjoined with or aspecting them, then their star lord and sign lord (Ketu: no conjunction, only special aspects of Mars, Jupiter and Saturn).",
+   "textHi": "राहु और केतु पहले अपने साथ बैठे या दृष्टि डालने वाले ग्रहों का, फिर अपने नक्षत्र-स्वामी और राशि-स्वामी का फल देते हैं (केतु: युति नहीं, केवल मंगल, गुरु और शनि की विशेष दृष्टि)।"
+  },
+  {
+   "text": "A graha with no planet in its stars gives its own houses strongly.",
+   "textHi": "जिस ग्रह के नक्षत्रों में कोई ग्रह नहीं, वह अपने भावों का फल प्रबलता से देता है।"
+  }
  ]
 }

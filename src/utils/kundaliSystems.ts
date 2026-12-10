@@ -4,8 +4,10 @@
  */
 import type {
   KpCusp,
+  KpFourFold,
   KpHouseSignificator,
   KpPlanet,
+  KpPlanetSignificator,
   ShadbalaRow,
   Varshphal,
 } from '@/services/api/modules/astrology/types';
@@ -45,6 +47,32 @@ export const significatorRows = (houses: KpHouseSignificator[]): string[][] =>
   houses.map(h => [
     String(h.house),
     ...[h.a, h.b, h.c, h.d].map(list => (list.length ? list.join(' ') : '—')),
+  ]);
+
+const houseList = (houses: number[]) =>
+  houses.length ? [...houses].sort((a, b) => a - b).join(' ') : '—';
+
+/** Marks a graha with no planet in its stars (it gives its own houses strongly). */
+export const NONE_IN_STAR_MARK = '°';
+
+/** Graha and the houses it signifies at levels A–D. */
+export const planetSignificatorRows = (
+  list: KpPlanetSignificator[],
+): string[][] =>
+  list.map(p => [
+    `${p.graha}${p.noneInStar ? NONE_IN_STAR_MARK : ''}`,
+    ...[p.a, p.b, p.c, p.d].map(houseList),
+  ]);
+
+/** Graha, then the houses of itself, its star lord, sub lord and sub-sub lord ("Ve 2 7"). */
+export const fourFoldRows = (list: KpFourFold[]): string[][] =>
+  list.map(f => [
+    f.graha,
+    ...f.chain.map(l =>
+      l.level === 'planet'
+        ? houseList(l.houses)
+        : `${l.graha} ${houseList(l.houses)}`,
+    ),
   ]);
 
 /** First and last years the backend serves: the birth year to 120 years on. */

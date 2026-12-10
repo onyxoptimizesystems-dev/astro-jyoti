@@ -1,0 +1,3530 @@
+{
+ "base": {
+  "number": 108,
+  "chart": {
+   "profileId": "",
+   "name": "Horary 108",
+   "ayanamsa": 24.13682,
+   "cusps": [
+    {
+     "house": 1,
+     "longitude": 153,
+     "sign": "Kanya",
+     "degree": "03°00′00″",
+     "lords": {
+      "sign": "Me",
+      "star": "Su",
+      "sub": "Sa",
+      "subSub": "Sa"
+     }
+    },
+    {
+     "house": 2,
+     "longitude": 181.161802,
+     "sign": "Tula",
+     "degree": "01°09′42″",
+     "lords": {
+      "sign": "Ve",
+      "star": "Ma",
+      "sub": "Me",
+      "subSub": "Ra"
+     }
+    },
+    {
+     "house": 3,
+     "longitude": 211.59449,
+     "sign": "Vrishchika",
+     "degree": "01°35′40″",
+     "lords": {
+      "sign": "Ma",
+      "star": "Ju",
+      "sub": "Ra",
+      "subSub": "Ra"
+     }
+    },
+    {
+     "house": 4,
+     "longitude": 242.921697,
+     "sign": "Dhanu",
+     "degree": "02°55′18″",
+     "lords": {
+      "sign": "Ju",
+      "star": "Ke",
+      "sub": "Ve",
+      "subSub": "Ke"
+     }
+    },
+    {
+     "house": 5,
+     "longitude": 274.195769,
+     "sign": "Makara",
+     "degree": "04°11′45″",
+     "lords": {
+      "sign": "Sa",
+      "star": "Su",
+      "sub": "Sa",
+      "subSub": "Su"
+     }
+    },
+    {
+     "house": 6,
+     "longitude": 304.612531,
+     "sign": "Kumbha",
+     "degree": "04°36′45″",
+     "lords": {
+      "sign": "Sa",
+      "star": "Ma",
+      "sub": "Ve",
+      "subSub": "Me"
+     }
+    },
+    {
+     "house": 7,
+     "longitude": 333,
+     "sign": "Meena",
+     "degree": "03°00′00″",
+     "lords": {
+      "sign": "Ju",
+      "star": "Ju",
+      "sub": "Ra",
+      "subSub": "Su"
+     }
+    },
+    {
+     "house": 8,
+     "longitude": 1.161802,
+     "sign": "Mesha",
+     "degree": "01°09′42″",
+     "lords": {
+      "sign": "Ma",
+      "star": "Ke",
+      "sub": "Ve",
+      "subSub": "Su"
+     }
+    },
+    {
+     "house": 9,
+     "longitude": 31.59449,
+     "sign": "Vrishabha",
+     "degree": "01°35′40″",
+     "lords": {
+      "sign": "Ve",
+      "star": "Su",
+      "sub": "Ju",
+      "subSub": "Sa"
+     }
+    },
+    {
+     "house": 10,
+     "longitude": 62.921697,
+     "sign": "Mithuna",
+     "degree": "02°55′18″",
+     "lords": {
+      "sign": "Me",
+      "star": "Ma",
+      "sub": "Ve",
+      "subSub": "Ve"
+     }
+    },
+    {
+     "house": 11,
+     "longitude": 94.195769,
+     "sign": "Karka",
+     "degree": "04°11′45″",
+     "lords": {
+      "sign": "Mo",
+      "star": "Sa",
+      "sub": "Sa",
+      "subSub": "Ve"
+     }
+    },
+    {
+     "house": 12,
+     "longitude": 124.612531,
+     "sign": "Simha",
+     "degree": "04°36′45″",
+     "lords": {
+      "sign": "Su",
+      "star": "Ke",
+      "sub": "Mo",
+      "subSub": "Ve"
+     }
+    }
+   ],
+   "planets": [
+    {
+     "code": "As",
+     "name": "Ascendant",
+     "longitude": 153,
+     "sign": "Kanya",
+     "degree": "03°00′00″",
+     "nakshatra": "Uttara Phalguni",
+     "house": 1,
+     "retrograde": false,
+     "lords": {
+      "sign": "Me",
+      "star": "Su",
+      "sub": "Sa",
+      "subSub": "Sa"
+     }
+    },
+    {
+     "code": "Su",
+     "name": "Sun",
+     "longitude": 234.286851,
+     "sign": "Vrishchika",
+     "degree": "24°17′13″",
+     "nakshatra": "Jyeshtha",
+     "house": 3,
+     "retrograde": false,
+     "lords": {
+      "sign": "Ma",
+      "star": "Me",
+      "sub": "Ra",
+      "subSub": "Ra"
+     }
+    },
+    {
+     "code": "Mo",
+     "name": "Moon",
+     "longitude": 250.142855,
+     "sign": "Dhanu",
+     "degree": "10°08′34″",
+     "nakshatra": "Mula",
+     "house": 4,
+     "retrograde": false,
+     "lords": {
+      "sign": "Ju",
+      "star": "Ke",
+      "sub": "Sa",
+      "subSub": "Ve"
+     }
+    },
+    {
+     "code": "Ma",
+     "name": "Mars",
+     "longitude": 131.032922,
+     "sign": "Simha",
+     "degree": "11°01′59″",
+     "nakshatra": "Magha",
+     "house": 12,
+     "retrograde": false,
+     "lords": {
+      "sign": "Su",
+      "star": "Ke",
+      "sub": "Sa",
+      "subSub": "Ra"
+     }
+    },
+    {
+     "code": "Me",
+     "name": "Mercury",
+     "longitude": 222.15483,
+     "sign": "Vrishchika",
+     "degree": "12°09′17″",
+     "nakshatra": "Anuradha",
+     "house": 3,
+     "retrograde": false,
+     "lords": {
+      "sign": "Ma",
+      "star": "Sa",
+      "sub": "Ma",
+      "subSub": "Ma"
+     }
+    },
+    {
+     "code": "Ju",
+     "name": "Jupiter",
+     "longitude": 122.874023,
+     "sign": "Simha",
+     "degree": "02°52′26″",
+     "nakshatra": "Magha",
+     "house": 11,
+     "retrograde": false,
+     "lords": {
+      "sign": "Su",
+      "star": "Ke",
+      "sub": "Ve",
+      "subSub": "Ke"
+     }
+    },
+    {
+     "code": "Ve",
+     "name": "Venus",
+     "longitude": 190.14833,
+     "sign": "Tula",
+     "degree": "10°08′54″",
+     "nakshatra": "Swati",
+     "house": 2,
+     "retrograde": false,
+     "lords": {
+      "sign": "Ve",
+      "star": "Ra",
+      "sub": "Ju",
+      "subSub": "Ma"
+     }
+    },
+    {
+     "code": "Sa",
+     "name": "Saturn",
+     "longitude": 343.789045,
+     "sign": "Meena",
+     "degree": "13°47′21″",
+     "nakshatra": "Uttara Bhadrapada",
+     "house": 7,
+     "retrograde": true,
+     "lords": {
+      "sign": "Ju",
+      "star": "Sa",
+      "sub": "Ra",
+      "subSub": "Me"
+     }
+    },
+    {
+     "code": "Ra",
+     "name": "Rahu",
+     "longitude": 299.843248,
+     "sign": "Makara",
+     "degree": "29°50′36″",
+     "nakshatra": "Dhanishta",
+     "house": 5,
+     "retrograde": true,
+     "lords": {
+      "sign": "Sa",
+      "star": "Ma",
+      "sub": "Sa",
+      "subSub": "Ju"
+     }
+    },
+    {
+     "code": "Ke",
+     "name": "Ketu",
+     "longitude": 119.843248,
+     "sign": "Karka",
+     "degree": "29°50′36″",
+     "nakshatra": "Ashlesha",
+     "house": 11,
+     "retrograde": true,
+     "lords": {
+      "sign": "Mo",
+      "star": "Me",
+      "sub": "Sa",
+      "subSub": "Ju"
+     }
+    }
+   ],
+   "planetSignificators": [
+    {
+     "graha": "Su",
+     "a": [
+      3
+     ],
+     "b": [
+      3
+     ],
+     "c": [
+      1,
+      10
+     ],
+     "d": [
+      12
+     ],
+     "noneInStar": true
+    },
+    {
+     "graha": "Mo",
+     "a": [
+      11
+     ],
+     "b": [
+      4
+     ],
+     "c": [
+      3,
+      1,
+      10,
+      4
+     ],
+     "d": [
+      11
+     ],
+     "noneInStar": true
+    },
+    {
+     "graha": "Ma",
+     "a": [
+      11
+     ],
+     "b": [
+      12
+     ],
+     "c": [
+      3,
+      1,
+      10,
+      4
+     ],
+     "d": [
+      3,
+      8
+     ],
+     "noneInStar": false
+    },
+    {
+     "graha": "Me",
+     "a": [
+      7
+     ],
+     "b": [
+      3
+     ],
+     "c": [
+      5,
+      6
+     ],
+     "d": [
+      1,
+      10
+     ],
+     "noneInStar": false
+    },
+    {
+     "graha": "Ju",
+     "a": [
+      11
+     ],
+     "b": [
+      11
+     ],
+     "c": [
+      3,
+      1,
+      10,
+      4
+     ],
+     "d": [
+      4,
+      7
+     ],
+     "noneInStar": true
+    },
+    {
+     "graha": "Ve",
+     "a": [
+      5
+     ],
+     "b": [
+      2
+     ],
+     "c": [
+      12,
+      3,
+      8,
+      7,
+      6
+     ],
+     "d": [
+      2,
+      9
+     ],
+     "noneInStar": true
+    },
+    {
+     "graha": "Sa",
+     "a": [
+      7
+     ],
+     "b": [
+      7
+     ],
+     "c": [
+      5,
+      6
+     ],
+     "d": [
+      5,
+      6
+     ],
+     "noneInStar": false
+    },
+    {
+     "graha": "Ra",
+     "a": [
+      12
+     ],
+     "b": [
+      5
+     ],
+     "c": [
+      3,
+      8
+     ],
+     "d": [
+      12,
+      3,
+      8,
+      7,
+      6
+     ],
+     "noneInStar": false
+    },
+    {
+     "graha": "Ke",
+     "a": [
+      3
+     ],
+     "b": [
+      11
+     ],
+     "c": [
+      1,
+      10
+     ],
+     "d": [
+      3,
+      1,
+      10,
+      4
+     ],
+     "noneInStar": false
+    }
+   ],
+   "houseSignificators": [
+    {
+     "house": 1,
+     "a": [],
+     "b": [],
+     "c": [
+      "Su",
+      "Mo",
+      "Ma",
+      "Ju",
+      "Ke"
+     ],
+     "d": [
+      "Me",
+      "Ke"
+     ]
+    },
+    {
+     "house": 2,
+     "a": [],
+     "b": [
+      "Ve"
+     ],
+     "c": [],
+     "d": [
+      "Ve"
+     ]
+    },
+    {
+     "house": 3,
+     "a": [
+      "Su",
+      "Ke"
+     ],
+     "b": [
+      "Su",
+      "Me"
+     ],
+     "c": [
+      "Mo",
+      "Ma",
+      "Ju",
+      "Ve",
+      "Ra"
+     ],
+     "d": [
+      "Ma",
+      "Ra",
+      "Ke"
+     ]
+    },
+    {
+     "house": 4,
+     "a": [],
+     "b": [
+      "Mo"
+     ],
+     "c": [
+      "Mo",
+      "Ma",
+      "Ju"
+     ],
+     "d": [
+      "Ju",
+      "Ke"
+     ]
+    },
+    {
+     "house": 5,
+     "a": [
+      "Ve"
+     ],
+     "b": [
+      "Ra"
+     ],
+     "c": [
+      "Me",
+      "Sa"
+     ],
+     "d": [
+      "Sa"
+     ]
+    },
+    {
+     "house": 6,
+     "a": [],
+     "b": [],
+     "c": [
+      "Me",
+      "Ve",
+      "Sa"
+     ],
+     "d": [
+      "Sa",
+      "Ra"
+     ]
+    },
+    {
+     "house": 7,
+     "a": [
+      "Me",
+      "Sa"
+     ],
+     "b": [
+      "Sa"
+     ],
+     "c": [
+      "Ve"
+     ],
+     "d": [
+      "Ju",
+      "Ra"
+     ]
+    },
+    {
+     "house": 8,
+     "a": [],
+     "b": [],
+     "c": [
+      "Ve",
+      "Ra"
+     ],
+     "d": [
+      "Ma",
+      "Ra"
+     ]
+    },
+    {
+     "house": 9,
+     "a": [],
+     "b": [],
+     "c": [],
+     "d": [
+      "Ve"
+     ]
+    },
+    {
+     "house": 10,
+     "a": [],
+     "b": [],
+     "c": [
+      "Su",
+      "Mo",
+      "Ma",
+      "Ju",
+      "Ke"
+     ],
+     "d": [
+      "Me",
+      "Ke"
+     ]
+    },
+    {
+     "house": 11,
+     "a": [
+      "Mo",
+      "Ma",
+      "Ju"
+     ],
+     "b": [
+      "Ju",
+      "Ke"
+     ],
+     "c": [],
+     "d": [
+      "Mo"
+     ]
+    },
+    {
+     "house": 12,
+     "a": [
+      "Ra"
+     ],
+     "b": [
+      "Ma"
+     ],
+     "c": [
+      "Ve"
+     ],
+     "d": [
+      "Su",
+      "Ra"
+     ]
+    }
+   ],
+   "nodeAgency": [
+    {
+     "node": "Ra",
+     "agents": [
+      {
+       "via": "star-lord",
+       "graha": "Ma",
+       "houses": [
+        12,
+        3,
+        8
+       ]
+      },
+      {
+       "via": "sign-lord",
+       "graha": "Sa",
+       "houses": [
+        7,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "node": "Ke",
+     "agents": [
+      {
+       "via": "star-lord",
+       "graha": "Me",
+       "houses": [
+        3,
+        1,
+        10
+       ]
+      },
+      {
+       "via": "sign-lord",
+       "graha": "Mo",
+       "houses": [
+        4,
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "fourFold": [
+    {
+     "graha": "Su",
+     "chain": [
+      {
+       "level": "planet",
+       "graha": "Su",
+       "houses": [
+        3,
+        1,
+        10,
+        12
+       ]
+      },
+      {
+       "level": "star",
+       "graha": "Me",
+       "houses": [
+        7,
+        3,
+        5,
+        6,
+        1,
+        10
+       ]
+      },
+      {
+       "level": "sub",
+       "graha": "Ra",
+       "houses": [
+        12,
+        5,
+        3,
+        8,
+        7,
+        6
+       ]
+      },
+      {
+       "level": "subSub",
+       "graha": "Ra",
+       "houses": [
+        12,
+        5,
+        3,
+        8,
+        7,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "graha": "Mo",
+     "chain": [
+      {
+       "level": "planet",
+       "graha": "Mo",
+       "houses": [
+        11,
+        4,
+        3,
+        1,
+        10
+       ]
+      },
+      {
+       "level": "star",
+       "graha": "Ke",
+       "houses": [
+        3,
+        11,
+        1,
+        10,
+        4
+       ]
+      },
+      {
+       "level": "sub",
+       "graha": "Sa",
+       "houses": [
+        7,
+        5,
+        6
+       ]
+      },
+      {
+       "level": "subSub",
+       "graha": "Ve",
+       "houses": [
+        5,
+        2,
+        12,
+        3,
+        8,
+        7,
+        6,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "graha": "Ma",
+     "chain": [
+      {
+       "level": "planet",
+       "graha": "Ma",
+       "houses": [
+        11,
+        12,
+        3,
+        1,
+        10,
+        4,
+        8
+       ]
+      },
+      {
+       "level": "star",
+       "graha": "Ke",
+       "houses": [
+        3,
+        11,
+        1,
+        10,
+        4
+       ]
+      },
+      {
+       "level": "sub",
+       "graha": "Sa",
+       "houses": [
+        7,
+        5,
+        6
+       ]
+      },
+      {
+       "level": "subSub",
+       "graha": "Ra",
+       "houses": [
+        12,
+        5,
+        3,
+        8,
+        7,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "graha": "Me",
+     "chain": [
+      {
+       "level": "planet",
+       "graha": "Me",
+       "houses": [
+        7,
+        3,
+        5,
+        6,
+        1,
+        10
+       ]
+      },
+      {
+       "level": "star",
+       "graha": "Sa",
+       "houses": [
+        7,
+        5,
+        6
+       ]
+      },
+      {
+       "level": "sub",
+       "graha": "Ma",
+       "houses": [
+        11,
+        12,
+        3,
+        1,
+        10,
+        4,
+        8
+       ]
+      },
+      {
+       "level": "subSub",
+       "graha": "Ma",
+       "houses": [
+        11,
+        12,
+        3,
+        1,
+        10,
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "graha": "Ju",
+     "chain": [
+      {
+       "level": "planet",
+       "graha": "Ju",
+       "houses": [
+        11,
+        3,
+        1,
+        10,
+        4,
+        7
+       ]
+      },
+      {
+       "level": "star",
+       "graha": "Ke",
+       "houses": [
+        3,
+        11,
+        1,
+        10,
+        4
+       ]
+      },
+      {
+       "level": "sub",
+       "graha": "Ve",
+       "houses": [
+        5,
+        2,
+        12,
+        3,
+        8,
+        7,
+        6,
+        9
+       ]
+      },
+      {
+       "level": "subSub",
+       "graha": "Ke",
+       "houses": [
+        3,
+        11,
+        1,
+        10,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "graha": "Ve",
+     "chain": [
+      {
+       "level": "planet",
+       "graha": "Ve",
+       "houses": [
+        5,
+        2,
+        12,
+        3,
+        8,
+        7,
+        6,
+        9
+       ]
+      },
+      {
+       "level": "star",
+       "graha": "Ra",
+       "houses": [
+        12,
+        5,
+        3,
+        8,
+        7,
+        6
+       ]
+      },
+      {
+       "level": "sub",
+       "graha": "Ju",
+       "houses": [
+        11,
+        3,
+        1,
+        10,
+        4,
+        7
+       ]
+      },
+      {
+       "level": "subSub",
+       "graha": "Ma",
+       "houses": [
+        11,
+        12,
+        3,
+        1,
+        10,
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "graha": "Sa",
+     "chain": [
+      {
+       "level": "planet",
+       "graha": "Sa",
+       "houses": [
+        7,
+        5,
+        6
+       ]
+      },
+      {
+       "level": "star",
+       "graha": "Sa",
+       "houses": [
+        7,
+        5,
+        6
+       ]
+      },
+      {
+       "level": "sub",
+       "graha": "Ra",
+       "houses": [
+        12,
+        5,
+        3,
+        8,
+        7,
+        6
+       ]
+      },
+      {
+       "level": "subSub",
+       "graha": "Me",
+       "houses": [
+        7,
+        3,
+        5,
+        6,
+        1,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "graha": "Ra",
+     "chain": [
+      {
+       "level": "planet",
+       "graha": "Ra",
+       "houses": [
+        12,
+        5,
+        3,
+        8,
+        7,
+        6
+       ]
+      },
+      {
+       "level": "star",
+       "graha": "Ma",
+       "houses": [
+        11,
+        12,
+        3,
+        1,
+        10,
+        4,
+        8
+       ]
+      },
+      {
+       "level": "sub",
+       "graha": "Sa",
+       "houses": [
+        7,
+        5,
+        6
+       ]
+      },
+      {
+       "level": "subSub",
+       "graha": "Ju",
+       "houses": [
+        11,
+        3,
+        1,
+        10,
+        4,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "graha": "Ke",
+     "chain": [
+      {
+       "level": "planet",
+       "graha": "Ke",
+       "houses": [
+        3,
+        11,
+        1,
+        10,
+        4
+       ]
+      },
+      {
+       "level": "star",
+       "graha": "Me",
+       "houses": [
+        7,
+        3,
+        5,
+        6,
+        1,
+        10
+       ]
+      },
+      {
+       "level": "sub",
+       "graha": "Sa",
+       "houses": [
+        7,
+        5,
+        6
+       ]
+      },
+      {
+       "level": "subSub",
+       "graha": "Ju",
+       "houses": [
+        11,
+        3,
+        1,
+        10,
+        4,
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": {
+    "ascSign": 6,
+    "ascSignName": "Kanya",
+    "houseSigns": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "placements": [
+     {
+      "code": "Su",
+      "sign": 8,
+      "house": 3,
+      "retrograde": false
+     },
+     {
+      "code": "Mo",
+      "sign": 9,
+      "house": 4,
+      "retrograde": false
+     },
+     {
+      "code": "Ma",
+      "sign": 5,
+      "house": 12,
+      "retrograde": false
+     },
+     {
+      "code": "Me",
+      "sign": 8,
+      "house": 3,
+      "retrograde": false
+     },
+     {
+      "code": "Ju",
+      "sign": 5,
+      "house": 11,
+      "retrograde": false
+     },
+     {
+      "code": "Ve",
+      "sign": 7,
+      "house": 2,
+      "retrograde": false
+     },
+     {
+      "code": "Sa",
+      "sign": 12,
+      "house": 7,
+      "retrograde": true
+     },
+     {
+      "code": "Ra",
+      "sign": 10,
+      "house": 5,
+      "retrograde": true
+     },
+     {
+      "code": "Ke",
+      "sign": 4,
+      "house": 11,
+      "retrograde": true
+     }
+    ]
+   },
+   "notes": [
+    {
+     "text": "Krishnamurti ayanamsa and Placidus cusps.",
+     "textHi": "कृष्णमूर्ति अयनांश और प्लेसिडस भाव-संधि।"
+    },
+    {
+     "text": "Rahu and Ketu act for grahas conjoined with or aspecting them, then their star lord and sign lord (Ketu: no conjunction, only special aspects of Mars, Jupiter and Saturn).",
+     "textHi": "राहु और केतु पहले अपने साथ बैठे या दृष्टि डालने वाले ग्रहों का, फिर अपने नक्षत्र-स्वामी और राशि-स्वामी का फल देते हैं (केतु: युति नहीं, केवल मंगल, गुरु और शनि की विशेष दृष्टि)।"
+    },
+    {
+     "text": "A graha with no planet in its stars gives its own houses strongly.",
+     "textHi": "जिस ग्रह के नक्षत्रों में कोई ग्रह नहीं, वह अपने भावों का फल प्रबलता से देता है।"
+    }
+   ]
+  },
+  "rulers": [
+   {
+    "graha": "Mo",
+    "roles": [
+     "lagna-star"
+    ],
+    "node": null,
+    "retrograde": false,
+    "rejected": false
+   },
+   {
+    "graha": "Ve",
+    "roles": [
+     "lagna-sign",
+     "lagna-sub"
+    ],
+    "node": null,
+    "retrograde": false,
+    "rejected": false
+   },
+   {
+    "graha": "Ke",
+    "roles": [
+     "moon-star"
+    ],
+    "node": null,
+    "retrograde": false,
+    "rejected": false
+   },
+   {
+    "graha": "Ju",
+    "roles": [
+     "moon-sign",
+     "day"
+    ],
+    "node": null,
+    "retrograde": false,
+    "rejected": false
+   }
+  ],
+  "set": [
+   "Mo",
+   "Ve",
+   "Ke",
+   "Ju"
+  ],
+  "lagna": {
+   "number": 108,
+   "start": 153,
+   "end": 155.111111,
+   "sign": "Kanya",
+   "lords": {
+    "sign": "Me",
+    "star": "Su",
+    "sub": "Sa",
+    "subSub": "Sa"
+   }
+  },
+  "at": "2026-12-10T17:18",
+  "timeZone": "Asia/Kolkata",
+  "place": {
+   "id": "1269515",
+   "name": "Jaipur, Rajasthan"
+  },
+  "notes": [
+   {
+    "text": "Your number fixes the lagna; the other cusps are worked out for where you are, and the planets for this moment.",
+    "textHi": "आपकी संख्या लग्न तय करती है; बाकी भाव आपके स्थान के लिए और ग्रह इस क्षण के लिए गिने जाते हैं।"
+   },
+   {
+    "text": "Think of one question, then give the first number from 1 to 249 that comes to mind. Ask each question once.",
+    "textHi": "एक प्रश्न सोचें, फिर 1 से 249 तक जो संख्या पहले मन में आए वह दें। हर प्रश्न एक ही बार पूछें।"
+   },
+   {
+    "text": "In horary a retrograde cusp sub lord delays the matter until it turns direct; one in a retrograde planet’s star makes it fall through.",
+    "textHi": "प्रश्न कुंडली में वक्री उप-स्वामी कार्य को मार्गी होने तक टालता है; वक्री ग्रह के नक्षत्र में स्थित उप-स्वामी कार्य को विफल करता है।"
+   },
+   {
+    "text": "Timing comes from the fruitful significators: the Moon for days, the Sun for months, Jupiter for years.",
+    "textHi": "समय फलदायी कारकों से: दिनों के लिए चंद्र, महीनों के लिए सूर्य, वर्षों के लिए गुरु।"
+   }
+  ],
+  "source": {
+   "book": "Astro Secrets & KP",
+   "part": 1,
+   "pages": "260–265, 290; Part 5 pp.20, 132, 186, 208, 224–225; Part 6 PDF 58, 61–62, 74–75, 148–149"
+  }
+ },
+ "byTopic": {
+  "marriage": {
+   "topic": {
+    "matter": "marriage",
+    "title": "Will the marriage happen?",
+    "titleHi": "क्या विवाह होगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 7,
+   "favourable": [
+    2,
+    7,
+    11
+   ],
+   "negating": [
+    1,
+    6,
+    10,
+    12
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     3,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 3, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 3, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "marriage",
+    "title": "Will the marriage happen?",
+    "titleHi": "क्या विवाह होगा?",
+    "cusp": 7,
+    "cuspSubLord": "Ra",
+    "starLord": "Ma",
+    "subLord": "Sa",
+    "starHouses": [
+     3,
+     8,
+     12
+    ],
+    "ownHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "subLordHouses": [
+     5,
+     6,
+     7
+    ],
+    "favourable": [
+     2,
+     7,
+     11
+    ],
+    "negating": [
+     1,
+     6,
+     10,
+     12
+    ],
+    "status": "not-promised",
+    "summary": "Not clearly promised in the birth chart; effort and timing matter more here.",
+    "summaryHi": "जन्म कुंडली में यह स्पष्ट रूप से नहीं दिखता; यहाँ प्रयास और समय अधिक महत्वपूर्ण हैं।",
+    "reasons": [
+     {
+      "text": "Cusp 7 sub lord is Rahu, in the star of Mars.",
+      "textHi": "भाव 7 का उप-स्वामी राहु है, मंगल के नक्षत्र में।"
+     },
+     {
+      "text": "Through Mars it signifies houses 3, 8, 12; by itself 3, 5, 6, 7, 8, 12.",
+      "textHi": "मंगल के द्वारा यह भाव 3, 8, 12 दर्शाता है; स्वयं भाव 3, 5, 6, 7, 8, 12।"
+     },
+     {
+      "text": "Needed: 2, 7, 11 — found 7. Against: 1, 6, 10, 12 — found 6, 12.",
+      "textHi": "आवश्यक: 2, 7, 11 — मिले 7। विरोधी: 1, 6, 10, 12 — मिले 6, 12।"
+     },
+     {
+      "text": "Its own sub lord Saturn signifies 5, 6, 7.",
+      "textHi": "इसका उप-स्वामी शनि भाव 5, 6, 7 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 1,
+     "pages": "262–265; Part 6 PDF 142–146, 214–215"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "no",
+   "summary": "Not at this time — the chart does not support it.",
+   "summaryHi": "अभी नहीं — कुंडली इसका समर्थन नहीं करती।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 3, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 3, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 7 sub lord is Rahu, in the star of Mars.",
+     "textHi": "भाव 7 का उप-स्वामी राहु है, मंगल के नक्षत्र में।"
+    },
+    {
+     "text": "Through Mars it signifies houses 3, 8, 12; by itself 3, 5, 6, 7, 8, 12.",
+     "textHi": "मंगल के द्वारा यह भाव 3, 8, 12 दर्शाता है; स्वयं भाव 3, 5, 6, 7, 8, 12।"
+    },
+    {
+     "text": "Needed: 2, 7, 11 — found 7. Against: 1, 6, 10, 12 — found 6, 12.",
+     "textHi": "आवश्यक: 2, 7, 11 — मिले 7। विरोधी: 1, 6, 10, 12 — मिले 6, 12।"
+    },
+    {
+     "text": "Its own sub lord Saturn signifies 5, 6, 7.",
+     "textHi": "इसका उप-स्वामी शनि भाव 5, 6, 7 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "job": {
+   "topic": {
+    "matter": "job",
+    "title": "Will I get the job?",
+    "titleHi": "क्या नौकरी मिलेगी?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 10,
+   "favourable": [
+    2,
+    6,
+    10,
+    11
+   ],
+   "negating": [
+    1,
+    5,
+    9
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     10,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 10, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 10, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "job",
+    "title": "Will I get the job?",
+    "titleHi": "क्या नौकरी मिलेगी?",
+    "cusp": 10,
+    "cuspSubLord": "Ve",
+    "starLord": "Ra",
+    "subLord": "Ju",
+    "starHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "ownHouses": [
+     2,
+     9
+    ],
+    "subLordHouses": [
+     1,
+     3,
+     4,
+     7,
+     10,
+     11
+    ],
+    "favourable": [
+     2,
+     6,
+     10,
+     11
+    ],
+    "negating": [
+     1,
+     5,
+     9
+    ],
+    "status": "mixed",
+    "summary": "Promised, but with delays or obstacles on the way.",
+    "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+    "reasons": [
+     {
+      "text": "Cusp 10 sub lord is Venus, in the star of Rahu.",
+      "textHi": "भाव 10 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+     },
+     {
+      "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+      "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+     },
+     {
+      "text": "Needed: 2, 6, 10, 11 — found 2, 6. Against: 1, 5, 9 — found 5, 9.",
+      "textHi": "आवश्यक: 2, 6, 10, 11 — मिले 2, 6। विरोधी: 1, 5, 9 — मिले 5, 9।"
+     },
+     {
+      "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+      "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+     }
+    ],
+    "hints": [
+     {
+      "text": "A 6th link points to service under someone.",
+      "textHi": "षष्ठ भाव का संबंध नौकरी (सेवा) की ओर संकेत करता है।"
+     },
+     {
+      "text": "A 7th link points to own business or contract work.",
+      "textHi": "सप्तम भाव का संबंध स्वयं के व्यवसाय या अनुबंध की ओर संकेत करता है।"
+     }
+    ],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 5,
+     "pages": "91–93, 191–192; Part 6 PDF 38, 238–239"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "delayed",
+   "summary": "Yes, but with delay or obstacles.",
+   "summaryHi": "हाँ, पर देरी या बाधाओं के साथ।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 10, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 10, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 10 sub lord is Venus, in the star of Rahu.",
+     "textHi": "भाव 10 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+     "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+    },
+    {
+     "text": "Needed: 2, 6, 10, 11 — found 2, 6. Against: 1, 5, 9 — found 5, 9.",
+     "textHi": "आवश्यक: 2, 6, 10, 11 — मिले 2, 6। विरोधी: 1, 5, 9 — मिले 5, 9।"
+    },
+    {
+     "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+     "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+    },
+    {
+     "text": "A 6th link points to service under someone.",
+     "textHi": "षष्ठ भाव का संबंध नौकरी (सेवा) की ओर संकेत करता है।"
+    },
+    {
+     "text": "A 7th link points to own business or contract work.",
+     "textHi": "सप्तम भाव का संबंध स्वयं के व्यवसाय या अनुबंध की ओर संकेत करता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "promotion": {
+   "topic": {
+    "matter": "promotion",
+    "title": "Will I get the promotion?",
+    "titleHi": "क्या पदोन्नति होगी?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 11,
+   "favourable": [
+    2,
+    6,
+    10,
+    11
+   ],
+   "negating": [
+    1,
+    5,
+    9,
+    12
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     10,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 10, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 10, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "promotion",
+    "title": "Will I get the promotion?",
+    "titleHi": "क्या पदोन्नति होगी?",
+    "cusp": 11,
+    "cuspSubLord": "Sa",
+    "starLord": "Sa",
+    "subLord": "Ra",
+    "starHouses": [
+     5,
+     6,
+     7
+    ],
+    "ownHouses": [
+     5,
+     6,
+     7
+    ],
+    "subLordHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "favourable": [
+     2,
+     6,
+     10,
+     11
+    ],
+    "negating": [
+     1,
+     5,
+     9,
+     12
+    ],
+    "status": "mixed",
+    "summary": "Promised, but with delays or obstacles on the way.",
+    "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+    "reasons": [
+     {
+      "text": "Cusp 11 sub lord is Saturn, in the star of Saturn.",
+      "textHi": "भाव 11 का उप-स्वामी शनि है, शनि के नक्षत्र में।"
+     },
+     {
+      "text": "Through Saturn it signifies houses 5, 6, 7; by itself 5, 6, 7.",
+      "textHi": "शनि के द्वारा यह भाव 5, 6, 7 दर्शाता है; स्वयं भाव 5, 6, 7।"
+     },
+     {
+      "text": "Needed: 2, 6, 10, 11 — found 6. Against: 1, 5, 9, 12 — found 5.",
+      "textHi": "आवश्यक: 2, 6, 10, 11 — मिले 6। विरोधी: 1, 5, 9, 12 — मिले 5।"
+     },
+     {
+      "text": "Its own sub lord Rahu signifies 3, 5, 6, 7, 8, 12.",
+      "textHi": "इसका उप-स्वामी राहु भाव 3, 5, 6, 7, 8, 12 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 5,
+     "pages": "186"
+    }
+   },
+   "retrograde": {
+    "csl": true,
+    "star": true
+   },
+   "verdict": "no",
+   "summary": "Not at this time — the chart does not support it.",
+   "summaryHi": "अभी नहीं — कुंडली इसका समर्थन नहीं करती।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 10, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 10, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "The sub lord Saturn is in the star of a retrograde planet (Saturn): the matter falls through.",
+     "textHi": "उप-स्वामी शनि वक्री ग्रह (शनि) के नक्षत्र में है: कार्य विफल होता है।"
+    },
+    {
+     "text": "Cusp 11 sub lord is Saturn, in the star of Saturn.",
+     "textHi": "भाव 11 का उप-स्वामी शनि है, शनि के नक्षत्र में।"
+    },
+    {
+     "text": "Through Saturn it signifies houses 5, 6, 7; by itself 5, 6, 7.",
+     "textHi": "शनि के द्वारा यह भाव 5, 6, 7 दर्शाता है; स्वयं भाव 5, 6, 7।"
+    },
+    {
+     "text": "Needed: 2, 6, 10, 11 — found 6. Against: 1, 5, 9, 12 — found 5.",
+     "textHi": "आवश्यक: 2, 6, 10, 11 — मिले 6। विरोधी: 1, 5, 9, 12 — मिले 5।"
+    },
+    {
+     "text": "Its own sub lord Rahu signifies 3, 5, 6, 7, 8, 12.",
+     "textHi": "इसका उप-स्वामी राहु भाव 3, 5, 6, 7, 8, 12 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "transfer": {
+   "topic": {
+    "matter": "transfer",
+    "title": "Will I be transferred?",
+    "titleHi": "क्या तबादला होगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 10,
+   "favourable": [
+    3,
+    10,
+    12
+   ],
+   "negating": [
+    2,
+    4,
+    11
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     3,
+     10
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 3, 10.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 3, 10 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "transfer",
+    "title": "Will I be transferred?",
+    "titleHi": "क्या तबादला होगा?",
+    "cusp": 10,
+    "cuspSubLord": "Ve",
+    "starLord": "Ra",
+    "subLord": "Ju",
+    "starHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "ownHouses": [
+     2,
+     9
+    ],
+    "subLordHouses": [
+     1,
+     3,
+     4,
+     7,
+     10,
+     11
+    ],
+    "favourable": [
+     3,
+     10,
+     12
+    ],
+    "negating": [
+     2,
+     4,
+     11
+    ],
+    "status": "promised",
+    "summary": "The birth chart promises this. The dasa periods show when.",
+    "summaryHi": "जन्म कुंडली इसका वादा करती है। समय दशा से तय होगा।",
+    "reasons": [
+     {
+      "text": "Cusp 10 sub lord is Venus, in the star of Rahu.",
+      "textHi": "भाव 10 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+     },
+     {
+      "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+      "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+     },
+     {
+      "text": "Needed: 3, 10, 12 — found 3, 12. Against: 2, 4, 11 — found 2.",
+      "textHi": "आवश्यक: 3, 10, 12 — मिले 3, 12। विरोधी: 2, 4, 11 — मिले 2।"
+     },
+     {
+      "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+      "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+     }
+    ],
+    "hints": [
+     {
+      "text": "A 9th link points to a distant posting.",
+      "textHi": "नवम भाव का संबंध दूर की नियुक्ति दर्शाता है।"
+     }
+    ],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 5,
+     "pages": "37, 109; Part 6 PDF 72, 252, 305"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "yes",
+   "summary": "Yes — the chart promises it.",
+   "summaryHi": "हाँ — कुंडली इसका वादा करती है।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 3, 10.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 3, 10 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 10 sub lord is Venus, in the star of Rahu.",
+     "textHi": "भाव 10 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+     "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+    },
+    {
+     "text": "Needed: 3, 10, 12 — found 3, 12. Against: 2, 4, 11 — found 2.",
+     "textHi": "आवश्यक: 3, 10, 12 — मिले 3, 12। विरोधी: 2, 4, 11 — मिले 2।"
+    },
+    {
+     "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+     "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+    },
+    {
+     "text": "A 9th link points to a distant posting.",
+     "textHi": "नवम भाव का संबंध दूर की नियुक्ति दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "business": {
+   "topic": {
+    "matter": "business",
+    "title": "Will the partnership or deal work?",
+    "titleHi": "क्या साझेदारी या सौदा सफल होगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 7,
+   "favourable": [
+    7,
+    10,
+    11
+   ],
+   "negating": [
+    6,
+    12
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     3,
+     10,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 3, 10, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 3, 10, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "business",
+    "title": "Will the partnership or deal work?",
+    "titleHi": "क्या साझेदारी या सौदा सफल होगा?",
+    "cusp": 7,
+    "cuspSubLord": "Ra",
+    "starLord": "Ma",
+    "subLord": "Sa",
+    "starHouses": [
+     3,
+     8,
+     12
+    ],
+    "ownHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "subLordHouses": [
+     5,
+     6,
+     7
+    ],
+    "favourable": [
+     7,
+     10,
+     11
+    ],
+    "negating": [
+     6,
+     12
+    ],
+    "status": "not-promised",
+    "summary": "Not clearly promised in the birth chart; effort and timing matter more here.",
+    "summaryHi": "जन्म कुंडली में यह स्पष्ट रूप से नहीं दिखता; यहाँ प्रयास और समय अधिक महत्वपूर्ण हैं।",
+    "reasons": [
+     {
+      "text": "Cusp 7 sub lord is Rahu, in the star of Mars.",
+      "textHi": "भाव 7 का उप-स्वामी राहु है, मंगल के नक्षत्र में।"
+     },
+     {
+      "text": "Through Mars it signifies houses 3, 8, 12; by itself 3, 5, 6, 7, 8, 12.",
+      "textHi": "मंगल के द्वारा यह भाव 3, 8, 12 दर्शाता है; स्वयं भाव 3, 5, 6, 7, 8, 12।"
+     },
+     {
+      "text": "Needed: 7, 10, 11 — found 7. Against: 6, 12 — found 6, 12.",
+      "textHi": "आवश्यक: 7, 10, 11 — मिले 7। विरोधी: 6, 12 — मिले 6, 12।"
+     },
+     {
+      "text": "Its own sub lord Saturn signifies 5, 6, 7.",
+      "textHi": "इसका उप-स्वामी शनि भाव 5, 6, 7 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 6,
+     "pages": "PDF 47, 266"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "no",
+   "summary": "Not at this time — the chart does not support it.",
+   "summaryHi": "अभी नहीं — कुंडली इसका समर्थन नहीं करती।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 3, 10, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 3, 10, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 7 sub lord is Rahu, in the star of Mars.",
+     "textHi": "भाव 7 का उप-स्वामी राहु है, मंगल के नक्षत्र में।"
+    },
+    {
+     "text": "Through Mars it signifies houses 3, 8, 12; by itself 3, 5, 6, 7, 8, 12.",
+     "textHi": "मंगल के द्वारा यह भाव 3, 8, 12 दर्शाता है; स्वयं भाव 3, 5, 6, 7, 8, 12।"
+    },
+    {
+     "text": "Needed: 7, 10, 11 — found 7. Against: 6, 12 — found 6, 12.",
+     "textHi": "आवश्यक: 7, 10, 11 — मिले 7। विरोधी: 6, 12 — मिले 6, 12।"
+    },
+    {
+     "text": "Its own sub lord Saturn signifies 5, 6, 7.",
+     "textHi": "इसका उप-स्वामी शनि भाव 5, 6, 7 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "money": {
+   "topic": {
+    "matter": "money",
+    "title": "Will the money come in?",
+    "titleHi": "क्या धन आएगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 11,
+   "favourable": [
+    2,
+    6,
+    11
+   ],
+   "negating": [
+    5,
+    8,
+    12
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     10,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 10, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 10, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "money",
+    "title": "Will the money come in?",
+    "titleHi": "क्या धन आएगा?",
+    "cusp": 11,
+    "cuspSubLord": "Sa",
+    "starLord": "Sa",
+    "subLord": "Ra",
+    "starHouses": [
+     5,
+     6,
+     7
+    ],
+    "ownHouses": [
+     5,
+     6,
+     7
+    ],
+    "subLordHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "favourable": [
+     2,
+     6,
+     11
+    ],
+    "negating": [
+     5,
+     8,
+     12
+    ],
+    "status": "mixed",
+    "summary": "Promised, but with delays or obstacles on the way.",
+    "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+    "reasons": [
+     {
+      "text": "Cusp 11 sub lord is Saturn, in the star of Saturn.",
+      "textHi": "भाव 11 का उप-स्वामी शनि है, शनि के नक्षत्र में।"
+     },
+     {
+      "text": "Through Saturn it signifies houses 5, 6, 7; by itself 5, 6, 7.",
+      "textHi": "शनि के द्वारा यह भाव 5, 6, 7 दर्शाता है; स्वयं भाव 5, 6, 7।"
+     },
+     {
+      "text": "Needed: 2, 6, 11 — found 6. Against: 5, 8, 12 — found 5.",
+      "textHi": "आवश्यक: 2, 6, 11 — मिले 6। विरोधी: 5, 8, 12 — मिले 5।"
+     },
+     {
+      "text": "Its own sub lord Rahu signifies 3, 5, 6, 7, 8, 12.",
+      "textHi": "इसका उप-स्वामी राहु भाव 3, 5, 6, 7, 8, 12 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 5,
+     "pages": "15–17"
+    }
+   },
+   "retrograde": {
+    "csl": true,
+    "star": true
+   },
+   "verdict": "no",
+   "summary": "Not at this time — the chart does not support it.",
+   "summaryHi": "अभी नहीं — कुंडली इसका समर्थन नहीं करती।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 10, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 10, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "The sub lord Saturn is in the star of a retrograde planet (Saturn): the matter falls through.",
+     "textHi": "उप-स्वामी शनि वक्री ग्रह (शनि) के नक्षत्र में है: कार्य विफल होता है।"
+    },
+    {
+     "text": "Cusp 11 sub lord is Saturn, in the star of Saturn.",
+     "textHi": "भाव 11 का उप-स्वामी शनि है, शनि के नक्षत्र में।"
+    },
+    {
+     "text": "Through Saturn it signifies houses 5, 6, 7; by itself 5, 6, 7.",
+     "textHi": "शनि के द्वारा यह भाव 5, 6, 7 दर्शाता है; स्वयं भाव 5, 6, 7।"
+    },
+    {
+     "text": "Needed: 2, 6, 11 — found 6. Against: 5, 8, 12 — found 5.",
+     "textHi": "आवश्यक: 2, 6, 11 — मिले 6। विरोधी: 5, 8, 12 — मिले 5।"
+    },
+    {
+     "text": "Its own sub lord Rahu signifies 3, 5, 6, 7, 8, 12.",
+     "textHi": "इसका उप-स्वामी राहु भाव 3, 5, 6, 7, 8, 12 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "loan": {
+   "topic": {
+    "matter": "loan",
+    "title": "Will I get the loan?",
+    "titleHi": "क्या ऋण मिलेगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 6,
+   "favourable": [
+    2,
+    6,
+    11
+   ],
+   "negating": [
+    8,
+    12
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "loan",
+    "title": "Will I get the loan?",
+    "titleHi": "क्या ऋण मिलेगा?",
+    "cusp": 6,
+    "cuspSubLord": "Ve",
+    "starLord": "Ra",
+    "subLord": "Ju",
+    "starHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "ownHouses": [
+     2,
+     9
+    ],
+    "subLordHouses": [
+     1,
+     3,
+     4,
+     7,
+     10,
+     11
+    ],
+    "favourable": [
+     2,
+     6,
+     11
+    ],
+    "negating": [
+     8,
+     12
+    ],
+    "status": "mixed",
+    "summary": "Promised, but with delays or obstacles on the way.",
+    "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+    "reasons": [
+     {
+      "text": "Cusp 6 sub lord is Venus, in the star of Rahu.",
+      "textHi": "भाव 6 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+     },
+     {
+      "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+      "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+     },
+     {
+      "text": "Needed: 2, 6, 11 — found 2, 6. Against: 8, 12 — found 8, 12.",
+      "textHi": "आवश्यक: 2, 6, 11 — मिले 2, 6। विरोधी: 8, 12 — मिले 8, 12।"
+     },
+     {
+      "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+      "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 5,
+     "pages": "18–22, 127"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "delayed",
+   "summary": "Yes, but with delay or obstacles.",
+   "summaryHi": "हाँ, पर देरी या बाधाओं के साथ।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 11 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 6 sub lord is Venus, in the star of Rahu.",
+     "textHi": "भाव 6 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+     "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+    },
+    {
+     "text": "Needed: 2, 6, 11 — found 2, 6. Against: 8, 12 — found 8, 12.",
+     "textHi": "आवश्यक: 2, 6, 11 — मिले 2, 6। विरोधी: 8, 12 — मिले 8, 12।"
+    },
+    {
+     "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+     "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "property": {
+   "topic": {
+    "matter": "property",
+    "title": "Will I buy the house or land?",
+    "titleHi": "क्या घर या भूमि खरीद पाऊँगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 4,
+   "favourable": [
+    4,
+    11,
+    12
+   ],
+   "negating": [
+    3,
+    10
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     4,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 4, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 4, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "property",
+    "title": "Will I buy the house or land?",
+    "titleHi": "क्या घर या भूमि खरीद पाऊँगा?",
+    "cusp": 4,
+    "cuspSubLord": "Ve",
+    "starLord": "Ra",
+    "subLord": "Ju",
+    "starHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "ownHouses": [
+     2,
+     9
+    ],
+    "subLordHouses": [
+     1,
+     3,
+     4,
+     7,
+     10,
+     11
+    ],
+    "favourable": [
+     4,
+     11,
+     12
+    ],
+    "negating": [
+     3,
+     10
+    ],
+    "status": "mixed",
+    "summary": "Promised, but with delays or obstacles on the way.",
+    "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+    "reasons": [
+     {
+      "text": "Cusp 4 sub lord is Venus, in the star of Rahu.",
+      "textHi": "भाव 4 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+     },
+     {
+      "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+      "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+     },
+     {
+      "text": "Needed: 4, 11, 12 — found 12. Against: 3, 10 — found 3.",
+      "textHi": "आवश्यक: 4, 11, 12 — मिले 12। विरोधी: 3, 10 — मिले 3।"
+     },
+     {
+      "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+      "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+     },
+     {
+      "text": "Mars is not linked to the cusp sub lord.",
+      "textHi": "मंगल उप-स्वामी से नहीं जुड़ा है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 6,
+     "pages": "PDF 62–65, 260–261"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "delayed",
+   "summary": "Yes, but with delay or obstacles.",
+   "summaryHi": "हाँ, पर देरी या बाधाओं के साथ।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 4, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 4, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 4 sub lord is Venus, in the star of Rahu.",
+     "textHi": "भाव 4 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+     "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+    },
+    {
+     "text": "Needed: 4, 11, 12 — found 12. Against: 3, 10 — found 3.",
+     "textHi": "आवश्यक: 4, 11, 12 — मिले 12। विरोधी: 3, 10 — मिले 3।"
+    },
+    {
+     "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+     "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+    },
+    {
+     "text": "Mars is not linked to the cusp sub lord.",
+     "textHi": "मंगल उप-स्वामी से नहीं जुड़ा है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "vehicle": {
+   "topic": {
+    "matter": "vehicle",
+    "title": "Will I buy the vehicle?",
+    "titleHi": "क्या वाहन खरीद पाऊँगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 4,
+   "favourable": [
+    4,
+    11,
+    12
+   ],
+   "negating": [
+    3,
+    10
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     4,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 4, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 4, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "vehicle",
+    "title": "Will I buy the vehicle?",
+    "titleHi": "क्या वाहन खरीद पाऊँगा?",
+    "cusp": 4,
+    "cuspSubLord": "Ve",
+    "starLord": "Ra",
+    "subLord": "Ju",
+    "starHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "ownHouses": [
+     2,
+     9
+    ],
+    "subLordHouses": [
+     1,
+     3,
+     4,
+     7,
+     10,
+     11
+    ],
+    "favourable": [
+     4,
+     11,
+     12
+    ],
+    "negating": [
+     3,
+     10
+    ],
+    "status": "mixed",
+    "summary": "Promised, but with delays or obstacles on the way.",
+    "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+    "reasons": [
+     {
+      "text": "Cusp 4 sub lord is Venus, in the star of Rahu.",
+      "textHi": "भाव 4 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+     },
+     {
+      "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+      "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+     },
+     {
+      "text": "Needed: 4, 11, 12 — found 12. Against: 3, 10 — found 3.",
+      "textHi": "आवश्यक: 4, 11, 12 — मिले 12। विरोधी: 3, 10 — मिले 3।"
+     },
+     {
+      "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+      "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+     },
+     {
+      "text": "Venus is linked to the cusp sub lord.",
+      "textHi": "शुक्र उप-स्वामी से जुड़ा है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 5,
+     "pages": "22–24; Part 6 PDF 62–65, 132"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "delayed",
+   "summary": "Yes, but with delay or obstacles.",
+   "summaryHi": "हाँ, पर देरी या बाधाओं के साथ।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 4, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 4, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 4 sub lord is Venus, in the star of Rahu.",
+     "textHi": "भाव 4 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+     "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+    },
+    {
+     "text": "Needed: 4, 11, 12 — found 12. Against: 3, 10 — found 3.",
+     "textHi": "आवश्यक: 4, 11, 12 — मिले 12। विरोधी: 3, 10 — मिले 3।"
+    },
+    {
+     "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+     "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+    },
+    {
+     "text": "Venus is linked to the cusp sub lord.",
+     "textHi": "शुक्र उप-स्वामी से जुड़ा है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "education": {
+   "topic": {
+    "matter": "education",
+    "title": "Will I get the admission?",
+    "titleHi": "क्या प्रवेश मिलेगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 4,
+   "favourable": [
+    4,
+    9,
+    11
+   ],
+   "negating": [
+    3,
+    8,
+    12
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     4,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 4, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 4, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "education",
+    "title": "Will I get the admission?",
+    "titleHi": "क्या प्रवेश मिलेगा?",
+    "cusp": 4,
+    "cuspSubLord": "Ve",
+    "starLord": "Ra",
+    "subLord": "Ju",
+    "starHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "ownHouses": [
+     2,
+     9
+    ],
+    "subLordHouses": [
+     1,
+     3,
+     4,
+     7,
+     10,
+     11
+    ],
+    "favourable": [
+     4,
+     9,
+     11
+    ],
+    "negating": [
+     3,
+     8,
+     12
+    ],
+    "status": "not-promised",
+    "summary": "Not clearly promised in the birth chart; effort and timing matter more here.",
+    "summaryHi": "जन्म कुंडली में यह स्पष्ट रूप से नहीं दिखता; यहाँ प्रयास और समय अधिक महत्वपूर्ण हैं।",
+    "reasons": [
+     {
+      "text": "Cusp 4 sub lord is Venus, in the star of Rahu.",
+      "textHi": "भाव 4 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+     },
+     {
+      "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+      "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+     },
+     {
+      "text": "Needed: 4, 9, 11 — found 9. Against: 3, 8, 12 — found 3, 8, 12.",
+      "textHi": "आवश्यक: 4, 9, 11 — मिले 9। विरोधी: 3, 8, 12 — मिले 3, 8, 12।"
+     },
+     {
+      "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+      "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 5,
+     "pages": "80–89; Part 6 PDF 228–229"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "no",
+   "summary": "Not at this time — the chart does not support it.",
+   "summaryHi": "अभी नहीं — कुंडली इसका समर्थन नहीं करती।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 4, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 4, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 4 sub lord is Venus, in the star of Rahu.",
+     "textHi": "भाव 4 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+     "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+    },
+    {
+     "text": "Needed: 4, 9, 11 — found 9. Against: 3, 8, 12 — found 3, 8, 12.",
+     "textHi": "आवश्यक: 4, 9, 11 — मिले 9। विरोधी: 3, 8, 12 — मिले 3, 8, 12।"
+    },
+    {
+     "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+     "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "abroad": {
+   "topic": {
+    "matter": "abroad",
+    "title": "Will I go abroad?",
+    "titleHi": "क्या विदेश जाऊँगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 12,
+   "favourable": [
+    3,
+    9,
+    12
+   ],
+   "negating": [
+    2,
+    4,
+    11
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     3
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 3.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 3 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "abroad",
+    "title": "Will I go abroad?",
+    "titleHi": "क्या विदेश जाऊँगा?",
+    "cusp": 12,
+    "cuspSubLord": "Mo",
+    "starLord": "Ke",
+    "subLord": "Sa",
+    "starHouses": [
+     1,
+     3,
+     4,
+     10,
+     11
+    ],
+    "ownHouses": [
+     4,
+     11
+    ],
+    "subLordHouses": [
+     5,
+     6,
+     7
+    ],
+    "favourable": [
+     3,
+     9,
+     12
+    ],
+    "negating": [
+     2,
+     4,
+     11
+    ],
+    "status": "not-promised",
+    "summary": "Not clearly promised in the birth chart; effort and timing matter more here.",
+    "summaryHi": "जन्म कुंडली में यह स्पष्ट रूप से नहीं दिखता; यहाँ प्रयास और समय अधिक महत्वपूर्ण हैं।",
+    "reasons": [
+     {
+      "text": "Cusp 12 sub lord is Moon, in the star of Ketu.",
+      "textHi": "भाव 12 का उप-स्वामी चन्द्र है, केतु के नक्षत्र में।"
+     },
+     {
+      "text": "Through Ketu it signifies houses 1, 3, 4, 10, 11; by itself 4, 11.",
+      "textHi": "केतु के द्वारा यह भाव 1, 3, 4, 10, 11 दर्शाता है; स्वयं भाव 4, 11।"
+     },
+     {
+      "text": "Needed: 3, 9, 12 — found 3. Against: 2, 4, 11 — found 4, 11.",
+      "textHi": "आवश्यक: 3, 9, 12 — मिले 3। विरोधी: 2, 4, 11 — मिले 4, 11।"
+     },
+     {
+      "text": "Its own sub lord Saturn signifies 5, 6, 7.",
+      "textHi": "इसका उप-स्वामी शनि भाव 5, 6, 7 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 6,
+     "pages": "PDF 18–19, 79–80, 150"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "no",
+   "summary": "Not at this time — the chart does not support it.",
+   "summaryHi": "अभी नहीं — कुंडली इसका समर्थन नहीं करती।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 3.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 3 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 12 sub lord is Moon, in the star of Ketu.",
+     "textHi": "भाव 12 का उप-स्वामी चन्द्र है, केतु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Ketu it signifies houses 1, 3, 4, 10, 11; by itself 4, 11.",
+     "textHi": "केतु के द्वारा यह भाव 1, 3, 4, 10, 11 दर्शाता है; स्वयं भाव 4, 11।"
+    },
+    {
+     "text": "Needed: 3, 9, 12 — found 3. Against: 2, 4, 11 — found 4, 11.",
+     "textHi": "आवश्यक: 3, 9, 12 — मिले 3। विरोधी: 2, 4, 11 — मिले 4, 11।"
+    },
+    {
+     "text": "Its own sub lord Saturn signifies 5, 6, 7.",
+     "textHi": "इसका उप-स्वामी शनि भाव 5, 6, 7 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "child": {
+   "topic": {
+    "matter": "child",
+    "title": "Will we have a child?",
+    "titleHi": "क्या संतान होगी?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 5,
+   "favourable": [
+    2,
+    5,
+    11
+   ],
+   "negating": [
+    1,
+    4,
+    10
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "child",
+    "title": "Will we have a child?",
+    "titleHi": "क्या संतान होगी?",
+    "cusp": 5,
+    "cuspSubLord": "Sa",
+    "starLord": "Sa",
+    "subLord": "Ra",
+    "starHouses": [
+     5,
+     6,
+     7
+    ],
+    "ownHouses": [
+     5,
+     6,
+     7
+    ],
+    "subLordHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "favourable": [
+     2,
+     5,
+     11
+    ],
+    "negating": [
+     1,
+     4,
+     10
+    ],
+    "status": "promised",
+    "summary": "The birth chart promises this. The dasa periods show when.",
+    "summaryHi": "जन्म कुंडली इसका वादा करती है। समय दशा से तय होगा।",
+    "reasons": [
+     {
+      "text": "Cusp 5 sub lord is Saturn, in the star of Saturn.",
+      "textHi": "भाव 5 का उप-स्वामी शनि है, शनि के नक्षत्र में।"
+     },
+     {
+      "text": "Through Saturn it signifies houses 5, 6, 7; by itself 5, 6, 7.",
+      "textHi": "शनि के द्वारा यह भाव 5, 6, 7 दर्शाता है; स्वयं भाव 5, 6, 7।"
+     },
+     {
+      "text": "Needed: 2, 5, 11 — found 5. Against: 1, 4, 10 — found —.",
+      "textHi": "आवश्यक: 2, 5, 11 — मिले 5। विरोधी: 1, 4, 10 — मिले —।"
+     },
+     {
+      "text": "Its own sub lord Rahu signifies 3, 5, 6, 7, 8, 12.",
+      "textHi": "इसका उप-स्वामी राहु भाव 3, 5, 6, 7, 8, 12 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 5,
+     "pages": "130–134; Part 6 PDF 74–77"
+    }
+   },
+   "retrograde": {
+    "csl": true,
+    "star": true
+   },
+   "verdict": "no",
+   "summary": "Not at this time — the chart does not support it.",
+   "summaryHi": "अभी नहीं — कुंडली इसका समर्थन नहीं करती।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 11 दर्शाते हैं।"
+    },
+    {
+     "text": "The sub lord Saturn is in the star of a retrograde planet (Saturn): the matter falls through.",
+     "textHi": "उप-स्वामी शनि वक्री ग्रह (शनि) के नक्षत्र में है: कार्य विफल होता है।"
+    },
+    {
+     "text": "Cusp 5 sub lord is Saturn, in the star of Saturn.",
+     "textHi": "भाव 5 का उप-स्वामी शनि है, शनि के नक्षत्र में।"
+    },
+    {
+     "text": "Through Saturn it signifies houses 5, 6, 7; by itself 5, 6, 7.",
+     "textHi": "शनि के द्वारा यह भाव 5, 6, 7 दर्शाता है; स्वयं भाव 5, 6, 7।"
+    },
+    {
+     "text": "Needed: 2, 5, 11 — found 5. Against: 1, 4, 10 — found —.",
+     "textHi": "आवश्यक: 2, 5, 11 — मिले 5। विरोधी: 1, 4, 10 — मिले —।"
+    },
+    {
+     "text": "Its own sub lord Rahu signifies 3, 5, 6, 7, 8, 12.",
+     "textHi": "इसका उप-स्वामी राहु भाव 3, 5, 6, 7, 8, 12 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "lawsuit": {
+   "topic": {
+    "matter": "lawsuit",
+    "title": "Will I win the case or appeal?",
+    "titleHi": "क्या मुकदमा या अपील जीतूँगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 3,
+   "favourable": [
+    6,
+    11
+   ],
+   "negating": [
+    5,
+    12
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     1,
+     3,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 1, 3, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 1, 3, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "lawsuit",
+    "title": "Will I win the case or appeal?",
+    "titleHi": "क्या मुकदमा या अपील जीतूँगा?",
+    "cusp": 3,
+    "cuspSubLord": "Ra",
+    "starLord": "Ma",
+    "subLord": "Sa",
+    "starHouses": [
+     3,
+     8,
+     12
+    ],
+    "ownHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "subLordHouses": [
+     5,
+     6,
+     7
+    ],
+    "favourable": [
+     6,
+     11
+    ],
+    "negating": [
+     5,
+     12
+    ],
+    "status": "not-promised",
+    "summary": "Not clearly promised in the birth chart; effort and timing matter more here.",
+    "summaryHi": "जन्म कुंडली में यह स्पष्ट रूप से नहीं दिखता; यहाँ प्रयास और समय अधिक महत्वपूर्ण हैं।",
+    "reasons": [
+     {
+      "text": "Cusp 3 sub lord is Rahu, in the star of Mars.",
+      "textHi": "भाव 3 का उप-स्वामी राहु है, मंगल के नक्षत्र में।"
+     },
+     {
+      "text": "Through Mars it signifies houses 3, 8, 12; by itself 3, 5, 6, 7, 8, 12.",
+      "textHi": "मंगल के द्वारा यह भाव 3, 8, 12 दर्शाता है; स्वयं भाव 3, 5, 6, 7, 8, 12।"
+     },
+     {
+      "text": "Needed: 6, 11 — found 6. Against: 5, 12 — found 5, 12.",
+      "textHi": "आवश्यक: 6, 11 — मिले 6। विरोधी: 5, 12 — मिले 5, 12।"
+     },
+     {
+      "text": "Its own sub lord Saturn signifies 5, 6, 7.",
+      "textHi": "इसका उप-स्वामी शनि भाव 5, 6, 7 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 6,
+     "pages": "PDF 26–27, 203–206"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "no",
+   "summary": "Not at this time — the chart does not support it.",
+   "summaryHi": "अभी नहीं — कुंडली इसका समर्थन नहीं करती।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 1, 3, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 1, 3, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 3 sub lord is Rahu, in the star of Mars.",
+     "textHi": "भाव 3 का उप-स्वामी राहु है, मंगल के नक्षत्र में।"
+    },
+    {
+     "text": "Through Mars it signifies houses 3, 8, 12; by itself 3, 5, 6, 7, 8, 12.",
+     "textHi": "मंगल के द्वारा यह भाव 3, 8, 12 दर्शाता है; स्वयं भाव 3, 5, 6, 7, 8, 12।"
+    },
+    {
+     "text": "Needed: 6, 11 — found 6. Against: 5, 12 — found 5, 12.",
+     "textHi": "आवश्यक: 6, 11 — मिले 6। विरोधी: 5, 12 — मिले 5, 12।"
+    },
+    {
+     "text": "Its own sub lord Saturn signifies 5, 6, 7.",
+     "textHi": "इसका उप-स्वामी शनि भाव 5, 6, 7 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "lost-item": {
+   "topic": {
+    "matter": "lost-item",
+    "title": "Will I get the lost item back?",
+    "titleHi": "क्या खोई वस्तु वापस मिलेगी?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 11,
+   "favourable": [
+    2,
+    6,
+    11
+   ],
+   "negating": [
+    5,
+    8,
+    12
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "lost-item",
+    "title": "Will I get the lost item back?",
+    "titleHi": "क्या खोई वस्तु वापस मिलेगी?",
+    "cusp": 11,
+    "cuspSubLord": "Sa",
+    "starLord": "Sa",
+    "subLord": "Ra",
+    "starHouses": [
+     5,
+     6,
+     7
+    ],
+    "ownHouses": [
+     5,
+     6,
+     7
+    ],
+    "subLordHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "favourable": [
+     2,
+     6,
+     11
+    ],
+    "negating": [
+     5,
+     8,
+     12
+    ],
+    "status": "mixed",
+    "summary": "Promised, but with delays or obstacles on the way.",
+    "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+    "reasons": [
+     {
+      "text": "Cusp 11 sub lord is Saturn, in the star of Saturn.",
+      "textHi": "भाव 11 का उप-स्वामी शनि है, शनि के नक्षत्र में।"
+     },
+     {
+      "text": "Through Saturn it signifies houses 5, 6, 7; by itself 5, 6, 7.",
+      "textHi": "शनि के द्वारा यह भाव 5, 6, 7 दर्शाता है; स्वयं भाव 5, 6, 7।"
+     },
+     {
+      "text": "Needed: 2, 6, 11 — found 6. Against: 5, 8, 12 — found 5.",
+      "textHi": "आवश्यक: 2, 6, 11 — मिले 6। विरोधी: 5, 8, 12 — मिले 5।"
+     },
+     {
+      "text": "Its own sub lord Rahu signifies 3, 5, 6, 7, 8, 12.",
+      "textHi": "इसका उप-स्वामी राहु भाव 3, 5, 6, 7, 8, 12 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 6,
+     "pages": "PDF 163–165"
+    }
+   },
+   "retrograde": {
+    "csl": true,
+    "star": true
+   },
+   "verdict": "no",
+   "summary": "Not at this time — the chart does not support it.",
+   "summaryHi": "अभी नहीं — कुंडली इसका समर्थन नहीं करती।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 11 दर्शाते हैं।"
+    },
+    {
+     "text": "The sub lord Saturn is in the star of a retrograde planet (Saturn): the matter falls through.",
+     "textHi": "उप-स्वामी शनि वक्री ग्रह (शनि) के नक्षत्र में है: कार्य विफल होता है।"
+    },
+    {
+     "text": "Cusp 11 sub lord is Saturn, in the star of Saturn.",
+     "textHi": "भाव 11 का उप-स्वामी शनि है, शनि के नक्षत्र में।"
+    },
+    {
+     "text": "Through Saturn it signifies houses 5, 6, 7; by itself 5, 6, 7.",
+     "textHi": "शनि के द्वारा यह भाव 5, 6, 7 दर्शाता है; स्वयं भाव 5, 6, 7।"
+    },
+    {
+     "text": "Needed: 2, 6, 11 — found 6. Against: 5, 8, 12 — found 5.",
+     "textHi": "आवश्यक: 2, 6, 11 — मिले 6। विरोधी: 5, 8, 12 — मिले 5।"
+    },
+    {
+     "text": "Its own sub lord Rahu signifies 3, 5, 6, 7, 8, 12.",
+     "textHi": "इसका उप-स्वामी राहु भाव 3, 5, 6, 7, 8, 12 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  },
+  "return": {
+   "topic": {
+    "matter": "return",
+    "title": "Will the person come back?",
+    "titleHi": "क्या व्यक्ति लौटेगा?"
+   },
+   "relation": {
+    "key": "self",
+    "title": "Myself",
+    "titleHi": "स्वयं",
+    "house": 1
+   },
+   "cusp": 4,
+   "favourable": [
+    2,
+    4,
+    8,
+    11
+   ],
+   "negating": [
+    3,
+    9,
+    12
+   ],
+   "radical": {
+    "ok": true,
+    "lords": [
+     "Mo",
+     "Ke"
+    ],
+    "houses": [
+     4,
+     11
+    ],
+    "text": "The Moon reflects the question: Moon and Ketu signify houses 4, 11.",
+    "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 4, 11 दर्शाते हैं।"
+   },
+   "promise": {
+    "matter": "return",
+    "title": "Will the person come back?",
+    "titleHi": "क्या व्यक्ति लौटेगा?",
+    "cusp": 4,
+    "cuspSubLord": "Ve",
+    "starLord": "Ra",
+    "subLord": "Ju",
+    "starHouses": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ],
+    "ownHouses": [
+     2,
+     9
+    ],
+    "subLordHouses": [
+     1,
+     3,
+     4,
+     7,
+     10,
+     11
+    ],
+    "favourable": [
+     2,
+     4,
+     8,
+     11
+    ],
+    "negating": [
+     3,
+     9,
+     12
+    ],
+    "status": "mixed",
+    "summary": "Promised, but with delays or obstacles on the way.",
+    "summaryHi": "योग है, पर देरी या बाधाओं के साथ।",
+    "reasons": [
+     {
+      "text": "Cusp 4 sub lord is Venus, in the star of Rahu.",
+      "textHi": "भाव 4 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+     },
+     {
+      "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+      "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+     },
+     {
+      "text": "Needed: 2, 4, 8, 11 — found 2, 8. Against: 3, 9, 12 — found 3, 9, 12.",
+      "textHi": "आवश्यक: 2, 4, 8, 11 — मिले 2, 8। विरोधी: 3, 9, 12 — मिले 3, 9, 12।"
+     },
+     {
+      "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+      "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+     }
+    ],
+    "hints": [],
+    "source": {
+     "book": "Astro Secrets & KP",
+     "part": 6,
+     "pages": "PDF 87, 197, 201"
+    }
+   },
+   "retrograde": {
+    "csl": false,
+    "star": false
+   },
+   "verdict": "delayed",
+   "summary": "Yes, but with delay or obstacles.",
+   "summaryHi": "हाँ, पर देरी या बाधाओं के साथ।",
+   "reasons": [
+    {
+     "text": "The Moon reflects the question: Moon and Ketu signify houses 4, 11.",
+     "textHi": "चंद्र प्रश्न को दर्शाता है: चन्द्र और केतु भाव 4, 11 दर्शाते हैं।"
+    },
+    {
+     "text": "Cusp 4 sub lord is Venus, in the star of Rahu.",
+     "textHi": "भाव 4 का उप-स्वामी शुक्र है, राहु के नक्षत्र में।"
+    },
+    {
+     "text": "Through Rahu it signifies houses 3, 5, 6, 7, 8, 12; by itself 2, 9.",
+     "textHi": "राहु के द्वारा यह भाव 3, 5, 6, 7, 8, 12 दर्शाता है; स्वयं भाव 2, 9।"
+    },
+    {
+     "text": "Needed: 2, 4, 8, 11 — found 2, 8. Against: 3, 9, 12 — found 3, 9, 12.",
+     "textHi": "आवश्यक: 2, 4, 8, 11 — मिले 2, 8। विरोधी: 3, 9, 12 — मिले 3, 9, 12।"
+    },
+    {
+     "text": "Its own sub lord Jupiter signifies 1, 3, 4, 7, 10, 11.",
+     "textHi": "इसका उप-स्वामी गुरु भाव 1, 3, 4, 7, 10, 11 दर्शाता है।"
+    },
+    {
+     "text": "Fruitful significators (also Ruling Planets): Moon, Venus, Ketu, Jupiter.",
+     "textHi": "फलदायी कारक (शासक ग्रह भी): चन्द्र, शुक्र, केतु, गुरु।"
+    }
+   ],
+   "fruitful": [
+    "Mo",
+    "Ve",
+    "Ke",
+    "Ju"
+   ]
+  }
+ }
+}
