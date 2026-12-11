@@ -5,6 +5,8 @@ const KEYS = {
   onboarded: 'vj.onboarded',
   /** Prefix for one-time notices, e.g. vj.notice.prashnaIntro. */
   notice: 'vj.notice.',
+  /** Prefix for the Lal Kitab remedy being tracked, per birth profile. */
+  lkRemedy: 'vj.lkRemedy.',
 } as const;
 
 export interface StoredSession {
@@ -35,4 +37,17 @@ export const storage = {
     return (await AsyncStorage.getItem(KEYS.notice + id)) === '1';
   },
   setNoticeSeen: (id: string) => AsyncStorage.setItem(KEYS.notice + id, '1'),
+
+  async getLkRemedy<T>(profileId: string): Promise<T | null> {
+    const raw = await AsyncStorage.getItem(KEYS.lkRemedy + profileId);
+    try {
+      return raw ? (JSON.parse(raw) as T) : null;
+    } catch {
+      return null;
+    }
+  },
+  setLkRemedy: (profileId: string, value: unknown | null) =>
+    value === null
+      ? AsyncStorage.removeItem(KEYS.lkRemedy + profileId)
+      : AsyncStorage.setItem(KEYS.lkRemedy + profileId, JSON.stringify(value)),
 };

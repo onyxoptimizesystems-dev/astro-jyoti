@@ -42,6 +42,7 @@ import {
   KpReportView,
   LalKitabView,
   LkReadingView,
+  LkRemediesView,
   KundaliYogasPanel,
   PlanetRow,
   ProfileActions,
@@ -51,6 +52,8 @@ import {
 import { useKpReport } from '@/hooks/useKpReport';
 import { useLalKitab } from '@/hooks/useLalKitab';
 import { useLalKitabPredictions } from '@/hooks/useLalKitabPredictions';
+import { useLalKitabRemedies } from '@/hooks/useLalKitabRemedies';
+import { useLkRemedyTracker } from '@/hooks/useLkRemedyTracker';
 import { useOpenKundaliPdf } from '@/hooks/useOpenKundaliPdf';
 import { useProfileActions } from '@/hooks/useProfileActions';
 import { ROUTES } from '@/navigation/routes';
@@ -80,7 +83,12 @@ import {
   systemOptions,
 } from '@/utils/kundaliMenu';
 import { KpSection, kpSectionOptions } from '@/utils/kpSections';
-import { isLkReadingSection, LkSection, lkSectionOptions } from '@/utils/lalKitab';
+import {
+  isLkReadingSection,
+  isLkRemedySection,
+  LkSection,
+  lkSectionOptions,
+} from '@/utils/lalKitab';
 import { KUNDALI_LANGS } from '@/utils/kundaliYogas';
 import { DISCLAIMER } from '@/utils/modules';
 import { colors, moduleColors, spacing } from '@/utils/theme';
@@ -130,6 +138,11 @@ export function KundaliScreen({
     route.params.profileId,
     system === 'lalKitab' && isLkReadingSection(lkSection),
   );
+  const lalKitabRemedies = useLalKitabRemedies(
+    route.params.profileId,
+    system === 'lalKitab' && isLkRemedySection(lkSection),
+  );
+  const lkTracker = useLkRemedyTracker(route.params.profileId);
   const openLalKitab = (section: LkSection) => {
     setSystem('lalKitab');
     setLkSection(section);
@@ -284,6 +297,13 @@ export function KundaliScreen({
                     query={lalKitabReading}
                     section={lkSection}
                     lang={language}
+                  />
+                ) : isLkRemedySection(lkSection) ? (
+                  <LkRemediesView
+                    query={lalKitabRemedies}
+                    section={lkSection}
+                    lang={language}
+                    tracker={lkTracker}
                   />
                 ) : (
                   <LalKitabView

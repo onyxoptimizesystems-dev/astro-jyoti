@@ -170,6 +170,18 @@ export const KUNDALI_MENU: KundaliMenuSection[] = [
         action: { kind: 'lalKitab', section: 'reading' },
       },
       {
+        id: 'lalKitabRemedies',
+        label: 'Lal Kitab remedies',
+        labelHi: 'लाल किताब उपाय',
+        action: { kind: 'lalKitab', section: 'remedies' },
+      },
+      {
+        id: 'lalKitabRin',
+        label: 'Lal Kitab family debts',
+        labelHi: 'लाल किताब पितृ ऋण',
+        action: { kind: 'lalKitab', section: 'rinPitri' },
+      },
+      {
         id: 'lalKitabPlanets',
         label: 'Lal Kitab planets',
         labelHi: 'लाल किताब ग्रह',

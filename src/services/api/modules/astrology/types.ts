@@ -1322,3 +1322,53 @@ export interface LkPredictions {
   drishti: LkNote[];
   notes: LkNote[];
 }
+
+/** P3: one Lal Kitab remedy suggested for the chart. */
+export interface LkRemedyPick {
+  /** Catalogue code, e.g. "cell-Sa-7", "pair-Ju-Ra", "quick-Sa". */
+  code: string;
+  planets: GrahaCode[];
+  house: number | null;
+  step:
+    | 'wake'
+    | 'enemy'
+    | 'sinful'
+    | 'troubled'
+    | 'mercury'
+    | 'combo'
+    | 'quick';
+  title: LkText;
+  steps: { en: string[]; hi: string[] };
+  reason: LkText;
+  /** Days to keep it up (40–43); 1 for quick remedies. */
+  days: number;
+  source: string;
+}
+
+/** P3: an ancestral debt found in the chart, with its whole-family remedy. */
+export interface LkRinRemedy {
+  planet: GrahaCode;
+  house: number;
+  by: GrahaCode[];
+  debt: LkText;
+  steps: { en: string[]; hi: string[] };
+  source: string;
+}
+
+export interface LkRemedies {
+  profileId: string;
+  name: string;
+  rules: LkNote[];
+  /** At most 3, in order. Start with the first. */
+  active: LkRemedyPick[];
+  more: LkRemedyPick[];
+  combos: LkRemedyPick[];
+  quick: LkRemedyPick[];
+  donts: LkNote[];
+  rinPitri: LkRinRemedy[];
+  marriage: LkNote[];
+  forEveryone: { en: string[]; hi: string[] };
+  /** Lines for this chart held back until the owner decides. */
+  heldForReview: number;
+  notes: LkNote[];
+}

@@ -12,6 +12,7 @@ import type {
   KpTimeline,
   LkChart,
   LkPredictions,
+  LkRemedies,
   Varshphal,
   ChatTurn,
   Milan,
@@ -29,6 +30,7 @@ import sampleKpRectifyJson from '@/data/astrology/sample-kp-rectify.json';
 import sampleKpHoraryJson from '@/data/astrology/sample-kp-horary.json';
 import sampleLalKitabJson from '@/data/astrology/sample-lal-kitab.json';
 import sampleLalKitabPredictionsJson from '@/data/astrology/sample-lal-kitab-predictions.json';
+import sampleLalKitabRemediesJson from '@/data/astrology/sample-lal-kitab-remedies.json';
 import sampleVarshphalJson from '@/data/astrology/sample-varshphal.json';
 import samplePanchangJson from '@/data/astrology/sample-panchang.json';
 import sampleMilanJson from '@/data/astrology/sample-milan.json';
@@ -45,6 +47,7 @@ const sampleTransit = sampleTransitJson as unknown as Transit;
 const sampleKp = sampleKpJson as unknown as KpChart;
 const sampleLalKitab = sampleLalKitabJson as unknown as LkChart;
 const sampleLalKitabPredictions = sampleLalKitabPredictionsJson as unknown as LkPredictions;
+const sampleLalKitabRemedies = sampleLalKitabRemediesJson as unknown as LkRemedies;
 const sampleKpPromises = sampleKpPromisesJson as unknown as KpPromises;
 const sampleKpTimelines = sampleKpTimelinesJson as unknown as Record<
   string,
@@ -236,6 +239,12 @@ export const astrologyRoutes = [
     if (!p)
       throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
     return { ...sampleLalKitabPredictions, profileId: p.id, name: p.name };
+  }),
+  route('GET', '/astrology/profiles/:id/lal-kitab/remedies', ({ params }) => {
+    const p = profiles.find(x => x.id === params.id);
+    if (!p)
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    return { ...sampleLalKitabRemedies, profileId: p.id, name: p.name };
   }),
   route('GET', '/astrology/profiles/:id/kp/promises', ({ params }) => {
     const p = profiles.find(x => x.id === params.id);

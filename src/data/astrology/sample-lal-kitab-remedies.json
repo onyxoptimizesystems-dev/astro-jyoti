@@ -1,0 +1,329 @@
+{
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "rules": [
+    {
+      "code": "rule-one",
+      "en": "Do one remedy at a time, for 40–43 days in a row, between sunrise and sunset. Pause, then start the next.",
+      "hi": "एक बार में एक उपाय, लगातार 40–43 दिन, सूर्योदय से सूर्यास्त के बीच। फिर रुककर अगला शुरू करें।",
+      "source": "AS p43–44"
+    },
+    {
+      "code": "rule-break",
+      "en": "Do not break it. Missing a day near the end (day 39 or 40) means starting again. If you must stop, keep milk-washed rice with you.",
+      "hi": "बीच में न तोड़ें। आख़िर के पास (39वाँ-40वाँ दिन) छूटे तो फिर से शुरू करें। रुकना पड़े तो दूध में धुले चावल पास रखें।",
+      "source": "AS p44"
+    },
+    {
+      "code": "rule-who",
+      "en": "You, or any blood relative on your behalf, can do it. Family debt remedies need the whole family, on one day, in equal shares.",
+      "hi": "आप या आपकी ओर से कोई भी खून का रिश्तेदार कर सकता है। पितृ ऋण के उपाय पूरा परिवार, एक दिन, बराबर हिस्से से करे।",
+      "source": "AS p35, p44"
+    },
+    {
+      "code": "rule-fixed",
+      "en": "Fixed results (grahphal) are not changed by remedies; only remediable planets are listed here.",
+      "hi": "पक्का फल (ग्रहफल) उपाय से नहीं बदलता; यहाँ सिर्फ़ उपाय से बदलने वाले ग्रह हैं।",
+      "source": "AS p10"
+    },
+    {
+      "code": "rule-care",
+      "en": "Remedies are traditional practice, not medical, legal or financial advice. Keep animals’ welfare first.",
+      "hi": "उपाय पारंपरिक हैं — इलाज, क़ानूनी या आर्थिक सलाह नहीं। जानवरों की भलाई सबसे पहले।",
+      "source": ""
+    }
+  ],
+  "active": [
+    {
+      "code": "cell-Ju-3",
+      "planets": [
+        "Ju"
+      ],
+      "house": 3,
+      "step": "enemy",
+      "title": {
+        "en": "Jupiter in house 3",
+        "hi": "बृहस्पति खाना 3 में"
+      },
+      "steps": {
+        "en": [
+          "Durga worship, feeding girls, touching their feet",
+          "Avoid flatterers"
+        ],
+        "hi": [
+          "दुर्गा पूजा, कन्याओं को मिठाई-फल, पाँव छूना",
+          "चापलूसों से दूर"
+        ]
+      },
+      "reason": {
+        "en": "Jupiter in house 3 is mixed, and remedies can change it. Enemy Venus sits in Jupiter’s own fixed house.",
+        "hi": "खाना 3 में बृहस्पति मिला-जुला है, और उपाय से बदल सकता है। शत्रु शुक्र बृहस्पति के पक्के घर में बैठा है।"
+      },
+      "days": 43,
+      "source": "LKE p26–29; AS p74–99"
+    },
+    {
+      "code": "cell-Ma-11",
+      "planets": [
+        "Ma"
+      ],
+      "house": 11,
+      "step": "enemy",
+      "title": {
+        "en": "Mars in house 11",
+        "hi": "मंगल खाना 11 में"
+      },
+      "steps": {
+        "en": [
+          "Never sell ancestral property",
+          "Sindoor or honey in an earthen pot",
+          "Keep 3 dogs"
+        ],
+        "hi": [
+          "पुश्तैनी जायदाद न बेचें",
+          "मिट्टी के बर्तन में सिंदूर या शहद",
+          "3 कुत्ते"
+        ]
+      },
+      "reason": {
+        "en": "Mars in house 11 is mixed, and remedies can change it. Enemy Rahu sits in Mars’s own fixed house. It is also formed by Sun, Mercury together; their remedy helps too.",
+        "hi": "खाना 11 में मंगल मिला-जुला है, और उपाय से बदल सकता है। शत्रु राहु मंगल के पक्के घर में बैठा है। यह सूर्य, बुध के मेल से भी बनता है; उनका उपाय भी मदद करता है।"
+      },
+      "days": 43,
+      "source": "LKE p17–21; AS p161–178"
+    }
+  ],
+  "more": [],
+  "combos": [
+    {
+      "code": "pair-Ju-Ra",
+      "planets": [
+        "Ju",
+        "Ra"
+      ],
+      "house": 3,
+      "step": "combo",
+      "title": {
+        "en": "Jupiter + Rahu",
+        "hi": "बृहस्पति + राहु"
+      },
+      "steps": {
+        "en": [
+          "Ketu remedy",
+          "Gold",
+          "Moon remedy",
+          "A black-and-white stone ring washed in water a cow drank from",
+          "Barley in milk floated for 43 days",
+          "Don't live as a ghar-jamai"
+        ],
+        "hi": [
+          "केतु का उपाय",
+          "सोना",
+          "चंद्र का उपाय",
+          "गाय के जूठे पानी से धुली काली-सफ़ेद पत्थर की अँगूठी",
+          "43 दिन दूध में जौ बहाना",
+          "घर-जमाई न बनें"
+        ]
+      },
+      "reason": {
+        "en": "Jupiter, Rahu share house 3.",
+        "hi": "बृहस्पति, राहु एक साथ खाना 3 में।"
+      },
+      "days": 43,
+      "source": "AS p257–324"
+    }
+  ],
+  "quick": [
+    {
+      "code": "quick-Ju",
+      "planets": [
+        "Ju"
+      ],
+      "house": 3,
+      "step": "quick",
+      "title": {
+        "en": "Jupiter — quick help",
+        "hi": "बृहस्पति — तुरंत मदद"
+      },
+      "steps": {
+        "en": [
+          "Saffron or yellow tilak",
+          "Clean the nose before work",
+          "Saffron on the navel or tongue"
+        ],
+        "hi": [
+          "केसर/पीला तिलक",
+          "काम से पहले नाक साफ़",
+          "नाभि या जीभ पर केसर"
+        ]
+      },
+      "reason": {
+        "en": "Use when you notice: crown hair falls, gold lost, studies stop.",
+        "hi": "जब दिखे: सिर के बाल उड़ना, सोना खोना, पढ़ाई रुकना।"
+      },
+      "days": 1,
+      "source": "AS p55; AS p44"
+    },
+    {
+      "code": "quick-Ma-good",
+      "planets": [
+        "Ma"
+      ],
+      "house": 11,
+      "step": "quick",
+      "title": {
+        "en": "Mars — quick help",
+        "hi": "मंगल — तुरंत मदद"
+      },
+      "steps": {
+        "en": [
+          "Sweet food donated, or batashas floated"
+        ],
+        "hi": [
+          "मीठा भोजन दान या बताशे बहाना"
+        ]
+      },
+      "reason": {
+        "en": "Effect in hours.",
+        "hi": "असर घंटों में।"
+      },
+      "days": 1,
+      "source": "AS p44"
+    }
+  ],
+  "donts": [
+    {
+      "code": "dont-give-Su",
+      "en": "Sun is exalted: never donate its things (wheat, jaggery, copper).",
+      "hi": "सूर्य उच्च है: इसकी चीज़ें (गेहूँ, गुड़, ताँबा) कभी दान न करें।",
+      "source": "AS p401"
+    },
+    {
+      "code": "dont-give-Sa",
+      "en": "Saturn is exalted: never donate its things (iron, oil, almonds, black things).",
+      "hi": "शनि उच्च है: इसकी चीज़ें (लोहा, तेल, बादाम, काली चीज़ें) कभी दान न करें।",
+      "source": "AS p401"
+    },
+    {
+      "code": "dont-give-Ra",
+      "en": "Rahu is exalted: never donate its things (barley, coal, coconut, blue things).",
+      "hi": "राहु उच्च है: इसकी चीज़ें (जौ, कोयला, नारियल, नीली चीज़ें) कभी दान न करें।",
+      "source": "AS p401"
+    },
+    {
+      "code": "dont-give-Ke",
+      "en": "Ketu is exalted: never donate its things (dog, black-and-white blanket, radish).",
+      "hi": "केतु उच्च है: इसकी चीज़ें (कुत्ता, काला-सफ़ेद कंबल, मूली) कभी दान न करें।",
+      "source": "AS p401"
+    },
+    {
+      "code": "dont-tithi",
+      "en": "Do not start new work on tithis 4, 9 and 14.",
+      "hi": "तिथि 4, 9 और 14 को नया काम शुरू न करें।",
+      "source": "AS p387"
+    },
+    {
+      "code": "dont-brother",
+      "en": "A younger brother should not adopt the elder brother's children or pay for his daughter's wedding.",
+      "hi": "छोटा भाई बड़े भाई के बच्चे गोद न ले, न उसकी बेटी की शादी का खर्च उठाए।",
+      "source": "LKE p49"
+    }
+  ],
+  "rinPitri": [
+    {
+      "planet": "Ju",
+      "house": 2,
+      "by": [
+        "Ve"
+      ],
+      "debt": {
+        "en": "Ancestral debt (pitri rin)",
+        "hi": "पितृ ऋण"
+      },
+      "steps": {
+        "en": [
+          "One coin from each member to a temple on one day",
+          "Or care for a temple or peepal within 16 steps of the door"
+        ],
+        "hi": [
+          "हर सदस्य से एक सिक्का, एक ही दिन मंदिर में",
+          "या घर के दरवाज़े से 16 कदम के भीतर पीपल/मंदिर की सेवा"
+        ]
+      },
+      "source": "AS p33–35; AS p35–38"
+    },
+    {
+      "planet": "Ma",
+      "house": 1,
+      "by": [
+        "Me"
+      ],
+      "debt": {
+        "en": "Relatives' debt",
+        "hi": "रिश्तेदारी ऋण"
+      },
+      "steps": {
+        "en": [
+          "A coin from each to a Saturn-trade shop at the village edge (e.g. a hakim). It gives part of its goods free"
+        ],
+        "hi": [
+          "हर सदस्य से सिक्का लेकर गाँव के बाहर शनि-धंधे वाली दुकान (हकीम) को देना",
+          "वह अपना सामान मुफ़्त बाँटे"
+        ]
+      },
+      "source": "AS p33–35; AS p35–38"
+    },
+    {
+      "planet": "Sa",
+      "house": 11,
+      "by": [
+        "Ma"
+      ],
+      "debt": {
+        "en": "Debt of cruelty",
+        "hi": "निर्दयता ऋण"
+      },
+      "steps": {
+        "en": [
+          "Feed fish at 100 places, or 100 labourers, on one day"
+        ],
+        "hi": [
+          "एक दिन 100 जगह मछलियों को या 100 मज़दूरों को भोजन"
+        ]
+      },
+      "source": "AS p33–35; AS p35–38"
+    }
+  ],
+  "marriage": [
+    {
+      "code": "marriage-silver",
+      "en": "If this is a bride's chart, her parents give pure silver at the wedding.",
+      "hi": "अगर यह वधू का टेवा है, तो माता-पिता विवाह पर शुद्ध चाँदी दें।",
+      "source": "AS p45"
+    }
+  ],
+  "forEveryone": {
+    "en": [
+      "Gau-graas: Set aside three portions of each meal, for a cow, a crow and a dog",
+      "Tandoor-baked sweet rotis to animals or dogs once a month (Mars). Make a few more than the household headcount",
+      "Eat where the food is cooked, in or next to the kitchen (Rahu)",
+      "Keep water in a vessel under the bed at night. In the morning pour it on a plant or somewhere it won't be disrespected",
+      "Live in a joint family, or sleep on the father's bedsheet. Seek elders' blessings and touch their feet",
+      "Ganesh worship for children",
+      "Repeated illness at home — A ripe yellow pumpkin to a religious place every 3–6 months"
+    ],
+    "hi": [
+      "गौ-ग्रास: अपने भोजन में से तीन हिस्से — गाय, कौआ, कुत्ता",
+      "हर महीने तंदूर की मीठी रोटियाँ जानवरों/कुत्तों को — घर के सदस्यों से कुछ ज़्यादा गिनती में",
+      "जहाँ खाना बने, वहीं बैठकर खाएँ — रसोई में (राहु)",
+      "रात को चारपाई के नीचे बर्तन में पानी",
+      "सुबह किसी पौधे में या ऐसी जगह डालें जहाँ अनादर न हो",
+      "संयुक्त परिवार, या पिता की चादर पर सोना",
+      "बड़ों के पाँव छूकर आशीर्वाद",
+      "संतान के लिए गणेश पूजा",
+      "घर में बार-बार बीमारी: पका पीला खोखला कद्दू हर 3–6 महीने धर्मस्थान में"
+    ]
+  },
+  "heldForReview": 0,
+  "notes": []
+}

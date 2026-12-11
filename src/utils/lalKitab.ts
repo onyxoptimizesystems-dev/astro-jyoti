@@ -17,6 +17,8 @@ export type LkSection =
   | 'reading'
   | 'planetReadings'
   | 'houseReadings'
+  | 'remedies'
+  | 'rinPitri'
   | 'planets'
   | 'houses'
   | 'drishti'
@@ -27,6 +29,8 @@ export const LK_SECTIONS: { value: LkSection; label: string; labelHi: string }[]
   { value: 'reading', label: 'Reading', labelHi: 'फलादेश' },
   { value: 'planetReadings', label: 'Planet readings', labelHi: 'ग्रह फल' },
   { value: 'houseReadings', label: 'House readings', labelHi: 'खाना फल' },
+  { value: 'remedies', label: 'Remedies', labelHi: 'उपाय' },
+  { value: 'rinPitri', label: 'Family debts', labelHi: 'पितृ ऋण' },
   { value: 'planets', label: 'Planets', labelHi: 'ग्रह' },
   { value: 'houses', label: 'Houses', labelHi: 'खाने' },
   { value: 'drishti', label: 'Aspects', labelHi: 'दृष्टि' },
@@ -181,3 +185,10 @@ export const lkText = (t: LkText, lang: KundaliLang) => bi(lang, t.en, t.hi);
 /** Title line of a house reading: house number and who sits there. */
 export const khanaTitle = (house: number, planets: GrahaCode[], lang: KundaliLang) =>
   `${housesLabel(house, lang)} · ${planets.length ? planetList(planets, lang) : bi(lang, 'empty', 'खाली')}`;
+
+const REMEDY_SECTIONS: LkSection[] = ['remedies', 'rinPitri'];
+export const isLkRemedySection = (s: LkSection) => REMEDY_SECTIONS.includes(s);
+
+/** The steps of a remedy in the chosen language. */
+export const lkSteps = (steps: { en: string[]; hi: string[] }, lang: KundaliLang) =>
+  lang === 'hi' ? steps.hi : steps.en;

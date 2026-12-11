@@ -90,6 +90,24 @@ describe('kundaliMenu', () => {
         tab: 'chart',
         chartKey: 'lagna',
         kpSection: 'chart',
+        lkSection: 'remedies',
+      }),
+    ).toBe('lalKitabRemedies');
+    expect(
+      activeMenuId({
+        system: 'lalKitab',
+        tab: 'chart',
+        chartKey: 'lagna',
+        kpSection: 'chart',
+        lkSection: 'rinPitri',
+      }),
+    ).toBe('lalKitabRin');
+    expect(
+      activeMenuId({
+        system: 'lalKitab',
+        tab: 'chart',
+        chartKey: 'lagna',
+        kpSection: 'chart',
         lkSection: 'houses',
       }),
     ).toBe('lalKitab');

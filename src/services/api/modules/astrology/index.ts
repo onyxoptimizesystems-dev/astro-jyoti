@@ -11,6 +11,7 @@ export { useGetDailyPanchangQuery } from './getDailyPanchang';
 export { useGetKpChartQuery } from './getKpChart';
 export { useGetLalKitabQuery } from './getLalKitab';
 export { useGetLalKitabPredictionsQuery } from './getLalKitabPredictions';
+export { useGetLalKitabRemediesQuery } from './getLalKitabRemedies';
 export { useGetKpPromisesQuery } from './getKpPromises';
 export { useGetKpTimelineQuery } from './getKpTimeline';
 export { useGetKpRulingPlanetsQuery } from './getKpRulingPlanets';
