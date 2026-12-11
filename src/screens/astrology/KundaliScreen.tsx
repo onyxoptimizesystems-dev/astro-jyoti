@@ -40,6 +40,8 @@ import {
   KundaliChart,
   KundaliDrawer,
   KpReportView,
+  LalKitabView,
+  LkReadingView,
   KundaliYogasPanel,
   PlanetRow,
   ProfileActions,
@@ -47,6 +49,8 @@ import {
   TransitPanel,
 } from '@/components/astrology';
 import { useKpReport } from '@/hooks/useKpReport';
+import { useLalKitab } from '@/hooks/useLalKitab';
+import { useLalKitabPredictions } from '@/hooks/useLalKitabPredictions';
 import { useOpenKundaliPdf } from '@/hooks/useOpenKundaliPdf';
 import { useProfileActions } from '@/hooks/useProfileActions';
 import { ROUTES } from '@/navigation/routes';
@@ -76,6 +80,7 @@ import {
   systemOptions,
 } from '@/utils/kundaliMenu';
 import { KpSection, kpSectionOptions } from '@/utils/kpSections';
+import { isLkReadingSection, LkSection, lkSectionOptions } from '@/utils/lalKitab';
 import { KUNDALI_LANGS } from '@/utils/kundaliYogas';
 import { DISCLAIMER } from '@/utils/modules';
 import { colors, moduleColors, spacing } from '@/utils/theme';
@@ -116,6 +121,19 @@ export function KundaliScreen({
     setSystem('kp');
     setKpSection(section);
   };
+  const [lkSection, setLkSection] = useState<LkSection>('chart');
+  const lalKitab = useLalKitab(
+    route.params.profileId,
+    system === 'lalKitab',
+  );
+  const lalKitabReading = useLalKitabPredictions(
+    route.params.profileId,
+    system === 'lalKitab' && isLkReadingSection(lkSection),
+  );
+  const openLalKitab = (section: LkSection) => {
+    setSystem('lalKitab');
+    setLkSection(section);
+  };
   const openChat = () =>
     navigation.navigate(ROUTES.ASTRO_CHAT, {
       profileId: route.params.profileId,
@@ -131,6 +149,8 @@ export function KundaliScreen({
         return;
       case 'kp':
         return openKp(action.section);
+      case 'lalKitab':
+        return openLalKitab(action.section);
       case 'kpRectify':
         return navigation.navigate(ROUTES.KP_RECTIFY, { profileId });
       case 'kpHorary':
@@ -241,6 +261,37 @@ export function KundaliScreen({
                   }
                   onHorary={() => navigation.navigate(ROUTES.KP_HORARY)}
                 />
+              </FadeInView>
+            )}
+
+            {system === 'lalKitab' && (
+              <FadeInView style={styles.gap}>
+                <ChipGroup
+                  options={lkSectionOptions(language)}
+                  value={lkSection}
+                  onChange={setLkSection}
+                  color={C.main}
+                  scroll
+                />
+                <SegmentedControl
+                  segments={KUNDALI_LANGS}
+                  value={language}
+                  onChange={l => dispatch(setLanguage(l))}
+                  color={C.main}
+                />
+                {isLkReadingSection(lkSection) ? (
+                  <LkReadingView
+                    query={lalKitabReading}
+                    section={lkSection}
+                    lang={language}
+                  />
+                ) : (
+                  <LalKitabView
+                    query={lalKitab}
+                    section={lkSection}
+                    lang={language}
+                  />
+                )}
               </FadeInView>
             )}
 
@@ -443,7 +494,7 @@ export function KundaliScreen({
           place={actions.profile && placeLine(actions.profile)}
           lang={language}
           onLangChange={l => dispatch(setLanguage(l))}
-          activeId={activeMenuId({ system, tab, chartKey, kpSection })}
+          activeId={activeMenuId({ system, tab, chartKey, kpSection, lkSection })}
           onSelect={runMenu}
         />
       )}

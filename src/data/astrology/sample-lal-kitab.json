@@ -1,0 +1,1374 @@
+{
+ "profileId": "bp_self",
+ "name": "Aarav Sharma",
+ "houses": [
+  {
+   "house": 1,
+   "planets": [
+    "Su",
+    "Me"
+   ],
+   "karak": [
+    "Su"
+   ],
+   "waker": "Ma",
+   "sleeping": false,
+   "aspectedBy": []
+  },
+  {
+   "house": 2,
+   "planets": [
+    "Ve"
+   ],
+   "karak": [
+    "Ju"
+   ],
+   "waker": "Mo",
+   "sleeping": false,
+   "aspectedBy": []
+  },
+  {
+   "house": 3,
+   "planets": [
+    "Ju",
+    "Ra"
+   ],
+   "karak": [
+    "Ma"
+   ],
+   "waker": "Me",
+   "sleeping": false,
+   "aspectedBy": []
+  },
+  {
+   "house": 4,
+   "planets": [],
+   "karak": [
+    "Mo"
+   ],
+   "waker": "Mo",
+   "sleeping": true,
+   "aspectedBy": []
+  },
+  {
+   "house": 5,
+   "planets": [
+    "Mo"
+   ],
+   "karak": [
+    "Ju"
+   ],
+   "waker": "Su",
+   "sleeping": false,
+   "aspectedBy": []
+  },
+  {
+   "house": 6,
+   "planets": [],
+   "karak": [
+    "Ke"
+   ],
+   "waker": "Ra",
+   "sleeping": false,
+   "aspectedBy": [
+    {
+     "planet": "Ve",
+     "from": 2,
+     "pct": 25
+    }
+   ]
+  },
+  {
+   "house": 7,
+   "planets": [
+    "Sa"
+   ],
+   "karak": [
+    "Ve",
+    "Me"
+   ],
+   "waker": "Ve",
+   "sleeping": false,
+   "aspectedBy": [
+    {
+     "planet": "Su",
+     "from": 1,
+     "pct": 100
+    },
+    {
+     "planet": "Me",
+     "from": 1,
+     "pct": 100
+    }
+   ]
+  },
+  {
+   "house": 8,
+   "planets": [],
+   "karak": [
+    "Ma",
+    "Sa",
+    "Mo"
+   ],
+   "waker": "Mo",
+   "sleeping": true,
+   "aspectedBy": []
+  },
+  {
+   "house": 9,
+   "planets": [
+    "Ke"
+   ],
+   "karak": [
+    "Ju"
+   ],
+   "waker": "Ju",
+   "sleeping": false,
+   "aspectedBy": [
+    {
+     "planet": "Ju",
+     "from": 3,
+     "pct": 50
+    },
+    {
+     "planet": "Ra",
+     "from": 3,
+     "pct": 50
+    },
+    {
+     "planet": "Mo",
+     "from": 5,
+     "pct": 50
+    }
+   ]
+  },
+  {
+   "house": 10,
+   "planets": [],
+   "karak": [
+    "Sa"
+   ],
+   "waker": "Sa",
+   "sleeping": true,
+   "aspectedBy": []
+  },
+  {
+   "house": 11,
+   "planets": [
+    "Ma"
+   ],
+   "karak": [
+    "Ju"
+   ],
+   "waker": "Ju",
+   "sleeping": false,
+   "aspectedBy": [
+    {
+     "planet": "Ju",
+     "from": 3,
+     "pct": 50
+    },
+    {
+     "planet": "Ra",
+     "from": 3,
+     "pct": 50
+    }
+   ]
+  },
+  {
+   "house": 12,
+   "planets": [],
+   "karak": [
+    "Ju",
+    "Ra"
+   ],
+   "waker": "Ke",
+   "sleeping": true,
+   "aspectedBy": []
+  }
+ ],
+ "planets": [
+  {
+   "code": "Su",
+   "house": 1,
+   "with": [
+    "Me"
+   ],
+   "pakka": true,
+   "uchch": true,
+   "neech": false,
+   "goodHouse": true,
+   "grahphal": false,
+   "kayam": true,
+   "sleeping": false,
+   "enemyInPakka": [],
+   "exaltedBy": [],
+   "ruinedBy": [],
+   "tone": "good",
+   "reasons": [
+    {
+     "code": "pakka",
+     "en": "Sun in its pakka ghar 1",
+     "hi": "सूर्य पक्के घर 1 में",
+     "source": "AS p6, p14"
+    },
+    {
+     "code": "uchch",
+     "en": "Sun exalted in 1",
+     "hi": "सूर्य खाना 1 में उच्च",
+     "source": "AS p14"
+    }
+   ],
+   "age": 22,
+   "wakeEn": "a government job, or after age 22",
+   "wakeHi": "सरकारी नौकरी मिलने पर या 22 साल के बाद"
+  },
+  {
+   "code": "Mo",
+   "house": 5,
+   "with": [],
+   "pakka": false,
+   "uchch": false,
+   "neech": false,
+   "goodHouse": true,
+   "grahphal": false,
+   "kayam": true,
+   "sleeping": false,
+   "enemyInPakka": [],
+   "exaltedBy": [],
+   "ruinedBy": [],
+   "tone": "good",
+   "reasons": [
+    {
+     "code": "good-house",
+     "en": "House 5 is usually good for Moon",
+     "hi": "खाना 5 चंद्र के लिए आम तौर पर अच्छा",
+     "source": "AS p55"
+    }
+   ],
+   "age": 24,
+   "wakeEn": "education, or after age 24",
+   "wakeHi": "पढ़ाई के साथ या 24 साल के बाद"
+  },
+  {
+   "code": "Ma",
+   "house": 11,
+   "with": [],
+   "pakka": false,
+   "uchch": false,
+   "neech": false,
+   "goodHouse": true,
+   "grahphal": false,
+   "kayam": false,
+   "sleeping": false,
+   "enemyInPakka": [
+    "Ra"
+   ],
+   "exaltedBy": [],
+   "ruinedBy": [],
+   "tone": "mixed",
+   "reasons": [
+    {
+     "code": "good-house",
+     "en": "House 11 is usually good for Mars",
+     "hi": "खाना 11 मंगल के लिए आम तौर पर अच्छा",
+     "source": "AS p55"
+    },
+    {
+     "code": "enemy-in-pakka",
+     "en": "Enemy Rahu sits in its pakka ghar",
+     "hi": "इसके पक्के घर में शत्रु राहु",
+     "source": "LKE p3"
+    },
+    {
+     "code": "mars-nek",
+     "en": "Mars acts as Mars-good (nek)",
+     "hi": "मंगल नेक",
+     "source": "AS p6"
+    }
+   ],
+   "age": 28,
+   "wakeEn": "marriage (with the wife), or after age 28",
+   "wakeHi": "पत्नी के आने पर या 28 साल के बाद"
+  },
+  {
+   "code": "Me",
+   "house": 1,
+   "with": [
+    "Su"
+   ],
+   "pakka": false,
+   "uchch": false,
+   "neech": false,
+   "goodHouse": true,
+   "grahphal": false,
+   "kayam": true,
+   "sleeping": false,
+   "enemyInPakka": [],
+   "exaltedBy": [],
+   "ruinedBy": [],
+   "tone": "good",
+   "reasons": [
+    {
+     "code": "good-house",
+     "en": "House 1 is usually good for Mercury",
+     "hi": "खाना 1 बुध के लिए आम तौर पर अच्छा",
+     "source": "AS p55"
+    }
+   ],
+   "age": 34,
+   "wakeEn": "business, or a sister's or daughter's marriage, or after age 34",
+   "wakeHi": "कारोबार, बहन/बेटी की शादी या 34 साल के बाद"
+  },
+  {
+   "code": "Ju",
+   "house": 3,
+   "with": [
+    "Ra"
+   ],
+   "pakka": false,
+   "uchch": false,
+   "neech": false,
+   "goodHouse": true,
+   "grahphal": false,
+   "kayam": true,
+   "sleeping": false,
+   "enemyInPakka": [
+    "Ve"
+   ],
+   "exaltedBy": [],
+   "ruinedBy": [],
+   "tone": "mixed",
+   "reasons": [
+    {
+     "code": "good-house",
+     "en": "House 3 is usually good for Jupiter",
+     "hi": "खाना 3 बृहस्पति के लिए आम तौर पर अच्छा",
+     "source": "AS p55"
+    },
+    {
+     "code": "enemy-in-pakka",
+     "en": "Enemy Venus sits in its pakka ghar",
+     "hi": "इसके पक्के घर में शत्रु शुक्र",
+     "source": "LKE p3"
+    }
+   ],
+   "age": 16,
+   "wakeEn": "starting a business, or after age 16",
+   "wakeHi": "कारोबार शुरू करने पर या 16 साल के बाद"
+  },
+  {
+   "code": "Ve",
+   "house": 2,
+   "with": [],
+   "pakka": false,
+   "uchch": false,
+   "neech": false,
+   "goodHouse": true,
+   "grahphal": false,
+   "kayam": true,
+   "sleeping": true,
+   "enemyInPakka": [],
+   "exaltedBy": [],
+   "ruinedBy": [],
+   "tone": "good",
+   "reasons": [
+    {
+     "code": "good-house",
+     "en": "House 2 is usually good for Venus",
+     "hi": "खाना 2 शुक्र के लिए आम तौर पर अच्छा",
+     "source": "AS p55"
+    }
+   ],
+   "age": 25,
+   "wakeEn": "marriage, or after age 25",
+   "wakeHi": "विवाह के बाद या 25 साल के बाद"
+  },
+  {
+   "code": "Sa",
+   "house": 7,
+   "with": [],
+   "pakka": false,
+   "uchch": true,
+   "neech": false,
+   "goodHouse": true,
+   "grahphal": true,
+   "kayam": false,
+   "sleeping": false,
+   "enemyInPakka": [],
+   "exaltedBy": [],
+   "ruinedBy": [],
+   "tone": "good",
+   "reasons": [
+    {
+     "code": "uchch",
+     "en": "Saturn exalted in 7",
+     "hi": "शनि खाना 7 में उच्च",
+     "source": "AS p14"
+    }
+   ],
+   "age": 36,
+   "wakeEn": "building or buying a house, or after age 36",
+   "wakeHi": "मकान बनाने/लेने पर या 36 साल के बाद"
+  },
+  {
+   "code": "Ra",
+   "house": 3,
+   "with": [
+    "Ju"
+   ],
+   "pakka": false,
+   "uchch": true,
+   "neech": false,
+   "goodHouse": true,
+   "grahphal": false,
+   "kayam": true,
+   "sleeping": false,
+   "enemyInPakka": [],
+   "exaltedBy": [],
+   "ruinedBy": [],
+   "tone": "good",
+   "reasons": [
+    {
+     "code": "uchch",
+     "en": "Rahu exalted in 3",
+     "hi": "राहु खाना 3 में उच्च",
+     "source": "AS p14"
+    }
+   ],
+   "age": 42,
+   "wakeEn": "ties with the in-laws, or after age 42",
+   "wakeHi": "ससुराल से संबंध पर या 42 साल के बाद"
+  },
+  {
+   "code": "Ke",
+   "house": 9,
+   "with": [],
+   "pakka": false,
+   "uchch": true,
+   "neech": false,
+   "goodHouse": true,
+   "grahphal": true,
+   "kayam": false,
+   "sleeping": false,
+   "enemyInPakka": [],
+   "exaltedBy": [],
+   "ruinedBy": [],
+   "tone": "good",
+   "reasons": [
+    {
+     "code": "uchch",
+     "en": "Ketu exalted in 9",
+     "hi": "केतु खाना 9 में उच्च",
+     "source": "AS p14"
+    }
+   ],
+   "age": 48,
+   "wakeEn": "the birth of a son, or after age 48",
+   "wakeHi": "पुत्र के जन्म पर या 48 साल के बाद"
+  }
+ ],
+ "aspects": [
+  {
+   "from": 1,
+   "to": 7,
+   "pct": 100,
+   "planets": [
+    "Su",
+    "Me"
+   ],
+   "targets": [
+    "Sa"
+   ]
+  },
+  {
+   "from": 3,
+   "to": 9,
+   "pct": 50,
+   "planets": [
+    "Ju",
+    "Ra"
+   ],
+   "targets": [
+    "Ke"
+   ]
+  },
+  {
+   "from": 3,
+   "to": 11,
+   "pct": 50,
+   "planets": [
+    "Ju",
+    "Ra"
+   ],
+   "targets": [
+    "Ma"
+   ]
+  },
+  {
+   "from": 5,
+   "to": 9,
+   "pct": 50,
+   "planets": [
+    "Mo"
+   ],
+   "targets": [
+    "Ke"
+   ]
+  },
+  {
+   "from": 2,
+   "to": 6,
+   "pct": 25,
+   "planets": [
+    "Ve"
+   ],
+   "targets": []
+  }
+ ],
+ "relations": [
+  {
+   "from": "Su",
+   "fromHouse": 1,
+   "to": "Mo",
+   "toHouse": 5,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Su",
+   "fromHouse": 1,
+   "to": "Ma",
+   "toHouse": 11,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Su",
+   "fromHouse": 1,
+   "to": "Ju",
+   "toHouse": 3,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Su",
+   "fromHouse": 1,
+   "to": "Ve",
+   "toHouse": 2,
+   "kinds": [
+    "wall"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Su",
+   "fromHouse": 1,
+   "to": "Sa",
+   "toHouse": 7,
+   "kinds": [
+    "ordinary",
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Su",
+   "fromHouse": 1,
+   "to": "Ra",
+   "toHouse": 3,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Su",
+   "fromHouse": 1,
+   "to": "Ke",
+   "toHouse": 9,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Mo",
+   "fromHouse": 5,
+   "to": "Su",
+   "toHouse": 1,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Mo",
+   "fromHouse": 5,
+   "to": "Ma",
+   "toHouse": 11,
+   "kinds": [
+    "ordinary"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Mo",
+   "fromHouse": 5,
+   "to": "Me",
+   "toHouse": 1,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Mo",
+   "fromHouse": 5,
+   "to": "Ve",
+   "toHouse": 2,
+   "kinds": [
+    "dhokha"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Mo",
+   "fromHouse": 5,
+   "to": "Sa",
+   "toHouse": 7,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Mo",
+   "fromHouse": 5,
+   "to": "Ke",
+   "toHouse": 9,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Ma",
+   "fromHouse": 11,
+   "to": "Su",
+   "toHouse": 1,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Ma",
+   "fromHouse": 11,
+   "to": "Mo",
+   "toHouse": 5,
+   "kinds": [
+    "ordinary"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Ma",
+   "fromHouse": 11,
+   "to": "Me",
+   "toHouse": 1,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Ma",
+   "fromHouse": 11,
+   "to": "Ju",
+   "toHouse": 3,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Ma",
+   "fromHouse": 11,
+   "to": "Sa",
+   "toHouse": 7,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Ma",
+   "fromHouse": 11,
+   "to": "Ra",
+   "toHouse": 3,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Me",
+   "fromHouse": 1,
+   "to": "Mo",
+   "toHouse": 5,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Me",
+   "fromHouse": 1,
+   "to": "Ma",
+   "toHouse": 11,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Me",
+   "fromHouse": 1,
+   "to": "Ju",
+   "toHouse": 3,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Me",
+   "fromHouse": 1,
+   "to": "Ve",
+   "toHouse": 2,
+   "kinds": [
+    "wall"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Me",
+   "fromHouse": 1,
+   "to": "Sa",
+   "toHouse": 7,
+   "kinds": [
+    "ordinary",
+    "sudden"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Me",
+   "fromHouse": 1,
+   "to": "Ra",
+   "toHouse": 3,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Me",
+   "fromHouse": 1,
+   "to": "Ke",
+   "toHouse": 9,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Ju",
+   "fromHouse": 3,
+   "to": "Su",
+   "toHouse": 1,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Ju",
+   "fromHouse": 3,
+   "to": "Ma",
+   "toHouse": 11,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Ju",
+   "fromHouse": 3,
+   "to": "Me",
+   "toHouse": 1,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Ju",
+   "fromHouse": 3,
+   "to": "Sa",
+   "toHouse": 7,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Ju",
+   "fromHouse": 3,
+   "to": "Ke",
+   "toHouse": 9,
+   "kinds": [
+    "ordinary"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Ve",
+   "fromHouse": 2,
+   "to": "Ma",
+   "toHouse": 11,
+   "kinds": [
+    "dhokha"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Ve",
+   "fromHouse": 2,
+   "to": "Ju",
+   "toHouse": 3,
+   "kinds": [
+    "wall"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Ve",
+   "fromHouse": 2,
+   "to": "Ra",
+   "toHouse": 3,
+   "kinds": [
+    "wall"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Ve",
+   "fromHouse": 2,
+   "to": "Ke",
+   "toHouse": 9,
+   "kinds": [
+    "takkar"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Sa",
+   "fromHouse": 7,
+   "to": "Su",
+   "toHouse": 1,
+   "kinds": [
+    "ordinary",
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Sa",
+   "fromHouse": 7,
+   "to": "Mo",
+   "toHouse": 5,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Sa",
+   "fromHouse": 7,
+   "to": "Ma",
+   "toHouse": 11,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Sa",
+   "fromHouse": 7,
+   "to": "Me",
+   "toHouse": 1,
+   "kinds": [
+    "ordinary",
+    "sudden"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Sa",
+   "fromHouse": 7,
+   "to": "Ju",
+   "toHouse": 3,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Sa",
+   "fromHouse": 7,
+   "to": "Ve",
+   "toHouse": 2,
+   "kinds": [
+    "takkar"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Sa",
+   "fromHouse": 7,
+   "to": "Ra",
+   "toHouse": 3,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Sa",
+   "fromHouse": 7,
+   "to": "Ke",
+   "toHouse": 9,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Ra",
+   "fromHouse": 3,
+   "to": "Su",
+   "toHouse": 1,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Ra",
+   "fromHouse": 3,
+   "to": "Ma",
+   "toHouse": 11,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Ra",
+   "fromHouse": 3,
+   "to": "Me",
+   "toHouse": 1,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Ra",
+   "fromHouse": 3,
+   "to": "Sa",
+   "toHouse": 7,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Ra",
+   "fromHouse": 3,
+   "to": "Ke",
+   "toHouse": 9,
+   "kinds": [
+    "ordinary"
+   ],
+   "friendship": "friend"
+  },
+  {
+   "from": "Ke",
+   "fromHouse": 9,
+   "to": "Su",
+   "toHouse": 1,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Ke",
+   "fromHouse": 9,
+   "to": "Mo",
+   "toHouse": 5,
+   "kinds": [
+    "buniyad"
+   ],
+   "friendship": "enemy"
+  },
+  {
+   "from": "Ke",
+   "fromHouse": 9,
+   "to": "Me",
+   "toHouse": 1,
+   "kinds": [
+    "help"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Ke",
+   "fromHouse": 9,
+   "to": "Ju",
+   "toHouse": 3,
+   "kinds": [
+    "ordinary"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Ke",
+   "fromHouse": 9,
+   "to": "Sa",
+   "toHouse": 7,
+   "kinds": [
+    "sudden"
+   ],
+   "friendship": "equal"
+  },
+  {
+   "from": "Ke",
+   "fromHouse": 9,
+   "to": "Ra",
+   "toHouse": 3,
+   "kinds": [
+    "ordinary"
+   ],
+   "friendship": "friend"
+  }
+ ],
+ "masnui": [
+  {
+   "of": [
+    "Su",
+    "Me"
+   ],
+   "house": 1,
+   "acts": "Ma",
+   "en": "Mars, good (children)",
+   "hi": "मंगल नेक (संतान)"
+  },
+  {
+   "of": [
+    "Ju",
+    "Ra"
+   ],
+   "house": 3,
+   "acts": "Me",
+   "en": "Mercury (honour)",
+   "hi": "बुध (इज़्ज़त)"
+  }
+ ],
+ "mars": {
+  "kind": "nek",
+  "reasons": [
+   {
+    "code": "mars-su-me",
+    "en": "Sun and Mercury together make Mars good",
+    "hi": "सूर्य+बुध साथ — मंगल नेक",
+    "source": "AS p6"
+   }
+  ]
+ },
+ "sathi": [
+  [
+   "Ma",
+   "Ju"
+  ]
+ ],
+ "binmukabil": [],
+ "earlierLater": [
+  {
+   "earlier": "Su",
+   "later": "Ve",
+   "earlierHouse": 1,
+   "laterHouse": 2
+  },
+  {
+   "earlier": "Su",
+   "later": "Sa",
+   "earlierHouse": 1,
+   "laterHouse": 7
+  },
+  {
+   "earlier": "Su",
+   "later": "Ra",
+   "earlierHouse": 1,
+   "laterHouse": 3
+  },
+  {
+   "earlier": "Me",
+   "later": "Mo",
+   "earlierHouse": 1,
+   "laterHouse": 5
+  },
+  {
+   "earlier": "Ve",
+   "later": "Mo",
+   "earlierHouse": 2,
+   "laterHouse": 5
+  },
+  {
+   "earlier": "Mo",
+   "later": "Sa",
+   "earlierHouse": 5,
+   "laterHouse": 7
+  },
+  {
+   "earlier": "Mo",
+   "later": "Ke",
+   "earlierHouse": 5,
+   "laterHouse": 9
+  },
+  {
+   "earlier": "Me",
+   "later": "Ma",
+   "earlierHouse": 1,
+   "laterHouse": 11
+  },
+  {
+   "earlier": "Sa",
+   "later": "Ma",
+   "earlierHouse": 7,
+   "laterHouse": 11
+  },
+  {
+   "earlier": "Ra",
+   "later": "Ma",
+   "earlierHouse": 3,
+   "laterHouse": 11
+  },
+  {
+   "earlier": "Ke",
+   "later": "Ma",
+   "earlierHouse": 9,
+   "laterHouse": 11
+  },
+  {
+   "earlier": "Me",
+   "later": "Ju",
+   "earlierHouse": 1,
+   "laterHouse": 3
+  },
+  {
+   "earlier": "Ve",
+   "later": "Ju",
+   "earlierHouse": 2,
+   "laterHouse": 3
+  },
+  {
+   "earlier": "Ve",
+   "later": "Ra",
+   "earlierHouse": 2,
+   "laterHouse": 3
+  }
+ ],
+ "scapegoats": [],
+ "chartKinds": [
+  {
+   "code": "baalig",
+   "en": "Adult chart: Sun in 1, 5 or 11, or Mercury in 6",
+   "hi": "बालिग टेवा: सूर्य 1/5/11 या बुध 6",
+   "source": "AS p13"
+  },
+  {
+   "code": "papi",
+   "en": "Papi chart: a sinful planet sits with a planet it harms",
+   "hi": "पापी टेवा: पापी ग्रह शत्रु के साथ",
+   "source": "AS p69–70"
+  }
+ ],
+ "eclipses": [],
+ "houseGroups": [
+  {
+   "code": "king-no-minister",
+   "en": "House 8 empty: the king has no minister",
+   "hi": "खाना 8 खाली: राजा बिना वज़ीर",
+   "source": "AS p51"
+  },
+  {
+   "code": "thirst-4",
+   "en": "House 4 empty or sinful: the field (10) lacks water",
+   "hi": "खाना 4 खाली/पापी: खेत (10) को पानी नहीं",
+   "source": "AS p54"
+  }
+ ],
+ "emptyHouseRules": [
+  {
+   "code": "empty-8",
+   "en": "House 8 empty: house 2 gives good results",
+   "hi": "खाना 8 खाली: खाना 2 शुभ",
+   "source": "AS p17"
+  },
+  {
+   "code": "empty-10",
+   "en": "House 10 empty: house 4's planets give little good",
+   "hi": "खाना 10 खाली: खाना 4 के ग्रह कम फल",
+   "source": "AS p22"
+  },
+  {
+   "code": "empty-6",
+   "en": "House 6 empty: planets in 2 and 12 decide it",
+   "hi": "खाना 6 खाली: खाना 2 और 12 के ग्रह फैसला करें",
+   "source": "AS p20"
+  }
+ ],
+ "rinPitri": [
+  {
+   "planet": "Ju",
+   "house": 2,
+   "by": [
+    "Ve"
+   ],
+   "en": "Ancestral debt (pitri rin)",
+   "hi": "पितृ ऋण",
+   "source": "AS p33–35"
+  },
+  {
+   "planet": "Ma",
+   "house": 1,
+   "by": [
+    "Me"
+   ],
+   "en": "Relatives' debt",
+   "hi": "रिश्तेदारी ऋण",
+   "source": "AS p33–35"
+  },
+  {
+   "planet": "Sa",
+   "house": 11,
+   "by": [
+    "Ma"
+   ],
+   "en": "Debt of cruelty",
+   "hi": "निर्दयता ऋण",
+   "source": "AS p33–35"
+  }
+ ],
+ "fist": {
+  "planets": [
+   "Su",
+   "Me",
+   "Sa"
+  ],
+  "empty": false
+ },
+ "fortune": {
+  "birth": {
+   "planet": "Su",
+   "house": 1,
+   "step": "exalted",
+   "en": "Sun — gives exalted results",
+   "hi": "सूर्य — उच्च फल देने वाला"
+  },
+  "moonChart": {
+   "planet": "Mo",
+   "house": 1,
+   "step": "fist",
+   "en": "Moon — strongest in the closed fist (1, 4, 7, 10)",
+   "hi": "चंद्र — बंद मुट्ठी (1, 4, 7, 10) में सबसे बली"
+  }
+ },
+ "moonChart": [
+  {
+   "planet": "Su",
+   "house": 9
+  },
+  {
+   "planet": "Mo",
+   "house": 1
+  },
+  {
+   "planet": "Ma",
+   "house": 7
+  },
+  {
+   "planet": "Me",
+   "house": 9
+  },
+  {
+   "planet": "Ju",
+   "house": 11
+  },
+  {
+   "planet": "Ve",
+   "house": 10
+  },
+  {
+   "planet": "Sa",
+   "house": 3
+  },
+  {
+   "planet": "Ra",
+   "house": 11
+  },
+  {
+   "planet": "Ke",
+   "house": 5
+  }
+ ],
+ "birthday": {
+  "planet": "Me",
+  "weekday": 3
+ },
+ "birthTime": {
+  "planet": "Ju",
+  "actsFromHouse": 1
+ },
+ "minorYears": null,
+ "notes": [
+  {
+   "code": "method",
+   "en": "Lal Kitab ignores signs: house 1 is always Aries and only the house a planet sits in counts.",
+   "hi": "लाल किताब में राशि नहीं देखी जाती: खाना 1 हमेशा मेष; सिर्फ़ ग्रह का खाना मायने रखता है।",
+   "source": "AS p1–2; LKE p2"
+  },
+  {
+   "code": "grahphal",
+   "en": "A planet alone in its pakka, exalted or debilitated house gives a fixed result (grahphal); other placements can be changed by remedies (rashiphal).",
+   "hi": "पक्के, उच्च या नीच घर में अकेला ग्रह पक्का फल (ग्रहफल) देता है; बाकी हालतें उपाय से बदलती हैं (राशिफल)।",
+   "source": "AS p10"
+  },
+  {
+   "code": "not-vedic",
+   "en": "This reading follows Lal Kitab only; it does not use Vedic or KP rules.",
+   "hi": "यह फल केवल लाल किताब के नियमों से है; वैदिक या KP नियम शामिल नहीं।",
+   "source": ""
+  }
+ ]
+}

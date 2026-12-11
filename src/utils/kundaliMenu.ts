@@ -2,13 +2,15 @@ import { formatCalendarDate } from './format';
 import { TRANSIT_CHOICE } from './kundaliCharts';
 import type { Language } from '@/redux/slices/appSlice';
 import type { KpSection } from './kpSections';
+import type { LkSection } from './lalKitab';
 
-/** Janam Kundali's sub-modules; they are never mixed on one view. Lal Kitab comes later. */
-export type KundaliSystem = 'vedic' | 'kp';
+/** Janam Kundali's sub-modules; they are never mixed on one view. */
+export type KundaliSystem = 'vedic' | 'kp' | 'lalKitab';
 
 export const systemOptions = (lang: Language) => [
   { value: 'vedic' as const, label: lang === 'hi' ? 'वैदिक' : 'Vedic' },
   { value: 'kp' as const, label: lang === 'hi' ? 'केपी' : 'KP' },
+  { value: 'lalKitab' as const, label: lang === 'hi' ? 'लाल किताब' : 'Lal Kitab' },
 ];
 
 /** A Kundali screen tab the drawer can open. */
@@ -24,6 +26,7 @@ export type KundaliTab =
 export type KundaliMenuAction =
   | { kind: 'tab'; tab: KundaliTab; chartKey?: string }
   | { kind: 'kp'; section: KpSection }
+  | { kind: 'lalKitab'; section: LkSection }
   | { kind: 'kpHorary' | 'kpRectify' | 'varshphal' | 'milan' }
   | { kind: 'chat' | 'pdf' };
 
@@ -158,7 +161,25 @@ export const KUNDALI_MENU: KundaliMenuSection[] = [
         id: 'lalKitab',
         label: 'Lal Kitab chart',
         labelHi: 'लाल किताब कुंडली',
-        action: { kind: 'tab', tab: 'chart', chartKey: 'lalKitab' },
+        action: { kind: 'lalKitab', section: 'chart' },
+      },
+      {
+        id: 'lalKitabReading',
+        label: 'Lal Kitab reading',
+        labelHi: 'लाल किताब फलादेश',
+        action: { kind: 'lalKitab', section: 'reading' },
+      },
+      {
+        id: 'lalKitabPlanets',
+        label: 'Lal Kitab planets',
+        labelHi: 'लाल किताब ग्रह',
+        action: { kind: 'lalKitab', section: 'planets' },
+      },
+      {
+        id: 'lalKitabFacts',
+        label: 'Lal Kitab chart facts',
+        labelHi: 'लाल किताब टेवे की बातें',
+        action: { kind: 'lalKitab', section: 'facts' },
       },
       {
         id: 'milan',
@@ -200,9 +221,16 @@ export function activeMenuId(view: {
   tab: KundaliTab;
   chartKey: string;
   kpSection: KpSection;
+  lkSection?: LkSection;
 }): string | undefined {
-  const { system, tab, chartKey, kpSection } = view;
+  const { system, tab, chartKey, kpSection, lkSection = 'chart' } = view;
   const items = KUNDALI_MENU.flatMap(s => s.items);
+  if (system === 'lalKitab')
+    return (
+      items.find(
+        i => i.action.kind === 'lalKitab' && i.action.section === lkSection,
+      )?.id ?? 'lalKitab'
+    );
   if (system === 'kp')
     return items.find(
       i => i.action.kind === 'kp' && i.action.section === kpSection,

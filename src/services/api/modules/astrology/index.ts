@@ -9,6 +9,8 @@ export { useGetKundaliQuery } from './getKundali';
 export { useGetTransitQuery } from './getTransit';
 export { useGetDailyPanchangQuery } from './getDailyPanchang';
 export { useGetKpChartQuery } from './getKpChart';
+export { useGetLalKitabQuery } from './getLalKitab';
+export { useGetLalKitabPredictionsQuery } from './getLalKitabPredictions';
 export { useGetKpPromisesQuery } from './getKpPromises';
 export { useGetKpTimelineQuery } from './getKpTimeline';
 export { useGetKpRulingPlanetsQuery } from './getKpRulingPlanets';

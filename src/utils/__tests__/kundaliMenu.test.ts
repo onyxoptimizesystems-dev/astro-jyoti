@@ -59,10 +59,38 @@ describe('kundaliMenu', () => {
     ).toBe('chart');
     expect(
       activeMenuId({
-        system: 'vedic',
+        system: 'lalKitab',
         tab: 'chart',
-        chartKey: 'lalKitab',
+        chartKey: 'lagna',
         kpSection: 'chart',
+        lkSection: 'chart',
+      }),
+    ).toBe('lalKitab');
+    expect(
+      activeMenuId({
+        system: 'lalKitab',
+        tab: 'chart',
+        chartKey: 'lagna',
+        kpSection: 'chart',
+        lkSection: 'facts',
+      }),
+    ).toBe('lalKitabFacts');
+    expect(
+      activeMenuId({
+        system: 'lalKitab',
+        tab: 'chart',
+        chartKey: 'lagna',
+        kpSection: 'chart',
+        lkSection: 'reading',
+      }),
+    ).toBe('lalKitabReading');
+    expect(
+      activeMenuId({
+        system: 'lalKitab',
+        tab: 'chart',
+        chartKey: 'lagna',
+        kpSection: 'chart',
+        lkSection: 'houses',
       }),
     ).toBe('lalKitab');
     expect(

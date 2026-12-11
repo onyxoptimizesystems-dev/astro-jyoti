@@ -16,6 +16,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import {
   BadgeCheck,
   BookOpen,
+  BookOpenText,
   CalendarClock,
   CalendarDays,
   ClipboardList,
@@ -76,6 +77,9 @@ const ICONS: Record<string, LucideIcon> = {
   kpRectify: Clock,
   varshphal: CalendarDays,
   lalKitab: BookOpen,
+  lalKitabReading: BookOpenText,
+  lalKitabPlanets: Sun,
+  lalKitabFacts: ScrollText,
   milan: HeartHandshake,
   chat: MessageCircle,
   pdf: Download,

@@ -1148,3 +1148,177 @@ export interface KpHoraryOptions {
   }[];
   relations: KpHoraryRelation[];
 }
+
+// ─── Lal Kitab (mirrors astro-backend interfaces/lal-kitab.interface.ts) ─────────────
+
+export type LkRelationKind =
+  | 'help'
+  | 'ordinary'
+  | 'takkar'
+  | 'buniyad'
+  | 'dhokha'
+  | 'wall'
+  | 'sudden';
+
+/** Bilingual note with its book source ("AS p54", "LKE p3" …). */
+export interface LkNote {
+  code: string;
+  en: string;
+  hi: string;
+  source: string;
+}
+
+export type LkTone = 'good' | 'bad' | 'mixed';
+
+export interface LkPlanet {
+  code: GrahaCode;
+  house: number;
+  with: GrahaCode[];
+  pakka: boolean;
+  uchch: boolean;
+  neech: boolean;
+  goodHouse: boolean;
+  /** Fixed result (grahphal), not changed by remedies; otherwise rashiphal. */
+  grahphal: boolean;
+  kayam: boolean;
+  sleeping: boolean;
+  enemyInPakka: GrahaCode[];
+  exaltedBy: GrahaCode[];
+  ruinedBy: GrahaCode[];
+  tone: LkTone;
+  reasons: LkNote[];
+  age: number;
+  wakeEn: string;
+  wakeHi: string;
+}
+
+export interface LkHouseState {
+  house: number;
+  planets: GrahaCode[];
+  karak: GrahaCode[];
+  waker: GrahaCode;
+  sleeping: boolean;
+  aspectedBy: { planet: GrahaCode; from: number; pct: number }[];
+}
+
+export interface LkAspect {
+  from: number;
+  to: number;
+  pct: number;
+  planets: GrahaCode[];
+  targets: GrahaCode[];
+}
+
+export interface LkRelation {
+  from: GrahaCode;
+  fromHouse: number;
+  to: GrahaCode;
+  toHouse: number;
+  kinds: LkRelationKind[];
+  friendship: 'friend' | 'enemy' | 'equal';
+}
+
+export interface LkMasnui {
+  of: [GrahaCode, GrahaCode];
+  house: number;
+  acts: GrahaCode;
+  en: string;
+  hi: string;
+}
+
+export interface LkRinPitri {
+  planet: GrahaCode;
+  house: number;
+  by: GrahaCode[];
+  en: string;
+  hi: string;
+  source: string;
+}
+
+export interface LkFortune {
+  planet: GrahaCode | null;
+  house: number | null;
+  step: 'jupiter-saturn' | 'exalted' | 'fist' | 'fallback' | 'none';
+  en: string;
+  hi: string;
+}
+
+/** GET /astrology/profiles/:id/lal-kitab — fixed-house chart and every grammar fact. */
+export interface LkChart {
+  profileId: string;
+  name: string;
+  houses: LkHouseState[];
+  planets: LkPlanet[];
+  aspects: LkAspect[];
+  relations: LkRelation[];
+  masnui: LkMasnui[];
+  mars: { kind: 'nek' | 'bad'; reasons: LkNote[] };
+  sathi: [GrahaCode, GrahaCode][];
+  binmukabil: { pair: [GrahaCode, GrahaCode]; enemy: GrahaCode }[];
+  earlierLater: {
+    earlier: GrahaCode;
+    later: GrahaCode;
+    earlierHouse: number;
+    laterHouse: number;
+  }[];
+  scapegoats: { planet: GrahaCode; passesTo: GrahaCode[] }[];
+  chartKinds: LkNote[];
+  eclipses: LkNote[];
+  houseGroups: LkNote[];
+  emptyHouseRules: LkNote[];
+  rinPitri: LkRinPitri[];
+  fist: { planets: GrahaCode[]; empty: boolean };
+  fortune: { birth: LkFortune; moonChart: LkFortune };
+  moonChart: { planet: GrahaCode; house: number }[];
+  birthday: { planet: GrahaCode; weekday: number };
+  birthTime: { planet: GrahaCode; actsFromHouse: number };
+  minorYears: { year: number; house: number; planets: GrahaCode[] }[] | null;
+  notes: LkNote[];
+}
+
+/** Bilingual text in Lal Kitab readings. */
+export interface LkText {
+  en: string;
+  hi: string;
+}
+
+/** Lal Kitab P2: one planet's reading in its house. */
+export interface LkGrahPhal {
+  code: GrahaCode;
+  house: number;
+  tone: LkTone;
+  fixed: boolean;
+  title: LkText;
+  text: LkText;
+  alt: LkText | null;
+  source: string;
+  notes: LkNote[];
+  timing: LkText;
+  relatives: LkText;
+  things: LkText;
+  trades: LkText;
+}
+
+/** Lal Kitab P2: one house's reading. */
+export interface LkKhanaPhal {
+  house: number;
+  planets: GrahaCode[];
+  karak: GrahaCode[];
+  waker: GrahaCode;
+  sleeping: boolean;
+  lines: LkNote[];
+}
+
+/** GET /astrology/profiles/:id/lal-kitab/predictions */
+export interface LkPredictions {
+  profileId: string;
+  name: string;
+  saar: LkNote[];
+  grahPhal: LkGrahPhal[];
+  khanaPhal: LkKhanaPhal[];
+  kismat: LkNote[];
+  dhokha: LkNote[];
+  soya: LkNote[];
+  drishti: LkNote[];
+  notes: LkNote[];
+}

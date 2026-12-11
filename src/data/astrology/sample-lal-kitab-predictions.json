@@ -1,0 +1,988 @@
+{
+  "profileId": "bp_self",
+  "name": "Aarav Sharma",
+  "saar": [
+    {
+      "code": "baalig",
+      "en": "Adult chart: Sun in 1, 5 or 11, or Mercury in 6",
+      "hi": "बालिग टेवा: सूर्य 1/5/11 या बुध 6",
+      "source": "AS p13"
+    },
+    {
+      "code": "papi",
+      "en": "Papi chart: a sinful planet sits with a planet it harms",
+      "hi": "पापी टेवा: पापी ग्रह शत्रु के साथ",
+      "source": "AS p69–70"
+    },
+    {
+      "code": "saar-fortune",
+      "en": "Planet of fortune: Sun — gives exalted results",
+      "hi": "किस्मत का ग्रह: सूर्य — उच्च फल देने वाला",
+      "source": "AS p389–390"
+    },
+    {
+      "code": "saar-strong",
+      "en": "Strongest: Sun in 1, Saturn in 7, Rahu in 3, Ketu in 9.",
+      "hi": "सबसे बली: सूर्य खाना 1, शनि खाना 7, राहु खाना 3, केतु खाना 9।",
+      "source": "AS p14"
+    },
+    {
+      "code": "saar-mars",
+      "en": "Mars is good (nek).",
+      "hi": "मंगल नेक है।",
+      "source": "LKE p17; AS p161"
+    },
+    {
+      "code": "saar-sleep",
+      "en": "1 planet(s) and 4 house(s) are asleep.",
+      "hi": "1 ग्रह और 4 घर सोए हैं।",
+      "source": "AS p26–27"
+    },
+    {
+      "code": "saar-rin",
+      "en": "3 sign(s) of ancestral debt (rin pitri): see Chart facts.",
+      "hi": "पितृ ऋण के 3 संकेत: टेवे की बातें देखें।",
+      "source": "AS p33–35"
+    }
+  ],
+  "grahPhal": [
+    {
+      "code": "Su",
+      "house": 1,
+      "tone": "good",
+      "fixed": false,
+      "title": {
+        "en": "King of a golden age",
+        "hi": "सतयुग का राजा"
+      },
+      "text": {
+        "en": "Does public good, rises in government service and helps the poor.",
+        "hi": "जन-भलाई के काम, सरकारी नौकरी में तरक्की, गरीबों की मदद।"
+      },
+      "alt": null,
+      "source": "AS p105–106",
+      "notes": [
+        {
+          "code": "remediable",
+          "en": "This result can be changed by remedies (rashiphal).",
+          "hi": "यह फल उपाय से बदला जा सकता है (राशिफल)।",
+          "source": "AS p10"
+        },
+        {
+          "code": "masnui",
+          "en": "Mars, good (children)",
+          "hi": "मंगल नेक (संतान)",
+          "source": "AS p49–50"
+        },
+        {
+          "code": "fortune",
+          "en": "This is the planet of fortune in the chart.",
+          "hi": "यह कुंडली का किस्मत का ग्रह है।",
+          "source": "AS p389–390"
+        }
+      ],
+      "timing": {
+        "en": "Shows in part from about 11 and fully after 22.",
+        "hi": "लगभग 11 से आंशिक और 22 के बाद पूरा असर।"
+      },
+      "relatives": {
+        "en": "self, government, father",
+        "hi": "स्वयं, सरकार, पिता"
+      },
+      "things": {
+        "en": "wheat, jaggery, copper",
+        "hi": "गेहूँ, गुड़, ताँबा"
+      },
+      "trades": {
+        "en": "government work, medicine",
+        "hi": "सरकारी काम, चिकित्सा"
+      }
+    },
+    {
+      "code": "Mo",
+      "house": 5,
+      "tone": "good",
+      "fixed": false,
+      "title": {
+        "en": "Mother’s milk for the children",
+        "hi": "संतान का दूध"
+      },
+      "text": {
+        "en": "Just and kind, with good health and faith.",
+        "hi": "इंसाफ़पसंद और दयालु, सेहत और धर्म अच्छे।"
+      },
+      "alt": null,
+      "source": "AS p129–130",
+      "notes": [
+        {
+          "code": "remediable",
+          "en": "This result can be changed by remedies (rashiphal).",
+          "hi": "यह फल उपाय से बदला जा सकता है (राशिफल)।",
+          "source": "AS p10"
+        },
+        {
+          "code": "enemy-earlier",
+          "en": "Enemies in earlier houses — Mercury (1), Venus (2): their friction falls on this planet.",
+          "hi": "पहले घरों में शत्रु — बुध (1), शुक्र (2): उनकी टक्कर इस ग्रह पर।",
+          "source": "AS p32"
+        }
+      ],
+      "timing": {
+        "en": "Shows in part from about 12 and fully after 24.",
+        "hi": "लगभग 12 से आंशिक और 24 के बाद पूरा असर।"
+      },
+      "relatives": {
+        "en": "mother, mother-like women",
+        "hi": "माता, माँ समान स्त्रियाँ"
+      },
+      "things": {
+        "en": "milk, rice, silver, water",
+        "hi": "दूध, चावल, चाँदी, पानी"
+      },
+      "trades": {
+        "en": "cloth, travel, water-related work",
+        "hi": "कपड़ा, सफ़र, पानी से जुड़े काम"
+      }
+    },
+    {
+      "code": "Ma",
+      "house": 11,
+      "tone": "mixed",
+      "fixed": false,
+      "title": {
+        "en": "Lion on a golden chain",
+        "hi": "सोने की ज़ंजीर में शेर"
+      },
+      "text": {
+        "en": "Wealth at 24–28; honey keeps life sweet.",
+        "hi": "24–28 में धन; शहद जीवन मीठा रखे।"
+      },
+      "alt": {
+        "en": "Debts are possible when Jupiter is troubled; keep honey or sindoor in an earthen pot and care for dogs.",
+        "hi": "बृहस्पति मंदा हो तो कर्ज़ संभव; मिट्टी के बर्तन में शहद या सिंदूर रखें, कुत्तों की देखभाल करें।"
+      },
+      "source": "AS p176–177",
+      "notes": [
+        {
+          "code": "remediable",
+          "en": "This result can be changed by remedies (rashiphal).",
+          "hi": "यह फल उपाय से बदला जा सकता है (राशिफल)।",
+          "source": "AS p10"
+        },
+        {
+          "code": "enemy-in-pakka",
+          "en": "Enemy Rahu sits in Mars’s own fixed house, so Mars’s things need care.",
+          "hi": "शत्रु राहु मंगल के पक्के घर में है, इसलिए मंगल की चीज़ों का ध्यान रखें।",
+          "source": "LKE p3"
+        },
+        {
+          "code": "sathi",
+          "en": "Partner (sathi) of Jupiter: they sit in each other’s fixed houses and do not harm each other.",
+          "hi": "बृहस्पति का साथी: एक-दूसरे के पक्के घर में, आपस में नुकसान नहीं।",
+          "source": "AS p12"
+        },
+        {
+          "code": "enemy-earlier",
+          "en": "Enemies in earlier houses — Mercury (1), Saturn (7), Rahu (3), Ketu (9): their friction falls on this planet.",
+          "hi": "पहले घरों में शत्रु — बुध (1), शनि (7), राहु (3), केतु (9): उनकी टक्कर इस ग्रह पर।",
+          "source": "AS p32"
+        }
+      ],
+      "timing": {
+        "en": "Shows in part from about 14 and fully after 28.",
+        "hi": "लगभग 14 से आंशिक और 28 के बाद पूरा असर।"
+      },
+      "relatives": {
+        "en": "brothers, courage",
+        "hi": "भाई, हिम्मत"
+      },
+      "things": {
+        "en": "honey, fennel, raw sugar (khand)",
+        "hi": "शहद, सौंफ, खाँड"
+      },
+      "trades": {
+        "en": "uniformed services, land, engineering",
+        "hi": "वर्दी वाली नौकरी, ज़मीन, इंजीनियरिंग"
+      }
+    },
+    {
+      "code": "Me",
+      "house": 1,
+      "tone": "good",
+      "fixed": false,
+      "title": {
+        "en": "Officer with a selfish streak",
+        "hi": "मतलबी हाकिम"
+      },
+      "text": {
+        "en": "Gains from the government; the Sun’s relatives prosper.",
+        "hi": "सरकार से लाभ; सूर्य के रिश्तेदार खुशहाल।"
+      },
+      "alt": null,
+      "source": "AS p183–184",
+      "notes": [
+        {
+          "code": "remediable",
+          "en": "This result can be changed by remedies (rashiphal).",
+          "hi": "यह फल उपाय से बदला जा सकता है (राशिफल)।",
+          "source": "AS p10"
+        },
+        {
+          "code": "masnui",
+          "en": "Mars, good (children)",
+          "hi": "मंगल नेक (संतान)",
+          "source": "AS p49–50"
+        }
+      ],
+      "timing": {
+        "en": "Shows in part from about 17 and fully after 34.",
+        "hi": "लगभग 17 से आंशिक और 34 के बाद पूरा असर।"
+      },
+      "relatives": {
+        "en": "sister, daughter, aunts, speech",
+        "hi": "बहन, बेटी, बुआ, वाणी"
+      },
+      "things": {
+        "en": "green things, alum, whole moong",
+        "hi": "हरी चीज़ें, फिटकरी, साबुत मूँग"
+      },
+      "trades": {
+        "en": "writing, printing, trade, speech",
+        "hi": "लेखन, छपाई, व्यापार, वाणी"
+      }
+    },
+    {
+      "code": "Ju",
+      "house": 3,
+      "tone": "mixed",
+      "fixed": false,
+      "title": {
+        "en": "Roaring lion",
+        "hi": "दहाड़ता शेर"
+      },
+      "text": {
+        "en": "Learned and comfortable, with slow gains from the state and help from brothers and sisters.",
+        "hi": "विद्वान और सुखी; सरकार से धीरे-धीरे लाभ, भाई-बहनों की मदद।"
+      },
+      "alt": {
+        "en": "Can turn timid or fond of gossip, and flatterers lead astray; worship Durga and serve young girls.",
+        "hi": "डरपोक या बातूनी बन सकता है, चापलूस भटकाते हैं; दुर्गा पूजा और कन्या सेवा करें।"
+      },
+      "source": "AS p83–84",
+      "notes": [
+        {
+          "code": "remediable",
+          "en": "This result can be changed by remedies (rashiphal).",
+          "hi": "यह फल उपाय से बदला जा सकता है (राशिफल)।",
+          "source": "AS p10"
+        },
+        {
+          "code": "enemy-in-pakka",
+          "en": "Enemy Venus sits in Jupiter’s own fixed house, so Jupiter’s things need care.",
+          "hi": "शत्रु शुक्र बृहस्पति के पक्के घर में है, इसलिए बृहस्पति की चीज़ों का ध्यान रखें।",
+          "source": "LKE p3"
+        },
+        {
+          "code": "masnui",
+          "en": "Mercury (honour)",
+          "hi": "बुध (इज़्ज़त)",
+          "source": "AS p49–50"
+        },
+        {
+          "code": "sathi",
+          "en": "Partner (sathi) of Mars: they sit in each other’s fixed houses and do not harm each other.",
+          "hi": "मंगल का साथी: एक-दूसरे के पक्के घर में, आपस में नुकसान नहीं।",
+          "source": "AS p12"
+        },
+        {
+          "code": "enemy-earlier",
+          "en": "Enemies in earlier houses — Mercury (1), Venus (2): their friction falls on this planet.",
+          "hi": "पहले घरों में शत्रु — बुध (1), शुक्र (2): उनकी टक्कर इस ग्रह पर।",
+          "source": "AS p32"
+        }
+      ],
+      "timing": {
+        "en": "Shows in part from about 8 and fully after 16.",
+        "hi": "लगभग 8 से आंशिक और 16 के बाद पूरा असर।"
+      },
+      "relatives": {
+        "en": "father, grandfather, teachers",
+        "hi": "पिता, दादा, गुरु"
+      },
+      "things": {
+        "en": "gold, saffron, turmeric",
+        "hi": "सोना, केसर, हल्दी"
+      },
+      "trades": {
+        "en": "teaching, religious work, farming",
+        "hi": "शिक्षा, धर्म का काम, खेती"
+      }
+    },
+    {
+      "code": "Ve",
+      "house": 2,
+      "tone": "good",
+      "fixed": false,
+      "title": {
+        "en": "Lakshmi",
+        "hi": "लक्ष्मी"
+      },
+      "text": {
+        "en": "The best of households, lasting wealth and a grateful nature.",
+        "hi": "सबसे अच्छा गृहस्थ, टिकाऊ धन, एहसानमंद स्वभाव।"
+      },
+      "alt": null,
+      "source": "AS p144–145",
+      "notes": [
+        {
+          "code": "remediable",
+          "en": "This result can be changed by remedies (rashiphal).",
+          "hi": "यह फल उपाय से बदला जा सकता है (राशिफल)।",
+          "source": "AS p10"
+        },
+        {
+          "code": "sleeping",
+          "en": "Asleep: its sight falls on empty houses. It wakes by marriage, or after age 25.",
+          "hi": "सोया हुआ: इसकी नज़र खाली घरों पर। जागेगा: विवाह के बाद या 25 साल के बाद।",
+          "source": "AS p27"
+        },
+        {
+          "code": "enemy-earlier",
+          "en": "Enemies in earlier houses — Sun (1): their friction falls on this planet.",
+          "hi": "पहले घरों में शत्रु — सूर्य (1): उनकी टक्कर इस ग्रह पर।",
+          "source": "AS p32"
+        },
+        {
+          "code": "dhokha",
+          "en": "Moon (house 5) can deceive it: results may come and go suddenly.",
+          "hi": "चंद्र (खाना 5) इसे धोखा दे सकता है: फल अचानक आए-जाए।",
+          "source": "AS p30–31"
+        }
+      ],
+      "timing": {
+        "en": "Shows in part from about 13 and fully after 25.",
+        "hi": "लगभग 13 से आंशिक और 25 के बाद पूरा असर।"
+      },
+      "relatives": {
+        "en": "spouse, household comfort",
+        "hi": "जीवनसाथी, गृहस्थ सुख"
+      },
+      "things": {
+        "en": "cow, curd, ghee, jowar",
+        "hi": "गाय, दही, घी, ज्वार"
+      },
+      "trades": {
+        "en": "household goods, art, beauty",
+        "hi": "घरेलू सामान, कला, सौंदर्य"
+      }
+    },
+    {
+      "code": "Sa",
+      "house": 7,
+      "tone": "good",
+      "fixed": true,
+      "title": {
+        "en": "Pen of fate",
+        "hi": "किस्मत की क़लम"
+      },
+      "text": {
+        "en": "A good livelihood, long journeys and a settled home.",
+        "hi": "अच्छी रोज़ी, लंबे सफ़र, जमा हुआ घर।"
+      },
+      "alt": null,
+      "source": "AS p213–215",
+      "notes": [
+        {
+          "code": "fixed",
+          "en": "This result is fixed (grahphal): remedies do not change it, they only ease how it is felt.",
+          "hi": "यह फल पक्का है (ग्रहफल): उपाय इसे बदलते नहीं, सिर्फ़ असर हल्का करते हैं।",
+          "source": "AS p10"
+        },
+        {
+          "code": "enemy-earlier",
+          "en": "Enemies in earlier houses — Sun (1), Moon (5): their friction falls on this planet.",
+          "hi": "पहले घरों में शत्रु — सूर्य (1), चंद्र (5): उनकी टक्कर इस ग्रह पर।",
+          "source": "AS p32"
+        }
+      ],
+      "timing": {
+        "en": "Shows in part from about 18 and fully after 36.",
+        "hi": "लगभग 18 से आंशिक और 36 के बाद पूरा असर।"
+      },
+      "relatives": {
+        "en": "work, house, machines",
+        "hi": "काम, मकान, मशीनें"
+      },
+      "things": {
+        "en": "iron, oil, almonds, black things",
+        "hi": "लोहा, तेल, बादाम, काली चीज़ें"
+      },
+      "trades": {
+        "en": "machines, oil, wood, building",
+        "hi": "मशीनें, तेल, लकड़ी, निर्माण"
+      }
+    },
+    {
+      "code": "Ra",
+      "house": 3,
+      "tone": "good",
+      "fixed": false,
+      "title": {
+        "en": "Guard with a gun",
+        "hi": "बंदूक वाला पहरेदार"
+      },
+      "text": {
+        "en": "Wealth, true dreams, and opponents who cannot harm.",
+        "hi": "धन, सच्चे सपने, विरोधी बेअसर।"
+      },
+      "alt": null,
+      "source": "AS p228–229",
+      "notes": [
+        {
+          "code": "remediable",
+          "en": "This result can be changed by remedies (rashiphal).",
+          "hi": "यह फल उपाय से बदला जा सकता है (राशिफल)।",
+          "source": "AS p10"
+        },
+        {
+          "code": "masnui",
+          "en": "Mercury (honour)",
+          "hi": "बुध (इज़्ज़त)",
+          "source": "AS p49–50"
+        },
+        {
+          "code": "enemy-earlier",
+          "en": "Enemies in earlier houses — Sun (1), Venus (2): their friction falls on this planet.",
+          "hi": "पहले घरों में शत्रु — सूर्य (1), शुक्र (2): उनकी टक्कर इस ग्रह पर।",
+          "source": "AS p32"
+        }
+      ],
+      "timing": {
+        "en": "Shows in part from about 21 and fully after 42.",
+        "hi": "लगभग 21 से आंशिक और 42 के बाद पूरा असर।"
+      },
+      "relatives": {
+        "en": "in-laws, sudden events",
+        "hi": "ससुराल, अचानक घटनाएँ"
+      },
+      "things": {
+        "en": "barley, coal, coconut, blue things",
+        "hi": "जौ, कोयला, नारियल, नीली चीज़ें"
+      },
+      "trades": {
+        "en": "electricity, sudden ventures",
+        "hi": "बिजली, अचानक के काम"
+      }
+    },
+    {
+      "code": "Ke",
+      "house": 9,
+      "tone": "good",
+      "fixed": true,
+      "title": {
+        "en": "Obedient son",
+        "hi": "आज्ञाकारी पुत्र"
+      },
+      "text": {
+        "en": "Gold kept at home grows; children and wealth prosper.",
+        "hi": "घर में रखा सोना बढ़े; संतान और धन फलें।"
+      },
+      "alt": null,
+      "source": "AS p251–252",
+      "notes": [
+        {
+          "code": "fixed",
+          "en": "This result is fixed (grahphal): remedies do not change it, they only ease how it is felt.",
+          "hi": "यह फल पक्का है (ग्रहफल): उपाय इसे बदलते नहीं, सिर्फ़ असर हल्का करते हैं।",
+          "source": "AS p10"
+        },
+        {
+          "code": "enemy-earlier",
+          "en": "Enemies in earlier houses — Moon (5): their friction falls on this planet.",
+          "hi": "पहले घरों में शत्रु — चंद्र (5): उनकी टक्कर इस ग्रह पर।",
+          "source": "AS p32"
+        }
+      ],
+      "timing": {
+        "en": "Shows in part from about 24 and fully after 48.",
+        "hi": "लगभग 24 से आंशिक और 48 के बाद पूरा असर।"
+      },
+      "relatives": {
+        "en": "son, travel, dogs",
+        "hi": "पुत्र, यात्रा, कुत्ते"
+      },
+      "things": {
+        "en": "dog, black-and-white blanket, radish",
+        "hi": "कुत्ता, काला-सफ़ेद कंबल, मूली"
+      },
+      "trades": {
+        "en": "brokerage, travel, sport",
+        "hi": "दलाली, सफ़र, खेल"
+      }
+    }
+  ],
+  "khanaPhal": [
+    {
+      "house": 1,
+      "planets": [
+        "Su",
+        "Me"
+      ],
+      "karak": [
+        "Su"
+      ],
+      "waker": "Ma",
+      "sleeping": false,
+      "lines": [
+        {
+          "code": "planet-Su",
+          "en": "Sun: King of a golden age. Does public good, rises in government service and helps the poor.",
+          "hi": "सूर्य: सतयुग का राजा। जन-भलाई के काम, सरकारी नौकरी में तरक्की, गरीबों की मदद।",
+          "source": "AS p105–106"
+        },
+        {
+          "code": "planet-Me",
+          "en": "Mercury: Officer with a selfish streak. Gains from the government; the Sun’s relatives prosper.",
+          "hi": "बुध: मतलबी हाकिम। सरकार से लाभ; सूर्य के रिश्तेदार खुशहाल।",
+          "source": "AS p183–184"
+        }
+      ]
+    },
+    {
+      "house": 2,
+      "planets": [
+        "Ve"
+      ],
+      "karak": [
+        "Ju"
+      ],
+      "waker": "Mo",
+      "sleeping": false,
+      "lines": [
+        {
+          "code": "planet-Ve",
+          "en": "Venus: Lakshmi. The best of households, lasting wealth and a grateful nature.",
+          "hi": "शुक्र: लक्ष्मी। सबसे अच्छा गृहस्थ, टिकाऊ धन, एहसानमंद स्वभाव।",
+          "source": "AS p144–145"
+        }
+      ]
+    },
+    {
+      "house": 3,
+      "planets": [
+        "Ju",
+        "Ra"
+      ],
+      "karak": [
+        "Ma"
+      ],
+      "waker": "Me",
+      "sleeping": false,
+      "lines": [
+        {
+          "code": "planet-Ju",
+          "en": "Jupiter: Roaring lion. Learned and comfortable, with slow gains from the state and help from brothers and sisters.",
+          "hi": "बृहस्पति: दहाड़ता शेर। विद्वान और सुखी; सरकार से धीरे-धीरे लाभ, भाई-बहनों की मदद।",
+          "source": "AS p83–84"
+        },
+        {
+          "code": "planet-Ra",
+          "en": "Rahu: Guard with a gun. Wealth, true dreams, and opponents who cannot harm.",
+          "hi": "राहु: बंदूक वाला पहरेदार। धन, सच्चे सपने, विरोधी बेअसर।",
+          "source": "AS p228–229"
+        }
+      ]
+    },
+    {
+      "house": 4,
+      "planets": [],
+      "karak": [
+        "Mo"
+      ],
+      "waker": "Mo",
+      "sleeping": true,
+      "lines": [
+        {
+          "code": "empty",
+          "en": "Empty house: it gives the result of its own planet Moon, and planets that look at it.",
+          "hi": "खाली घर: इसका फल इसके कारक चंद्र और इस पर नज़र डालने वाले ग्रह देते हैं।",
+          "source": "AS p17–26"
+        },
+        {
+          "code": "sleeping",
+          "en": "Sleeping house: no planet and no aspect. Moon’s things wake it.",
+          "hi": "सोया घर: न ग्रह, न दृष्टि। चंद्र की चीज़ें इसे जगाती हैं।",
+          "source": "AS p26"
+        }
+      ]
+    },
+    {
+      "house": 5,
+      "planets": [
+        "Mo"
+      ],
+      "karak": [
+        "Ju"
+      ],
+      "waker": "Su",
+      "sleeping": false,
+      "lines": [
+        {
+          "code": "planet-Mo",
+          "en": "Moon: Mother’s milk for the children. Just and kind, with good health and faith.",
+          "hi": "चंद्र: संतान का दूध। इंसाफ़पसंद और दयालु, सेहत और धर्म अच्छे।",
+          "source": "AS p129–130"
+        }
+      ]
+    },
+    {
+      "house": 6,
+      "planets": [],
+      "karak": [
+        "Ke"
+      ],
+      "waker": "Ra",
+      "sleeping": false,
+      "lines": [
+        {
+          "code": "empty",
+          "en": "Empty house: it gives the result of its own planet Ketu, and planets that look at it.",
+          "hi": "खाली घर: इसका फल इसके कारक केतु और इस पर नज़र डालने वाले ग्रह देते हैं।",
+          "source": "AS p17–26"
+        },
+        {
+          "code": "aspect",
+          "en": "Venus looks here from house 2 (25%).",
+          "hi": "शुक्र खाना 2 से यहाँ देखता है (25%)।",
+          "source": "AS p27–29"
+        },
+        {
+          "code": "empty-6",
+          "en": "House 6 empty: planets in 2 and 12 decide it",
+          "hi": "खाना 6 खाली: खाना 2 और 12 के ग्रह फैसला करें",
+          "source": "AS p20"
+        }
+      ]
+    },
+    {
+      "house": 7,
+      "planets": [
+        "Sa"
+      ],
+      "karak": [
+        "Ve",
+        "Me"
+      ],
+      "waker": "Ve",
+      "sleeping": false,
+      "lines": [
+        {
+          "code": "planet-Sa",
+          "en": "Saturn: Pen of fate. A good livelihood, long journeys and a settled home.",
+          "hi": "शनि: किस्मत की क़लम। अच्छी रोज़ी, लंबे सफ़र, जमा हुआ घर।",
+          "source": "AS p213–215"
+        },
+        {
+          "code": "aspect",
+          "en": "Sun looks here from house 1 (100%).",
+          "hi": "सूर्य खाना 1 से यहाँ देखता है (100%)।",
+          "source": "AS p27–29"
+        },
+        {
+          "code": "aspect",
+          "en": "Mercury looks here from house 1 (100%).",
+          "hi": "बुध खाना 1 से यहाँ देखता है (100%)।",
+          "source": "AS p27–29"
+        }
+      ]
+    },
+    {
+      "house": 8,
+      "planets": [],
+      "karak": [
+        "Ma",
+        "Sa",
+        "Mo"
+      ],
+      "waker": "Mo",
+      "sleeping": true,
+      "lines": [
+        {
+          "code": "empty",
+          "en": "Empty house: it gives the result of its own planet Mars, Saturn, Moon, and planets that look at it.",
+          "hi": "खाली घर: इसका फल इसके कारक मंगल, शनि, चंद्र और इस पर नज़र डालने वाले ग्रह देते हैं।",
+          "source": "AS p17–26"
+        },
+        {
+          "code": "sleeping",
+          "en": "Sleeping house: no planet and no aspect. Moon’s things wake it.",
+          "hi": "सोया घर: न ग्रह, न दृष्टि। चंद्र की चीज़ें इसे जगाती हैं।",
+          "source": "AS p26"
+        },
+        {
+          "code": "empty-8",
+          "en": "House 8 empty: house 2 gives good results",
+          "hi": "खाना 8 खाली: खाना 2 शुभ",
+          "source": "AS p17"
+        }
+      ]
+    },
+    {
+      "house": 9,
+      "planets": [
+        "Ke"
+      ],
+      "karak": [
+        "Ju"
+      ],
+      "waker": "Ju",
+      "sleeping": false,
+      "lines": [
+        {
+          "code": "planet-Ke",
+          "en": "Ketu: Obedient son. Gold kept at home grows; children and wealth prosper.",
+          "hi": "केतु: आज्ञाकारी पुत्र। घर में रखा सोना बढ़े; संतान और धन फलें।",
+          "source": "AS p251–252"
+        },
+        {
+          "code": "aspect",
+          "en": "Jupiter looks here from house 3 (50%).",
+          "hi": "बृहस्पति खाना 3 से यहाँ देखता है (50%)।",
+          "source": "AS p27–29"
+        },
+        {
+          "code": "aspect",
+          "en": "Rahu looks here from house 3 (50%).",
+          "hi": "राहु खाना 3 से यहाँ देखता है (50%)।",
+          "source": "AS p27–29"
+        },
+        {
+          "code": "aspect",
+          "en": "Moon looks here from house 5 (50%).",
+          "hi": "चंद्र खाना 5 से यहाँ देखता है (50%)।",
+          "source": "AS p27–29"
+        }
+      ]
+    },
+    {
+      "house": 10,
+      "planets": [],
+      "karak": [
+        "Sa"
+      ],
+      "waker": "Sa",
+      "sleeping": true,
+      "lines": [
+        {
+          "code": "empty",
+          "en": "Empty house: it gives the result of its own planet Saturn, and planets that look at it.",
+          "hi": "खाली घर: इसका फल इसके कारक शनि और इस पर नज़र डालने वाले ग्रह देते हैं।",
+          "source": "AS p17–26"
+        },
+        {
+          "code": "sleeping",
+          "en": "Sleeping house: no planet and no aspect. Saturn’s things wake it.",
+          "hi": "सोया घर: न ग्रह, न दृष्टि। शनि की चीज़ें इसे जगाती हैं।",
+          "source": "AS p26"
+        },
+        {
+          "code": "empty-10",
+          "en": "House 10 empty: house 4's planets give little good",
+          "hi": "खाना 10 खाली: खाना 4 के ग्रह कम फल",
+          "source": "AS p22"
+        }
+      ]
+    },
+    {
+      "house": 11,
+      "planets": [
+        "Ma"
+      ],
+      "karak": [
+        "Ju"
+      ],
+      "waker": "Ju",
+      "sleeping": false,
+      "lines": [
+        {
+          "code": "planet-Ma",
+          "en": "Mars: Lion on a golden chain. Wealth at 24–28; honey keeps life sweet.",
+          "hi": "मंगल: सोने की ज़ंजीर में शेर। 24–28 में धन; शहद जीवन मीठा रखे।",
+          "source": "AS p176–177"
+        },
+        {
+          "code": "aspect",
+          "en": "Jupiter looks here from house 3 (50%).",
+          "hi": "बृहस्पति खाना 3 से यहाँ देखता है (50%)।",
+          "source": "AS p27–29"
+        },
+        {
+          "code": "aspect",
+          "en": "Rahu looks here from house 3 (50%).",
+          "hi": "राहु खाना 3 से यहाँ देखता है (50%)।",
+          "source": "AS p27–29"
+        }
+      ]
+    },
+    {
+      "house": 12,
+      "planets": [],
+      "karak": [
+        "Ju",
+        "Ra"
+      ],
+      "waker": "Ke",
+      "sleeping": true,
+      "lines": [
+        {
+          "code": "empty",
+          "en": "Empty house: it gives the result of its own planet Jupiter, Rahu, and planets that look at it.",
+          "hi": "खाली घर: इसका फल इसके कारक बृहस्पति, राहु और इस पर नज़र डालने वाले ग्रह देते हैं।",
+          "source": "AS p17–26"
+        },
+        {
+          "code": "sleeping",
+          "en": "Sleeping house: no planet and no aspect. Ketu’s things wake it.",
+          "hi": "सोया घर: न ग्रह, न दृष्टि। केतु की चीज़ें इसे जगाती हैं।",
+          "source": "AS p26"
+        }
+      ]
+    }
+  ],
+  "kismat": [
+    {
+      "code": "fortune-birth",
+      "en": "Sun — gives exalted results",
+      "hi": "सूर्य — उच्च फल देने वाला",
+      "source": "AS p389–390"
+    },
+    {
+      "code": "fortune-age",
+      "en": "Fortune wakes with a government job, or after age 22.",
+      "hi": "भाग्योदय: सरकारी नौकरी मिलने पर या 22 साल के बाद।",
+      "source": "AS p27, p43"
+    },
+    {
+      "code": "fortune-moon",
+      "en": "Moon chart: Moon — strongest in the closed fist (1, 4, 7, 10)",
+      "hi": "चंद्र कुंडली: चंद्र — बंद मुट्ठी (1, 4, 7, 10) में सबसे बली",
+      "source": "AS p39"
+    },
+    {
+      "code": "fist",
+      "en": "Brought from birth (closed fist): Sun, Mercury, Saturn.",
+      "hi": "जन्म से साथ लाए (बंद मुट्ठी): सूर्य, बुध, शनि।",
+      "source": "AS p63"
+    },
+    {
+      "code": "house-9",
+      "en": "House 9, where fortune starts, holds Ketu.",
+      "hi": "खाना 9 (भाग्य की शुरुआत) में केतु।",
+      "source": "AS p14, p389"
+    }
+  ],
+  "dhokha": [
+    {
+      "code": "dhokha",
+      "en": "Moon (house 5) can deceive Venus (house 2).",
+      "hi": "चंद्र (खाना 5) शुक्र (खाना 2) को धोखा दे सकता है।",
+      "source": "AS p30–31"
+    },
+    {
+      "code": "dhokha-year",
+      "en": "The deceit planet of each year comes with the yearly chart (varshphal).",
+      "hi": "हर साल का धोखे का ग्रह वर्षफल के साथ आएगा।",
+      "source": "AS p22"
+    }
+  ],
+  "soya": [
+    {
+      "code": "sleeping-Ve",
+      "en": "Venus (house 2) is asleep; it wakes by marriage, or after age 25.",
+      "hi": "शुक्र (खाना 2) सोया है; जागेगा: विवाह के बाद या 25 साल के बाद।",
+      "source": "AS p27"
+    },
+    {
+      "code": "sleeping-house-4",
+      "en": "House 4 is asleep; Moon’s things wake it.",
+      "hi": "खाना 4 सोया है; चंद्र की चीज़ें इसे जगाती हैं।",
+      "source": "AS p26"
+    },
+    {
+      "code": "sleeping-house-8",
+      "en": "House 8 is asleep; Moon’s things wake it.",
+      "hi": "खाना 8 सोया है; चंद्र की चीज़ें इसे जगाती हैं।",
+      "source": "AS p26"
+    },
+    {
+      "code": "sleeping-house-10",
+      "en": "House 10 is asleep; Saturn’s things wake it.",
+      "hi": "खाना 10 सोया है; शनि की चीज़ें इसे जगाती हैं।",
+      "source": "AS p26"
+    },
+    {
+      "code": "sleeping-house-12",
+      "en": "House 12 is asleep; Ketu’s things wake it.",
+      "hi": "खाना 12 सोया है; केतु की चीज़ें इसे जगाती हैं।",
+      "source": "AS p26"
+    }
+  ],
+  "drishti": [
+    {
+      "code": "drishti-Su-Sa",
+      "en": "Sun (1) looks at Saturn (7) at 100% — enemies: friction.",
+      "hi": "सूर्य (1) की 100% नज़र शनि (7) पर — शत्रु: टकराव।",
+      "source": "AS p27–29"
+    },
+    {
+      "code": "drishti-Me-Sa",
+      "en": "Mercury (1) looks at Saturn (7) at 100% — friends: they help.",
+      "hi": "बुध (1) की 100% नज़र शनि (7) पर — मित्र: मदद करें।",
+      "source": "AS p27–29"
+    },
+    {
+      "code": "drishti-Ju-Ke",
+      "en": "Jupiter (3) looks at Ketu (9) at 50% — neutral.",
+      "hi": "बृहस्पति (3) की 50% नज़र केतु (9) पर — सम।",
+      "source": "AS p27–29"
+    },
+    {
+      "code": "drishti-Ra-Ke",
+      "en": "Rahu (3) looks at Ketu (9) at 50% — friends: they help.",
+      "hi": "राहु (3) की 50% नज़र केतु (9) पर — मित्र: मदद करें।",
+      "source": "AS p27–29"
+    },
+    {
+      "code": "drishti-Ju-Ma",
+      "en": "Jupiter (3) looks at Mars (11) at 50% — friends: they help.",
+      "hi": "बृहस्पति (3) की 50% नज़र मंगल (11) पर — मित्र: मदद करें।",
+      "source": "AS p27–29"
+    },
+    {
+      "code": "drishti-Ra-Ma",
+      "en": "Rahu (3) looks at Mars (11) at 50% — enemies: friction.",
+      "hi": "राहु (3) की 50% नज़र मंगल (11) पर — शत्रु: टकराव।",
+      "source": "AS p27–29"
+    },
+    {
+      "code": "drishti-Mo-Ke",
+      "en": "Moon (5) looks at Ketu (9) at 50% — enemies: friction.",
+      "hi": "चंद्र (5) की 50% नज़र केतु (9) पर — शत्रु: टकराव।",
+      "source": "AS p27–29"
+    }
+  ],
+  "notes": [
+    {
+      "code": "pred-soft",
+      "en": "Readings show tendencies from Lal Kitab, in gentle words; they are not fixed verdicts.",
+      "hi": "ये फल लाल किताब के रुझान हैं, नरम शब्दों में; पक्का फ़ैसला नहीं।",
+      "source": ""
+    },
+    {
+      "code": "pred-source",
+      "en": "Paraphrased from Arun Sanhita (Lal Kitab) and the Lal Kitab booklet; page cites are given.",
+      "hi": "अरुण संहिता (लाल किताब) और लाल किताब पुस्तिका से अपने शब्दों में; पृष्ठ दिए गए हैं।",
+      "source": ""
+    }
+  ]
+}
