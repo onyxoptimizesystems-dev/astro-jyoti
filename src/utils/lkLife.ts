@@ -1,5 +1,6 @@
 import type {
   LkCombo,
+  LkGroupReading,
   LkLife,
   LkPairReading,
   LkRajYoga,
@@ -7,11 +8,34 @@ import type {
 import { grahaName } from './kpPromises';
 import { bi, KundaliLang } from './kundaliYogas';
 
-/** "House 1 · Sun and Mercury" */
-export const lkComboTitle = (c: LkCombo, lang: KundaliLang) =>
-  `${bi(lang, `House ${c.house}`, `खाना ${c.house}`)} · ${c.planets
-    .map(g => grahaName(g, lang))
-    .join(bi(lang, ' and ', ' और '))}`;
+/** "House 1 · Sun and Mercury", "House 4 · Sun, Moon and Mercury" */
+export function lkComboTitle(c: LkCombo, lang: KundaliLang) {
+  const names = c.planets.map(g => grahaName(g, lang));
+  const list = `${names.slice(0, -1).join(', ')}${bi(lang, ' and ', ' और ')}${
+    names[names.length - 1]
+  }`;
+  return `${bi(lang, `House ${c.house}`, `खाना ${c.house}`)} · ${list}`;
+}
+
+/** "Sun + Moon + Venus together" */
+export const lkGroupTitle = (g: LkGroupReading, lang: KundaliLang) =>
+  `${g.planets.map(x => grahaName(x, lang)).join(' + ')} ${bi(
+    lang,
+    'together',
+    'एक साथ',
+  )}`;
+
+/** Badge label and tone for a group's state. */
+export function lkGroupState(
+  state: LkGroupReading['state'],
+  lang: KundaliLang,
+): { label: string; tone: 'success' | 'warning' | 'danger' } {
+  if (state === 'good')
+    return { label: bi(lang, 'Good', 'नेक'), tone: 'success' };
+  if (state === 'mixed')
+    return { label: bi(lang, 'Mixed', 'मिला-जुला'), tone: 'warning' };
+  return { label: bi(lang, 'Troubled', 'मंदा'), tone: 'danger' };
+}
 
 /** "Sun + Mercury · friends · good state" */
 export function lkPairSubtitle(p: LkPairReading, lang: KundaliLang) {

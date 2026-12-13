@@ -1449,10 +1449,19 @@ export interface LkRajYoga {
   rest: number[] | null;
 }
 
+/** Three or more planets sharing a house, read for that house (AS p325–336). */
+export interface LkGroupReading {
+  planets: GrahaCode[];
+  state: 'good' | 'mixed' | 'troubled';
+  lines: LkText[];
+  source: string;
+}
+
 /** P5: planets sharing one house. */
 export interface LkCombo {
   house: number;
   planets: GrahaCode[];
+  groups: LkGroupReading[];
   pairs: LkPairReading[];
   note: LkText | null;
 }

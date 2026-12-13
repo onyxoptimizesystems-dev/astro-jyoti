@@ -23,6 +23,7 @@ import {
   lkWealthLines,
 } from '@/utils/lkLife';
 import { colors, spacing } from '@/utils/theme';
+import { LkGroupBlock } from './LkGroupBlock';
 import { LkLinesCard } from './LkLinesCard';
 
 interface LkLifeViewProps {
@@ -110,6 +111,9 @@ function Pairs({ l, lang }: PartProps) {
               {lkText(c.note, lang)}
             </AppText>
           )}
+          {c.groups.map(g => (
+            <LkGroupBlock key={g.planets.join('-')} g={g} lang={lang} />
+          ))}
           {c.pairs.map(p => (
             <View key={p.planets.join('-')} style={styles.pair}>
               <View style={styles.row}>

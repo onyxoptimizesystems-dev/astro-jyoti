@@ -2,6 +2,8 @@ import sample from '@/data/astrology/sample-lal-kitab-life.json';
 import type { LkLife } from '@/services/api/modules/astrology';
 import {
   lkComboTitle,
+  lkGroupState,
+  lkGroupTitle,
   lkHouseLine,
   lkMarriageYears,
   lkPairSubtitle,
@@ -15,10 +17,42 @@ describe('lkLife', () => {
   it('titles a combination by house and planets', () => {
     expect(
       lkComboTitle(
-        { house: 1, planets: ['Su', 'Me'], pairs: [], note: null },
+        {
+          house: 1,
+          planets: ['Su', 'Me'],
+          groups: [],
+          pairs: [],
+          note: null,
+        },
         'en',
       ),
     ).toBe('House 1 · Sun and Mercury');
+    expect(
+      lkComboTitle(
+        {
+          house: 4,
+          planets: ['Su', 'Mo', 'Me'],
+          groups: [],
+          pairs: [],
+          note: null,
+        },
+        'en',
+      ),
+    ).toBe('House 4 · Sun, Moon and Mercury');
+  });
+
+  it('titles a group and labels its state', () => {
+    const g = {
+      planets: ['Su' as const, 'Mo' as const, 'Ve' as const],
+      state: 'mixed' as const,
+      lines: [],
+      source: 'AS p328',
+    };
+    expect(lkGroupTitle(g, 'en')).toBe('Sun + Moon + Venus together');
+    expect(lkGroupState(g.state, 'en')).toEqual({
+      label: 'Mixed',
+      tone: 'warning',
+    });
   });
 
   it('describes a pair with friendship and state', () => {
