@@ -182,6 +182,42 @@ export const KUNDALI_MENU: KundaliMenuSection[] = [
         action: { kind: 'lalKitab', section: 'rinPitri' },
       },
       {
+        id: 'lalKitabVarshphal',
+        label: 'Lal Kitab varshphal',
+        labelHi: 'लाल किताब वर्षफल',
+        action: { kind: 'lalKitab', section: 'varshphal' },
+      },
+      {
+        id: 'lalKitabCombos',
+        label: 'Lal Kitab planets together',
+        labelHi: 'लाल किताब ग्रहों का योग',
+        action: { kind: 'lalKitab', section: 'combinations' },
+      },
+      {
+        id: 'lalKitabLife',
+        label: 'Lal Kitab life areas',
+        labelHi: 'लाल किताब जीवन के क्षेत्र',
+        action: { kind: 'lalKitab', section: 'lifeAreas' },
+      },
+      {
+        id: 'lalKitabMakaan',
+        label: 'Lal Kitab house (makaan)',
+        labelHi: 'लाल किताब मकान',
+        action: { kind: 'lalKitab', section: 'makaan' },
+      },
+      {
+        id: 'lalKitabCorrection',
+        label: 'Lal Kitab chart check (palm, life)',
+        labelHi: 'लाल किताब कुंडली जाँच (हस्त, जीवन)',
+        action: { kind: 'lalKitab', section: 'correction' },
+      },
+      {
+        id: 'lalKitabMind',
+        label: 'Lal Kitab mind profile',
+        labelHi: 'लाल किताब दिमाग़ी खाने',
+        action: { kind: 'lalKitab', section: 'mind' },
+      },
+      {
         id: 'lalKitabPlanets',
         label: 'Lal Kitab planets',
         labelHi: 'लाल किताब ग्रह',

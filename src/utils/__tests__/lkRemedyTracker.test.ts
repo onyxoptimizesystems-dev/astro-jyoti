@@ -75,6 +75,6 @@ describe('Lal Kitab remedies sample', () => {
       expect(lkSteps(p.steps, 'hi').length).toBeGreaterThan(0);
       expect(p.days).toBe(43);
     }
-    expect(r.rinPitri.map(d => d.planet)).toEqual(['Ju', 'Ma', 'Sa']);
+    expect(r.rinPitri.map(d => d.planet)).toEqual(['Ma', 'Sa']);
   });
 });

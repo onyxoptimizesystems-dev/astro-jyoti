@@ -1,0 +1,794 @@
+{
+ "profileId": "bp_self",
+ "name": "Aarav Sharma",
+ "saturn": {
+  "house": 7,
+  "text": {
+   "en": "Many new houses come and are good; if they start to be sold, keeping the oldest house’s threshold brings things back.",
+   "hi": "नए मकान बहुत मिलेंगे जो शुभ होंगे; यदि बिकने लगें तो सबसे पुराने मकान की दहलीज़ क़ायम रखें, सब वापस मिलेगा।"
+  },
+  "note": {
+   "en": "A house shows its effect 3 or 18 years after the foundation is laid.",
+   "hi": "नींव रखने के 3 या 18 साल बाद मकान अपना असर ज़रूर देता है।"
+  },
+  "source": "AS p420–421"
+ },
+ "rooms": [
+  {
+   "house": 1,
+   "side": "right",
+   "planets": [
+    {
+     "code": "Su",
+     "tone": "good"
+    },
+    {
+     "code": "Me",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "house": 2,
+   "side": "right",
+   "planets": [
+    {
+     "code": "Ve",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "house": 3,
+   "side": "right",
+   "planets": [
+    {
+     "code": "Ju",
+     "tone": "mixed"
+    },
+    {
+     "code": "Ra",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "house": 5,
+   "side": "right",
+   "planets": [
+    {
+     "code": "Mo",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "house": 7,
+   "side": "right",
+   "planets": [
+    {
+     "code": "Sa",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "house": 9,
+   "side": "right",
+   "planets": [
+    {
+     "code": "Ke",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "house": 11,
+   "side": "left",
+   "planets": [
+    {
+     "code": "Ma",
+     "tone": "mixed"
+    }
+   ]
+  }
+ ],
+ "roomNote": {
+  "en": "Entering by the main door, planets in houses 1–9 sit on the right side and those in 10–12 on the left. Keep a planet’s things in its own part of the house; keep a troubled planet’s things out of it.",
+  "hi": "मुख्य दरवाज़े से दाखिल होते समय खाना 1–9 के ग्रह दाईं ओर और 10–12 के बाईं ओर बैठते हैं। ग्रह की चीज़ें उसके हिस्से में रखें; मंदे ग्रह की चीज़ें उस हिस्से में न रखें।"
+ },
+ "seats": [
+  {
+   "dir": "nw",
+   "place": {
+    "en": "North-west",
+    "hi": "उत्तर-पश्चिम"
+   },
+   "ruler": "Ju",
+   "houses": [
+    2
+   ],
+   "suits": {
+    "en": "Guests",
+    "hi": "मेहमान"
+   },
+   "allows": null,
+   "hostile": [
+    "Me",
+    "Ve"
+   ],
+   "planets": [
+    {
+     "code": "Ve",
+     "house": 2,
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "dir": "n",
+   "place": {
+    "en": "North",
+    "hi": "उत्तर"
+   },
+   "ruler": "Ke",
+   "houses": [
+    6
+   ],
+   "suits": null,
+   "allows": null,
+   "hostile": [
+    "Mo",
+    "Ma"
+   ],
+   "planets": []
+  },
+  {
+   "dir": "ne",
+   "place": {
+    "en": "North-east",
+    "hi": "उत्तर-पूर्व"
+   },
+   "ruler": "Mo",
+   "houses": [
+    4
+   ],
+   "suits": {
+    "en": "Water, worship, milk, peace",
+    "hi": "पानी, पूजा-पाठ, दूध, शांति"
+   },
+   "allows": null,
+   "hostile": [
+    "Me",
+    "Ve",
+    "Sa",
+    "Ke"
+   ],
+   "planets": []
+  },
+  {
+   "dir": "w",
+   "place": {
+    "en": "West",
+    "hi": "पश्चिम"
+   },
+   "ruler": "Sa",
+   "houses": [
+    10,
+    11
+   ],
+   "suits": null,
+   "allows": null,
+   "hostile": [
+    "Su",
+    "Mo",
+    "Ma"
+   ],
+   "planets": [
+    {
+     "code": "Ma",
+     "house": 11,
+     "tone": "mixed"
+    }
+   ]
+  },
+  {
+   "dir": "c",
+   "place": {
+    "en": "Centre",
+    "hi": "बीच"
+   },
+   "ruler": "Me",
+   "houses": [
+    9
+   ],
+   "suits": {
+    "en": "Open space",
+    "hi": "खुली जगह"
+   },
+   "allows": null,
+   "hostile": [
+    "Mo",
+    "Ma",
+    "Ju"
+   ],
+   "planets": [
+    {
+     "code": "Ke",
+     "house": 9,
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "dir": "e",
+   "place": {
+    "en": "East",
+    "hi": "पूर्व"
+   },
+   "ruler": "Su",
+   "houses": [
+    1,
+    5
+   ],
+   "suits": null,
+   "allows": null,
+   "hostile": [
+    "Ve",
+    "Sa",
+    "Ra"
+   ],
+   "planets": [
+    {
+     "code": "Su",
+     "house": 1,
+     "tone": "good"
+    },
+    {
+     "code": "Mo",
+     "house": 5,
+     "tone": "good"
+    },
+    {
+     "code": "Me",
+     "house": 1,
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "dir": "sw",
+   "place": {
+    "en": "South-west",
+    "hi": "दक्षिण-पश्चिम"
+   },
+   "ruler": "Ve",
+   "houses": [
+    7
+   ],
+   "suits": {
+    "en": "Wealth",
+    "hi": "धन"
+   },
+   "allows": {
+    "en": "gold and silver",
+    "hi": "सोना-चाँदी"
+   },
+   "hostile": [
+    "Su",
+    "Mo",
+    "Ju",
+    "Ra"
+   ],
+   "planets": [
+    {
+     "code": "Sa",
+     "house": 7,
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "dir": "s",
+   "place": {
+    "en": "South",
+    "hi": "दक्षिण"
+   },
+   "ruler": "Ma",
+   "houses": [
+    3,
+    8
+   ],
+   "suits": null,
+   "allows": null,
+   "hostile": [
+    "Me",
+    "Sa",
+    "Ra",
+    "Ke"
+   ],
+   "planets": [
+    {
+     "code": "Ju",
+     "house": 3,
+     "tone": "mixed"
+    },
+    {
+     "code": "Ra",
+     "house": 3,
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "dir": "se",
+   "place": {
+    "en": "South-east",
+    "hi": "दक्षिण-पूर्व"
+   },
+   "ruler": "Ra",
+   "houses": [
+    12
+   ],
+   "suits": {
+    "en": "Fire",
+    "hi": "आग"
+   },
+   "allows": null,
+   "hostile": [
+    "Su",
+    "Ma",
+    "Ve"
+   ],
+   "planets": []
+  }
+ ],
+ "seatLines": [],
+ "courtyards": [
+  {
+   "house": 1,
+   "planets": [
+    "Su",
+    "Me"
+   ],
+   "courtyard": 7,
+   "courtyardPlanets": [
+    "Sa"
+   ],
+   "judges": [
+    {
+     "code": "Ma",
+     "house": 11,
+     "tone": "mixed"
+    }
+   ],
+   "text": {
+    "en": "House 1 (the Sun and Mercury): its courtyard is house 7, with Saturn. The final say is with Mars (house 11, mixed).",
+    "hi": "खाना 1 (सूर्य और बुध): इसका आँगन खाना 7 है, जहाँ शनि है। आख़िरी फ़ैसला मंगल (खाना 11, मिला-जुला) का।"
+   }
+  },
+  {
+   "house": 2,
+   "planets": [
+    "Ve"
+   ],
+   "courtyard": 8,
+   "courtyardPlanets": [],
+   "judges": [
+    {
+     "code": "Mo",
+     "house": 5,
+     "tone": "good"
+    }
+   ],
+   "text": {
+    "en": "House 2 (Venus): its courtyard is house 8, which is empty. The final say is with the Moon (house 5, well placed).",
+    "hi": "खाना 2 (शुक्र): इसका आँगन खाना 8 है, जो खाली है। आख़िरी फ़ैसला चंद्र (खाना 5, अच्छा) का।"
+   }
+  },
+  {
+   "house": 3,
+   "planets": [
+    "Ju",
+    "Ra"
+   ],
+   "courtyard": 11,
+   "courtyardPlanets": [
+    "Ma"
+   ],
+   "judges": [
+    {
+     "code": "Su",
+     "house": 1,
+     "tone": "good"
+    }
+   ],
+   "text": {
+    "en": "House 3 (Jupiter and Rahu): its courtyard is house 11, with Mars. The final say is with the Sun (house 1, well placed).",
+    "hi": "खाना 3 (बृहस्पति और राहु): इसका आँगन खाना 11 है, जहाँ मंगल है। आख़िरी फ़ैसला सूर्य (खाना 1, अच्छा) का।"
+   }
+  },
+  {
+   "house": 5,
+   "planets": [
+    "Mo"
+   ],
+   "courtyard": 9,
+   "courtyardPlanets": [
+    "Ke"
+   ],
+   "judges": [
+    {
+     "code": "Mo",
+     "house": 5,
+     "tone": "good"
+    }
+   ],
+   "text": {
+    "en": "House 5 (the Moon): its courtyard is house 9, with Ketu. The final say is with the Moon (house 5, well placed).",
+    "hi": "खाना 5 (चंद्र): इसका आँगन खाना 9 है, जहाँ केतु है। आख़िरी फ़ैसला चंद्र (खाना 5, अच्छा) का।"
+   }
+  },
+  {
+   "house": 7,
+   "planets": [
+    "Sa"
+   ],
+   "courtyard": 1,
+   "courtyardPlanets": [
+    "Su",
+    "Me"
+   ],
+   "judges": [
+    {
+     "code": "Ke",
+     "house": 9,
+     "tone": "good"
+    }
+   ],
+   "text": {
+    "en": "House 7 (Saturn): its courtyard is house 1, with the Sun and Mercury. The final say is with Ketu (house 9, well placed).",
+    "hi": "खाना 7 (शनि): इसका आँगन खाना 1 है, जहाँ सूर्य और बुध हैं। आख़िरी फ़ैसला केतु (खाना 9, अच्छा) का।"
+   }
+  },
+  {
+   "house": 9,
+   "planets": [
+    "Ke"
+   ],
+   "courtyard": 5,
+   "courtyardPlanets": [
+    "Mo"
+   ],
+   "judges": [
+    {
+     "code": "Ma",
+     "house": 11,
+     "tone": "mixed"
+    }
+   ],
+   "text": {
+    "en": "House 9 (Ketu): its courtyard is house 5, with the Moon. The final say is with Mars (house 11, mixed).",
+    "hi": "खाना 9 (केतु): इसका आँगन खाना 5 है, जहाँ चंद्र है। आख़िरी फ़ैसला मंगल (खाना 11, मिला-जुला) का।"
+   }
+  },
+  {
+   "house": 11,
+   "planets": [
+    "Ma"
+   ],
+   "courtyard": 3,
+   "courtyardPlanets": [
+    "Ju",
+    "Ra"
+   ],
+   "judges": [
+    {
+     "code": "Sa",
+     "house": 7,
+     "tone": "good"
+    }
+   ],
+   "text": {
+    "en": "House 11 (Mars): its courtyard is house 3, with Jupiter and Rahu. The final say is with Saturn (house 7, well placed).",
+    "hi": "खाना 11 (मंगल): इसका आँगन खाना 3 है, जहाँ बृहस्पति और राहु हैं। आख़िरी फ़ैसला शनि (खाना 7, अच्छा) का।"
+   }
+  }
+ ],
+ "chartLines": [
+  {
+   "code": "mk-own",
+   "en": "The house you build yourself carries the nature of Sun and Mercury (house 1).",
+   "hi": "खुद बनाया मकान सूर्य और बुध (खाना 1) के स्वभाव का होगा।",
+   "source": "AS p64"
+  },
+  {
+   "code": "mk-ancestral",
+   "en": "The ancestral house carries the nature of Ketu (house 9).",
+   "hi": "पुश्तैनी मकान केतु (खाना 9) के स्वभाव का होगा।",
+   "source": "AS p64"
+  }
+ ],
+ "checklistSource": "AS p370–371",
+ "checklist": [
+  {
+   "code": "ju-corner",
+   "planet": "Ju",
+   "text": {
+    "en": "Courtyard in a corner of the house",
+    "hi": "घर के एक कोने में आँगन"
+   }
+  },
+  {
+   "code": "ju-peepal",
+   "planet": "Ju",
+   "text": {
+    "en": "A peepal tree or a temple nearby",
+    "hi": "पास में पीपल का पेड़ या मंदिर"
+   }
+  },
+  {
+   "code": "su-east",
+   "planet": "Su",
+   "text": {
+    "en": "Main door facing east",
+    "hi": "मुख्य दरवाज़ा पूर्व की ओर"
+   }
+  },
+  {
+   "code": "su-court",
+   "planet": "Su",
+   "text": {
+    "en": "Courtyard in the middle of the house",
+    "hi": "घर के बीच में आँगन"
+   }
+  },
+  {
+   "code": "mo-water",
+   "planet": "Mo",
+   "text": {
+    "en": "A well, hand-pump or flowing water within 24 steps",
+    "hi": "24 कदम के अंदर कुआँ, नल या बहता पानी"
+   }
+  },
+  {
+   "code": "ve-beam",
+   "planet": "Ve",
+   "text": {
+    "en": "Roof beams run north–south",
+    "hi": "छत की कड़ियाँ उत्तर–दक्षिण दिशा में"
+   }
+  },
+  {
+   "code": "ve-raw",
+   "planet": "Ve",
+   "text": {
+    "en": "Some unpaved (kachcha) ground or wall",
+    "hi": "कुछ कच्ची ज़मीन या कच्ची दीवार"
+   }
+  },
+  {
+   "code": "ve-lime",
+   "planet": "Ve",
+   "text": {
+    "en": "Walls finished in white lime",
+    "hi": "दीवारों पर सफ़ेद चूना"
+   }
+  },
+  {
+   "code": "ma-door",
+   "planet": "Ma",
+   "text": {
+    "en": "Doors on the north–south line",
+    "hi": "दरवाज़े उत्तर–दक्षिण की रेखा पर"
+   }
+  },
+  {
+   "code": "mab-south",
+   "planet": "Ma",
+   "text": {
+    "en": "The only door faces south",
+    "hi": "दरवाज़ा केवल दक्षिण की ओर"
+   }
+  },
+  {
+   "code": "mab-near",
+   "planet": "Ma",
+   "text": {
+    "en": "Heavy tree shade, a sweet-maker’s oven or a cremation ground nearby",
+    "hi": "घना पेड़ का साया, हलवाई की भट्टी या श्मशान पास में"
+   }
+  },
+  {
+   "code": "me-open",
+   "planet": "Me",
+   "text": {
+    "en": "Open on all sides",
+    "hi": "चारों ओर से खुला"
+   }
+  },
+  {
+   "code": "me-trees",
+   "planet": "Me",
+   "text": {
+    "en": "Broad-leaved trees around the house",
+    "hi": "घर के आसपास चौड़े पत्तों वाले पेड़"
+   }
+  },
+  {
+   "code": "sa-west",
+   "planet": "Sa",
+   "text": {
+    "en": "Main door facing west",
+    "hi": "मुख्य दरवाज़ा पश्चिम की ओर"
+   }
+  },
+  {
+   "code": "sa-dark",
+   "planet": "Sa",
+   "text": {
+    "en": "The last room on the right is dark",
+    "hi": "दाईं ओर का आख़िरी कमरा अँधेरा"
+   }
+  },
+  {
+   "code": "sa-wood",
+   "planet": "Sa",
+   "text": {
+    "en": "An old shisham or kikar wood threshold",
+    "hi": "शीशम या कीकर की पुरानी दहलीज़"
+   }
+  },
+  {
+   "code": "ra-pit",
+   "planet": "Ra",
+   "text": {
+    "en": "A hidden pit on the right at the entrance",
+    "hi": "प्रवेश पर दाईं ओर छिपा गड्ढा"
+   }
+  },
+  {
+   "code": "ra-drain",
+   "planet": "Ra",
+   "text": {
+    "en": "Water drains out under the threshold",
+    "hi": "दहलीज़ के नीचे से पानी निकलता है"
+   }
+  },
+  {
+   "code": "ra-roof",
+   "planet": "Ra",
+   "text": {
+    "en": "The roof has been changed or rebuilt",
+    "hi": "छत बदली या दोबारा बनी है"
+   }
+  },
+  {
+   "code": "ra-smoke",
+   "planet": "Ra",
+   "text": {
+    "en": "A grain-roaster’s oven or a smoky pit nearby",
+    "hi": "पास में भड़भूंजे की भट्टी या धुएँ वाला गड्ढा"
+   }
+  },
+  {
+   "code": "ke-corner",
+   "planet": "Ke",
+   "text": {
+    "en": "A corner house, open on three sides",
+    "hi": "कोने का घर, तीन तरफ़ से खुला"
+   }
+  }
+ ],
+ "signs": [],
+ "door": null,
+ "plot": null,
+ "measures": [],
+ "beams": null,
+ "practices": [
+  {
+   "text": {
+    "en": "Sleep with your head to the east; feet to the south or east is not good.",
+    "hi": "सिर पूर्व की ओर रखकर सोएँ; पैर दक्षिण या पूर्व की ओर अच्छे नहीं।"
+   },
+   "source": "AS p423"
+  },
+  {
+   "text": {
+    "en": "Fire (kitchen) in the south or south-east; water and worship in the north-east; wealth in the south or south-west; guests in the north-west.",
+    "hi": "आग (रसोई) दक्षिण या दक्षिण-पूर्व में; पानी और पूजा उत्तर-पूर्व में; धन दक्षिण या दक्षिण-पश्चिम में; मेहमान उत्तर-पश्चिम में।"
+   },
+   "source": "AS p423–424"
+  },
+  {
+   "text": {
+    "en": "Do not keep an iron safe in the north-east (Moon’s corner).",
+    "hi": "उत्तर-पूर्व (चंद्र का कोना) में लोहे की तिजोरी न रखें।"
+   },
+   "source": "AS p424"
+  },
+  {
+   "text": {
+    "en": "Keep the last room on the right dark; no skylight there. Build the new roof before removing the old one.",
+    "hi": "दाईं ओर का आख़िरी कमरा अँधेरा रखें; उसमें रोशनदान नहीं। पुरानी छत हटाने से पहले नई छत बनाएँ।"
+   },
+   "source": "AS p399"
+  },
+  {
+   "text": {
+    "en": "Never leave hidden pits empty; keep almonds, dried dates, a coconut or a sweet in them.",
+    "hi": "छिपे गड्ढे खाली न छोड़ें; उनमें बादाम, छुहारे, नारियल या मिठाई रखें।"
+   },
+   "source": "AS p399"
+  },
+  {
+   "text": {
+    "en": "Keep a little unpaved (kachcha) ground in the house.",
+    "hi": "घर में थोड़ी कच्ची ज़मीन रखें।"
+   },
+   "source": "AS p399"
+  },
+  {
+   "text": {
+    "en": "No full idol temple at home; pictures are fine.",
+    "hi": "घर में मूर्तियों वाला पूरा मंदिर न रखें; तस्वीरें ठीक हैं।"
+   },
+   "source": "AS p399"
+  },
+  {
+   "text": {
+    "en": "A peepal near the house: serve it and water its roots. A well nearby: pour in a little milk with respect.",
+    "hi": "घर के पास पीपल हो तो उसकी सेवा करें और जड़ों में पानी डालें। पास में कुआँ हो तो श्रद्धा से थोड़ा दूध डालें।"
+   },
+   "source": "AS p424"
+  },
+  {
+   "text": {
+    "en": "A kikar tree at home: water it before sunrise every Saturday for 40 days.",
+    "hi": "घर में कीकर का पेड़ हो तो 40 दिन हर शनिवार सूरज निकलने से पहले पानी डालें।"
+   },
+   "source": "AS p424"
+  },
+  {
+   "text": {
+    "en": "Before laying the foundation, bury a vessel of Moon’s things (milk, rice, silver) in a water-ringed spot of the plot for 40–43 days; if bad signs come, dig it out and float it in flowing water.",
+    "hi": "नींव से पहले प्लॉट में पानी का घेरा बनाकर चंद्र की चीज़ों (दूध, चावल, चाँदी) से भरा बर्तन 40–43 दिन दबाएँ; मंदे संकेत आएँ तो निकालकर बहते पानी में बहा दें।"
+   },
+   "source": "AS p420"
+  },
+  {
+   "text": {
+    "en": "A house built entirely in Pushya nakshatra is the best; give charity when it is finished.",
+    "hi": "पूरा का पूरा पुष्य नक्षत्र में बना मकान अति उत्तम; पूरा होने पर ख़ैरात करें।"
+   },
+   "source": "AS p420"
+  },
+  {
+   "text": {
+    "en": "Wind entering straight from a road, or a house at the end of a dead-end lane, is not good for the children.",
+    "hi": "सड़क से सीधी आती हवा, या बंद गली का आख़िरी मकान, बच्चों के लिए अच्छा नहीं।"
+   },
+   "source": "AS p423–424"
+  }
+ ],
+ "notes": [
+  {
+   "code": "mk-vastu",
+   "en": "These are Lal Kitab house rules; the Vastu module reads the house plan by its own rules.",
+   "hi": "ये लाल किताब के मकान नियम हैं; वास्तु मॉड्यूल नक्शे को अपने नियमों से पढ़ता है।",
+   "source": "AS p419–424"
+  },
+  {
+   "code": "mk-measure",
+   "en": "Measure each room inside the walls in your own hand-length (elbow to fingertip). A house wide at the back and narrow at the front (cow-mouth) is also good.",
+   "hi": "हर कमरे को दीवारों के अंदर से अपने हाथ (कोहनी से उँगली के सिरे तक) से नापें। पीछे से चौड़ा और आगे से तंग (गऊमुखी) मकान भी अच्छा है।",
+   "source": "AS p422–423"
+  },
+  {
+   "code": "mk-seats",
+   "en": "Every direction of a home is the fixed seat of one planet. Things of a planet hostile to it spoil that corner; the book’s example is an iron safe in the Moon’s north-east.",
+   "hi": "मकान की हर दिशा किसी एक ग्रह की पक्की जगह है। उसके शत्रु ग्रह की चीज़ें वहाँ रखने से उसका फल मंदा होता है; किताब का उदाहरण: चंद्र के उत्तर-पूर्व में लोहे की तिजोरी।",
+   "source": "AS p65, p424"
+  }
+ ]
+}

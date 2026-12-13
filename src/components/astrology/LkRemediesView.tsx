@@ -61,19 +61,15 @@ export function LkRemediesView({
 const lines = (notes: LkNote[], lang: KundaliLang) =>
   notes.map(n => noteText(n, lang));
 
-function Remedies({
-  r,
-  lang,
-  tracker,
-}: {
-  r: LkRemedies;
-  lang: KundaliLang;
-  tracker: LkRemedyTracker;
-}) {
-  const today = new Date();
+/** Start button for a remedy card: one tracked remedy at a time. */
+export function remedyAction(
+  tracker: LkRemedyTracker,
+  lang: KundaliLang,
+  today: Date,
+) {
   const t = tracker.tracked;
   const busy = !!t && trackerStatus(t, today) !== 'complete';
-  const action = (p: LkRemedyPick) => ({
+  return (p: LkRemedyPick) => ({
     label:
       t?.code === p.code && busy
         ? bi(lang, 'In progress', 'चल रहा है')
@@ -87,6 +83,20 @@ function Remedies({
     onPress: () => tracker.start(p),
     disabled: busy,
   });
+}
+
+function Remedies({
+  r,
+  lang,
+  tracker,
+}: {
+  r: LkRemedies;
+  lang: KundaliLang;
+  tracker: LkRemedyTracker;
+}) {
+  const today = new Date();
+  const t = tracker.tracked;
+  const action = remedyAction(tracker, lang, today);
   const none = bi(lang, 'None for this chart', 'इस टेवे के लिए नहीं');
   return (
     <>
@@ -183,12 +193,12 @@ function Remedies({
         lines={lkSteps(r.forEveryone, lang)}
         empty={none}
       />
-      {r.heldForReview > 0 && (
+      {r.omitted > 0 && (
         <InfoNote
           text={bi(
             lang,
-            `${r.heldForReview} line(s) from the books are held back for review.`,
-            `किताबों की ${r.heldForReview} पंक्ति(याँ) समीक्षा के लिए रोकी गई हैं।`,
+            `${r.omitted} remedy line(s) from the books are left out for safety and respect, such as those using animals or cremation grounds.`,
+            `किताबों की ${r.omitted} पंक्ति(याँ) सुरक्षा और सम्मान के लिए छोड़ी गई हैं, जैसे पशुओं या श्मशान से जुड़े उपाय।`,
           )}
         />
       )}

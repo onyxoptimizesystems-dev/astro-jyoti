@@ -50,7 +50,7 @@ export function LkFactsPanel({ lk, lang }: { lk: LkChart; lang: KundaliLang }) {
         title={bi(lang, 'Companions and rivals', 'साथी और बिनमुकाबिल ग्रह')}
         lines={[
           ...lk.sathi.map(([a, b]) =>
-            bi(lang, `${g(a)} and ${g(b)} sit in each other's pakka ghar (sathi)`, `${g(a)} और ${g(b)} एक-दूसरे के पक्के घर में (साथी)`),
+            bi(lang, `${g(a)} and ${g(b)} sit in each other's houses (sathi)`, `${g(a)} और ${g(b)} एक-दूसरे के घर में (साथी)`),
           ),
           ...lk.binmukabil.map(x =>
             bi(lang, `${g(x.pair[0])} and ${g(x.pair[1])} are set apart by ${g(x.enemy)}`, `${g(x.enemy)} ने ${g(x.pair[0])} और ${g(x.pair[1])} को अलग किया`),

@@ -34,14 +34,14 @@
     },
     {
       "code": "saar-sleep",
-      "en": "1 planet(s) and 4 house(s) are asleep.",
-      "hi": "1 ग्रह और 4 घर सोए हैं।",
+      "en": "0 planet(s) and 4 house(s) are asleep.",
+      "hi": "0 ग्रह और 4 घर सोए हैं।",
       "source": "AS p26–27"
     },
     {
       "code": "saar-rin",
-      "en": "3 sign(s) of ancestral debt (rin pitri): see Chart facts.",
-      "hi": "पितृ ऋण के 3 संकेत: टेवे की बातें देखें।",
+      "en": "2 sign(s) of ancestral debt (rin pitri): see Chart facts.",
+      "hi": "पितृ ऋण के 2 संकेत: टेवे की बातें देखें।",
       "source": "AS p33–35"
     }
   ],
@@ -177,8 +177,8 @@
         },
         {
           "code": "sathi",
-          "en": "Partner (sathi) of Jupiter: they sit in each other’s fixed houses and do not harm each other.",
-          "hi": "बृहस्पति का साथी: एक-दूसरे के पक्के घर में, आपस में नुकसान नहीं।",
+          "en": "Partner (sathi) of Jupiter: they sit in each other’s houses and do not harm each other.",
+          "hi": "बृहस्पति का साथी: एक-दूसरे के घर में, आपस में नुकसान नहीं।",
           "source": "AS p12"
         },
         {
@@ -290,8 +290,8 @@
         },
         {
           "code": "sathi",
-          "en": "Partner (sathi) of Mars: they sit in each other’s fixed houses and do not harm each other.",
-          "hi": "मंगल का साथी: एक-दूसरे के पक्के घर में, आपस में नुकसान नहीं।",
+          "en": "Partner (sathi) of Mars: they sit in each other’s houses and do not harm each other.",
+          "hi": "मंगल का साथी: एक-दूसरे के घर में, आपस में नुकसान नहीं।",
           "source": "AS p12"
         },
         {
@@ -339,12 +339,6 @@
           "en": "This result can be changed by remedies (rashiphal).",
           "hi": "यह फल उपाय से बदला जा सकता है (राशिफल)।",
           "source": "AS p10"
-        },
-        {
-          "code": "sleeping",
-          "en": "Asleep: its sight falls on empty houses. It wakes by marriage, or after age 25.",
-          "hi": "सोया हुआ: इसकी नज़र खाली घरों पर। जागेगा: विवाह के बाद या 25 साल के बाद।",
-          "source": "AS p27"
         },
         {
           "code": "enemy-earlier",
@@ -896,12 +890,6 @@
     }
   ],
   "soya": [
-    {
-      "code": "sleeping-Ve",
-      "en": "Venus (house 2) is asleep; it wakes by marriage, or after age 25.",
-      "hi": "शुक्र (खाना 2) सोया है; जागेगा: विवाह के बाद या 25 साल के बाद।",
-      "source": "AS p27"
-    },
     {
       "code": "sleeping-house-4",
       "en": "House 4 is asleep; Moon’s things wake it.",

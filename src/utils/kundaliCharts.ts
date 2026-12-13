@@ -119,15 +119,6 @@ const FIXED: FixedChart[] = [
     caption: 'D9 placements from the Karakamsha sign',
     pick: k => k.jaimini.swamsa,
   },
-  {
-    value: 'lalKitab',
-    label: 'Lal Kitab',
-    firstHouseLabel: 'LAL KITAB',
-    caption:
-      'Lal Kitab: Mesha fixed in house 1, grahas in the house of their D1 sign',
-    pick: k => k.charts.lalKitab,
-    d1: true,
-  },
 ];
 
 /** Every chart the picker offers: the fixed ones, then D2 … D60 (D1 is the Lagna chart). */

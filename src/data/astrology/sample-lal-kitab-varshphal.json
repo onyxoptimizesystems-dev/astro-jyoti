@@ -1,0 +1,505 @@
+{
+ "profileId": "bp_self",
+ "name": "Aarav Sharma",
+ "age": 33,
+ "currentAge": 33,
+ "from": "2026-08-17",
+ "to": "2027-08-17",
+ "houseMap": [
+  12,
+  2,
+  6,
+  10,
+  8,
+  3,
+  9,
+  1,
+  5,
+  7,
+  4,
+  11
+ ],
+ "planets": [
+  {
+   "planet": "Su",
+   "birthHouse": 1,
+   "house": 12,
+   "tone": "good"
+  },
+  {
+   "planet": "Mo",
+   "birthHouse": 5,
+   "house": 8,
+   "tone": "bad"
+  },
+  {
+   "planet": "Ma",
+   "birthHouse": 11,
+   "house": 4,
+   "tone": "bad"
+  },
+  {
+   "planet": "Me",
+   "birthHouse": 1,
+   "house": 12,
+   "tone": "bad"
+  },
+  {
+   "planet": "Ju",
+   "birthHouse": 3,
+   "house": 6,
+   "tone": "bad"
+  },
+  {
+   "planet": "Ve",
+   "birthHouse": 2,
+   "house": 2,
+   "tone": "good"
+  },
+  {
+   "planet": "Sa",
+   "birthHouse": 7,
+   "house": 9,
+   "tone": "mixed"
+  },
+  {
+   "planet": "Ra",
+   "birthHouse": 3,
+   "house": 6,
+   "tone": "good"
+  },
+  {
+   "planet": "Ke",
+   "birthHouse": 9,
+   "house": 5,
+   "tone": "bad"
+  }
+ ],
+ "houses": [
+  {
+   "house": 1,
+   "planets": []
+  },
+  {
+   "house": 2,
+   "planets": [
+    "Ve"
+   ]
+  },
+  {
+   "house": 3,
+   "planets": []
+  },
+  {
+   "house": 4,
+   "planets": [
+    "Ma"
+   ]
+  },
+  {
+   "house": 5,
+   "planets": [
+    "Ke"
+   ]
+  },
+  {
+   "house": 6,
+   "planets": [
+    "Ju",
+    "Ra"
+   ]
+  },
+  {
+   "house": 7,
+   "planets": []
+  },
+  {
+   "house": 8,
+   "planets": [
+    "Mo"
+   ]
+  },
+  {
+   "house": 9,
+   "planets": [
+    "Sa"
+   ]
+  },
+  {
+   "house": 10,
+   "planets": []
+  },
+  {
+   "house": 11,
+   "planets": []
+  },
+  {
+   "house": 12,
+   "planets": [
+    "Su",
+    "Me"
+   ]
+  }
+ ],
+ "ruler": {
+  "planet": "Ma",
+  "from": 28,
+  "to": 33,
+  "text": {
+   "en": "Years 28–33 of life are ruled by Mars in the 35-year cycle. It is mixed in your birth chart: its good side shows when its houses are kept well.",
+   "hi": "35 साल के चक्र में उम्र के 28–33 साल मंगल के हैं। जन्म टेवे में यह मिला-जुला है: इसके घर ठीक रखने से अच्छा पक्ष दिखता है।"
+  }
+ },
+ "peakMonth": {
+  "month": 12,
+  "from": "2027-07-17",
+  "to": "2027-08-17",
+  "indian": {
+   "en": "Chaitra (Mar–Apr)",
+   "hi": "चैत्र"
+  },
+  "text": {
+   "en": "The Sun sits in house 12 of this year's chart, so the year's results show most strongly in month 12 counted from the birthday.",
+   "hi": "इस साल के टेवे में सूर्य खाना 12 में है, इसलिए साल का असर जन्मदिन से गिने 12वें महीने में सबसे ज़्यादा दिखता है।"
+  }
+ },
+ "fortune": {
+  "planet": "Ra",
+  "house": 6,
+  "step": "exalted",
+  "en": "Rahu — gives exalted results",
+  "hi": "राहु — उच्च फल देने वाला"
+ },
+ "moonChart": [
+  {
+   "planet": "Su",
+   "house": 5
+  },
+  {
+   "planet": "Mo",
+   "house": 1
+  },
+  {
+   "planet": "Ma",
+   "house": 9
+  },
+  {
+   "planet": "Me",
+   "house": 5
+  },
+  {
+   "planet": "Ju",
+   "house": 11
+  },
+  {
+   "planet": "Ve",
+   "house": 7
+  },
+  {
+   "planet": "Sa",
+   "house": 2
+  },
+  {
+   "planet": "Ra",
+   "house": 11
+  },
+  {
+   "planet": "Ke",
+   "house": 10
+  }
+ ],
+ "deceit": {
+  "planets": [
+   "Ke"
+  ],
+  "notes": [
+   {
+    "code": "deceit-year",
+    "en": "Ketu is this year's deceit planet: results tied to it may not turn out as they first look.",
+    "hi": "केतु इस साल का धोखे का ग्रह है: इससे जुड़े फल जैसे पहले दिखें वैसे न निकलें।",
+    "source": "AS p42"
+   },
+   {
+    "code": "deceit-h10-good",
+    "en": "House 10 of this year’s chart is not troubled, so the deceit planet tends to double the good instead.",
+    "hi": "इस साल के टेवे का खाना 10 मंदा नहीं, इसलिए धोखे का ग्रह अच्छाई दोगुनी करता है।",
+    "source": "AS p42"
+   }
+  ]
+ },
+ "mahadasha": {
+  "immune": true,
+  "reasons": [
+   {
+    "code": "ra3",
+    "en": "Rahu is in house 3.",
+    "hi": "राहु खाना 3 में है।",
+    "source": "AS p38"
+   },
+   {
+    "code": "mo-good",
+    "en": "The Moon is well placed.",
+    "hi": "चंद्र अच्छा है।",
+    "source": "AS p38"
+   }
+  ],
+  "watch": []
+ },
+ "travel": {
+  "ketuHouse": 5,
+  "text": {
+   "en": "No change of town; changes within your department or home are fine while Jupiter is well placed.",
+   "hi": "शहर नहीं बदलेगा; बृहस्पति अच्छा हो तो विभाग या घर के अंदर बदलाव ठीक रहेंगे।"
+  },
+  "avoid": {
+   "weekdays": [
+    1,
+    6
+   ],
+   "days": {
+    "en": "Monday, Saturday",
+    "hi": "सोमवार, शनिवार"
+   },
+   "direction": {
+    "en": "east",
+    "hi": "पूर्व"
+   }
+  },
+  "source": "AS p418–419"
+ },
+ "tithi": {
+  "code": "tithi",
+  "en": "Avoid starting new work on lunar tithis 4, 9, 14 (chaturthi, navami, chaturdashi): the book says work begun then does not bear fruit.",
+  "hi": "चंद्र तिथि 4, 9, 14 (चतुर्थी, नवमी, चतुर्दशी) पर नया काम शुरू न करें: किताब के अनुसार तब शुरू किया काम फल नहीं देता।",
+  "source": "AS p387"
+ },
+ "remedies": {
+  "active": [
+   {
+    "code": "cell-Ju-6",
+    "planets": [
+     "Ju"
+    ],
+    "house": 6,
+    "step": "enemy",
+    "title": {
+     "en": "Jupiter in house 6",
+     "hi": "बृहस्पति खाना 6 में"
+    },
+    "steps": {
+     "en": [
+      "Jupiter items at a temple",
+      "Feed roosters",
+      "Clothes to a priest",
+      "Ketu remedy"
+     ],
+     "hi": [
+      "बृहस्पति की चीज़ें मंदिर में",
+      "मुर्गों को दाना",
+      "पुरोहित को कपड़े",
+      "केतु का उपाय"
+     ]
+    },
+    "reason": {
+     "en": "Jupiter in house 6 is troubled, and remedies can change it. Enemy Venus, Mercury sits in Jupiter’s own fixed house.",
+     "hi": "खाना 6 में बृहस्पति मंदा है, और उपाय से बदल सकता है। शत्रु शुक्र, बुध बृहस्पति के पक्के घर में बैठा है।"
+    },
+    "days": 43,
+    "source": "LKE p26–29; AS p74–99"
+   },
+   {
+    "code": "cell-Sa-9",
+    "planets": [
+     "Sa"
+    ],
+    "house": 9,
+    "step": "enemy",
+    "title": {
+     "en": "Saturn in house 9",
+     "hi": "शनि खाना 9 में"
+    },
+    "steps": {
+     "en": [
+      "Rice or almonds floated",
+      "Jupiter and Moon work",
+      "Support three generations"
+     ],
+     "hi": [
+      "चावल/बादाम बहाना",
+      "बृहस्पति (सोना, केसर) और चंद्र (चाँदी, कपड़ा) के काम",
+      "तीन पीढ़ियों का साथ"
+     ]
+    },
+    "reason": {
+     "en": "Saturn in house 9 is mixed, and remedies can change it. Enemy Moon sits in Saturn’s own fixed house.",
+     "hi": "खाना 9 में शनि मिला-जुला है, और उपाय से बदल सकता है। शत्रु चंद्र शनि के पक्के घर में बैठा है।"
+    },
+    "days": 43,
+    "source": "LKE p34–37; AS p201–222"
+   },
+   {
+    "code": "cell-Ke-5",
+    "planets": [
+     "Ke"
+    ],
+    "house": 5,
+    "step": "sinful",
+    "title": {
+     "en": "Ketu in house 5",
+     "hi": "केतु खाना 5 में"
+    },
+    "steps": {
+     "en": [
+      "Milk and sugar donated",
+      "Jupiter remedies",
+      "Moon and Mars things donated"
+     ],
+     "hi": [
+      "दूध-चीनी दान",
+      "बृहस्पति का उपाय",
+      "चंद्र-मंगल की चीज़ें दान"
+     ]
+    },
+    "reason": {
+     "en": "Ketu in house 5 is troubled, and remedies can change it. Rahu's remedy also helps Ketu.",
+     "hi": "खाना 5 में केतु मंदा है, और उपाय से बदल सकता है। राहु का उपाय भी केतु को ठीक करता है।"
+    },
+    "days": 43,
+    "source": "LKE p43–47; AS p241–256"
+   }
+  ],
+  "quick": [
+   {
+    "code": "quick-Ju",
+    "planets": [
+     "Ju"
+    ],
+    "house": 6,
+    "step": "quick",
+    "title": {
+     "en": "Jupiter — quick help",
+     "hi": "बृहस्पति — तुरंत मदद"
+    },
+    "steps": {
+     "en": [
+      "Saffron or yellow tilak",
+      "Clean the nose before work",
+      "Saffron on the navel or tongue"
+     ],
+     "hi": [
+      "केसर/पीला तिलक",
+      "काम से पहले नाक साफ़",
+      "नाभि या जीभ पर केसर"
+     ]
+    },
+    "reason": {
+     "en": "Use when you notice: crown hair falls, gold lost, studies stop.",
+     "hi": "जब दिखे: सिर के बाल उड़ना, सोना खोना, पढ़ाई रुकना।"
+    },
+    "days": 1,
+    "source": "AS p55; AS p44"
+   },
+   {
+    "code": "quick-Sa",
+    "planets": [
+     "Sa"
+    ],
+    "house": 9,
+    "step": "quick",
+    "title": {
+     "en": "Saturn — quick help",
+     "hi": "शनि — तुरंत मदद"
+    },
+    "steps": {
+     "en": [
+      "Saturn things donated",
+      "Chhaya-patra — see your reflection in oil, then donate it"
+     ],
+     "hi": [
+      "शनि की चीज़ों का दान",
+      "छाया-पात्र — तेल में अपना चेहरा देखकर दान"
+     ]
+    },
+    "reason": {
+     "en": "Use when you notice: house or eye trouble, machine loss.",
+     "hi": "जब दिखे: मकान/आँख की तकलीफ़, मशीन नुकसान।"
+    },
+    "days": 1,
+    "source": "AS p55; AS p44"
+   },
+   {
+    "code": "quick-Ke",
+    "planets": [
+     "Ke"
+    ],
+    "house": 5,
+    "step": "quick",
+    "title": {
+     "en": "Ketu — quick help",
+     "hi": "केतु — तुरंत मदद"
+    },
+    "steps": {
+     "en": [
+      "Ear piercing",
+      "Care for a dog",
+      "The Rahu remedy (and vice versa)"
+     ],
+     "hi": [
+      "कान छिदवाना",
+      "कुत्ते की सेवा",
+      "राहु का उपाय (और राहु के लिए केतु का)"
+     ]
+    },
+    "reason": {
+     "en": "Use when you notice: toenails fall, joint or urinary pain.",
+     "hi": "जब दिखे: पैर के नाखून झड़ना, जोड़/पेशाब दर्द, संतान कष्ट।"
+    },
+    "days": 1,
+    "source": "AS p55; AS p44"
+   },
+   {
+    "code": "quick-Me",
+    "planets": [
+     "Me"
+    ],
+    "house": 12,
+    "step": "quick",
+    "title": {
+     "en": "Mercury — quick help",
+     "hi": "बुध — तुरंत मदद"
+    },
+    "steps": {
+     "en": [
+      "Nose piercing, clean teeth (alum)",
+      "Float a holed copper coin"
+     ],
+     "hi": [
+      "नाक छिदवाना, फिटकरी से दाँत साफ़",
+      "छेद वाला ताँबे का पैसा बहाना"
+     ]
+    },
+    "reason": {
+     "en": "Use when you notice: teeth, smell.",
+     "hi": "जब दिखे: दाँत, सूँघने की शक्ति।"
+    },
+    "days": 1,
+    "source": "AS p55; AS p44"
+   }
+  ],
+  "notes": []
+ },
+ "notes": [
+  {
+   "code": "how",
+   "en": "Each year of life has its own chart: every planet moves from its birth house to a new house by the 120-year table. Year 1 runs from birth to the first birthday.",
+   "hi": "उम्र के हर साल का अपना टेवा है: 120 साल की तालिका से हर ग्रह जन्म के खाने से नए खाने में जाता है। पहला साल जन्म से पहले जन्मदिन तक।",
+   "source": "AS p66–73"
+  },
+  {
+   "code": "travel-100",
+   "en": "A stay away of less than 100 days does not count as travel in Lal Kitab.",
+   "hi": "लाल किताब में 100 दिन से कम बाहर रहना यात्रा नहीं गिना जाता।",
+   "source": "AS p418"
+  }
+ ]
+}

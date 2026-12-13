@@ -3,4 +3,4 @@
  * astro-backend (expires 2027-01-10). Used only in __DEV__ for the API paths in
  * config.liveApiPaths while the rest of the app runs on mocks. Never used in release builds.
  */
-export const DEV_API_TOKEN: string | null = __DEV__ ? 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMGRlNzAiLCJyb2xlIjoidXNlciIsImlhdCI6MTc5Njk2NzgzMiwiZXhwIjoxNzk5NTU5ODMyLCJpc3MiOiJhc3Ryby1iYWNrZW5kIn0.sBevtxahlw__7GnxbyP_Nt_9gdZnjCgfs-6_VTZYzOQ' : null;
+export const DEV_API_TOKEN: string | null = __DEV__ ? 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMGRlNzAiLCJyb2xlIjoidXNlciIsImlhdCI6MTc5Njk5MDI4MiwiZXhwIjoxNzk5NTgyMjgyLCJpc3MiOiJhc3Ryby1iYWNrZW5kIn0.TIlp77NSzEg_1054fbVqXLo-1j8FinkGVQNATKv0_xw' : null;

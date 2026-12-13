@@ -19,6 +19,12 @@ export type LkSection =
   | 'houseReadings'
   | 'remedies'
   | 'rinPitri'
+  | 'varshphal'
+  | 'combinations'
+  | 'lifeAreas'
+  | 'makaan'
+  | 'correction'
+  | 'mind'
   | 'planets'
   | 'houses'
   | 'drishti'
@@ -31,6 +37,12 @@ export const LK_SECTIONS: { value: LkSection; label: string; labelHi: string }[]
   { value: 'houseReadings', label: 'House readings', labelHi: 'खाना फल' },
   { value: 'remedies', label: 'Remedies', labelHi: 'उपाय' },
   { value: 'rinPitri', label: 'Family debts', labelHi: 'पितृ ऋण' },
+  { value: 'varshphal', label: 'Varshphal', labelHi: 'वर्षफल' },
+  { value: 'combinations', label: 'Planets together', labelHi: 'ग्रहों का योग' },
+  { value: 'lifeAreas', label: 'Life areas', labelHi: 'जीवन के क्षेत्र' },
+  { value: 'makaan', label: 'House', labelHi: 'मकान' },
+  { value: 'correction', label: 'Chart check', labelHi: 'कुंडली जाँच' },
+  { value: 'mind', label: 'Mind profile', labelHi: 'दिमाग़ी खाने' },
   { value: 'planets', label: 'Planets', labelHi: 'ग्रह' },
   { value: 'houses', label: 'Houses', labelHi: 'खाने' },
   { value: 'drishti', label: 'Aspects', labelHi: 'दृष्टि' },
@@ -185,6 +197,10 @@ export const lkText = (t: LkText, lang: KundaliLang) => bi(lang, t.en, t.hi);
 /** Title line of a house reading: house number and who sits there. */
 export const khanaTitle = (house: number, planets: GrahaCode[], lang: KundaliLang) =>
   `${housesLabel(house, lang)} · ${planets.length ? planetList(planets, lang) : bi(lang, 'empty', 'खाली')}`;
+
+/** Sections served by the life endpoint (combinations and life areas). */
+const LIFE_SECTIONS: LkSection[] = ['combinations', 'lifeAreas'];
+export const isLkLifeSection = (s: LkSection) => LIFE_SECTIONS.includes(s);
 
 const REMEDY_SECTIONS: LkSection[] = ['remedies', 'rinPitri'];
 export const isLkRemedySection = (s: LkSection) => REMEDY_SECTIONS.includes(s);

@@ -1,0 +1,832 @@
+{
+ "source": "AS p55, p58, p62",
+ "questions": [
+  {
+   "planet": "Su",
+   "areas": {
+    "en": "self, government, father",
+    "hi": "स्वयं, सरकार, पिता"
+   },
+   "signs": {
+    "en": "stiffness, frequent spitting, a red cow or brown buffalo lost",
+    "hi": "शरीर अकड़ना, बार-बार थूकना, लाल गाय/भूरी भैंस खोना"
+   }
+  },
+  {
+   "planet": "Mo",
+   "areas": {
+    "en": "mother, mother-like women",
+    "hi": "माता, माँ समान स्त्रियाँ"
+   },
+   "signs": {
+    "en": "a milk animal or horse falls ill, a well dries",
+    "hi": "दूध वाले पशु/घोड़े की तकलीफ़, कुआँ सूखना"
+   }
+  },
+  {
+   "planet": "Ma",
+   "areas": {
+    "en": "brothers, courage",
+    "hi": "भाई, हिम्मत"
+   },
+   "signs": {
+    "en": "children, eyes, blood",
+    "hi": "संतान, आँख, खून"
+   }
+  },
+  {
+   "planet": "Me",
+   "areas": {
+    "en": "sister, daughter, aunts, speech",
+    "hi": "बहन, बेटी, बुआ, वाणी"
+   },
+   "signs": {
+    "en": "teeth, smell",
+    "hi": "दाँत, सूँघने की शक्ति"
+   }
+  },
+  {
+   "planet": "Ju",
+   "areas": {
+    "en": "father, grandfather, teachers",
+    "hi": "पिता, दादा, गुरु"
+   },
+   "signs": {
+    "en": "crown hair falls, gold lost, studies stop",
+    "hi": "सिर के बाल उड़ना, सोना खोना, पढ़ाई रुकना"
+   }
+  },
+  {
+   "planet": "Ve",
+   "areas": {
+    "en": "spouse, household comfort",
+    "hi": "जीवनसाथी, गृहस्थ सुख"
+   },
+   "signs": {
+    "en": "thumb or skin trouble",
+    "hi": "अँगूठे/चमड़ी की तकलीफ़"
+   }
+  },
+  {
+   "planet": "Sa",
+   "areas": {
+    "en": "work, house, machines",
+    "hi": "काम, मकान, मशीनें"
+   },
+   "signs": {
+    "en": "house or eye trouble, machine loss",
+    "hi": "मकान/आँख की तकलीफ़, मशीन नुकसान"
+   }
+  },
+  {
+   "planet": "Ra",
+   "areas": {
+    "en": "in-laws, sudden events",
+    "hi": "ससुराल, अचानक घटनाएँ"
+   },
+   "signs": {
+    "en": "nails spoil, sudden losses",
+    "hi": "नाखून ख़राब, अचानक नुकसान, काला कुत्ता मरना"
+   }
+  },
+  {
+   "planet": "Ke",
+   "areas": {
+    "en": "son, travel, dogs",
+    "hi": "पुत्र, यात्रा, कुत्ते"
+   },
+   "signs": {
+    "en": "toenails fall, joint or urinary pain",
+    "hi": "पैर के नाखून झड़ना, जोड़/पेशाब दर्द, संतान कष्ट"
+   }
+  }
+ ],
+ "marks": [
+  {
+   "code": "fish",
+   "name": {
+    "en": "Fish",
+    "hi": "मछली"
+   },
+   "place": [
+    {
+     "planet": "Sa",
+     "houses": [
+      12
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Wealth, good nature and good fortune.",
+    "hi": "दौलतमंद, नेक और भाग्यवान।"
+   }
+  },
+  {
+   "code": "lion",
+   "name": {
+    "en": "Lion",
+    "hi": "शेर"
+   },
+   "place": [
+    {
+     "planet": "Su",
+     "houses": [
+      2
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Brave and fearless.",
+    "hi": "बहादुर और बेधड़क।"
+   }
+  },
+  {
+   "code": "snake",
+   "name": {
+    "en": "Snake",
+    "hi": "साँप"
+   },
+   "place": [
+    {
+     "planet": "Sa",
+     "houses": [
+      12
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "A keeper of wealth.",
+    "hi": "ख़ज़ाने का स्वामी।"
+   }
+  },
+  {
+   "code": "elephant",
+   "name": {
+    "en": "Elephant",
+    "hi": "हाथी"
+   },
+   "place": [
+    {
+     "planet": "Ra",
+     "houses": [
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "A life of high standing.",
+    "hi": "राजा समान जीवन।"
+   }
+  },
+  {
+   "code": "crow",
+   "name": {
+    "en": "Crow",
+    "hi": "कौआ"
+   },
+   "place": [
+    {
+     "planet": "Sa",
+     "houses": [
+      1
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Keep dealings careful and straightforward; Rahu and Ketu are weak.",
+    "hi": "लेन-देन में सावधानी और सीधापन रखें; राहु-केतु कमज़ोर।"
+   }
+  },
+  {
+   "code": "cow",
+   "name": {
+    "en": "Cow or bull",
+    "hi": "गाय या बैल"
+   },
+   "place": [
+    {
+     "planet": "Ve",
+     "houses": [
+      12
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Gains from farming and land.",
+    "hi": "खेती और ज़मीन से लाभ।"
+   }
+  },
+  {
+   "code": "stove",
+   "name": {
+    "en": "Stove",
+    "hi": "चूल्हा"
+   },
+   "place": [
+    {
+     "planet": "Ma",
+     "houses": [
+      4
+     ]
+    },
+    {
+     "planet": "Sa",
+     "houses": [
+      1
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Keep dealings careful and honest.",
+    "hi": "लेन-देन में सावधानी और ईमानदारी रखें।"
+   }
+  },
+  {
+   "code": "bow",
+   "name": {
+    "en": "Bow",
+    "hi": "कमान"
+   },
+   "place": [
+    {
+     "planet": "Ma",
+     "houses": [
+      3
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Brave and spirited.",
+    "hi": "बहादुर और हौसले वाला।"
+   }
+  },
+  {
+   "code": "flower",
+   "name": {
+    "en": "Flower",
+    "hi": "फूल"
+   },
+   "place": [
+    {
+     "planet": "Me",
+     "houses": [
+      6
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Wealth and a good life.",
+    "hi": "धन और अच्छा जीवन।"
+   }
+  },
+  {
+   "code": "flag",
+   "name": {
+    "en": "Flag",
+    "hi": "झंडा"
+   },
+   "place": [
+    {
+     "planet": "Ju",
+     "houses": [
+      7
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Skilled in religious learning.",
+    "hi": "धार्मिक विद्या में निपुण।"
+   }
+  },
+  {
+   "code": "umbrella",
+   "name": {
+    "en": "Umbrella",
+    "hi": "छत्र"
+   },
+   "place": [
+    {
+     "planet": "Mo",
+     "houses": [
+      2
+     ]
+    },
+    {
+     "planet": "Ju",
+     "houses": [
+      4
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Wealthy, one who leads.",
+    "hi": "धनी, आगे चलने वाला।"
+   }
+  },
+  {
+   "code": "mountain",
+   "name": {
+    "en": "Mountain",
+    "hi": "पहाड़"
+   },
+   "place": [
+    {
+     "planet": "Su",
+     "houses": [
+      1
+     ]
+    },
+    {
+     "planet": "Me",
+     "houses": [
+      7
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "A trusted adviser of high rank.",
+    "hi": "नेक राय देने वाला ऊँचा सलाहकार।"
+   }
+  },
+  {
+   "code": "village",
+   "name": {
+    "en": "Village",
+    "hi": "गाँव"
+   },
+   "place": [
+    {
+     "planet": "Me",
+     "houses": [
+      11
+     ]
+    },
+    {
+     "planet": "Sa",
+     "houses": [
+      7
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Well-off.",
+    "hi": "रईस।"
+   }
+  },
+  {
+   "code": "shield",
+   "name": {
+    "en": "Shield",
+    "hi": "ढाल"
+   },
+   "place": [
+    {
+     "planet": "Ma",
+     "houses": [
+      4
+     ]
+    },
+    {
+     "planet": "Ju",
+     "houses": [
+      8
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "A caution for courage and money.",
+    "hi": "हिम्मत और धन के लिए सावधानी।"
+   }
+  },
+  {
+   "code": "sword",
+   "name": {
+    "en": "Sword",
+    "hi": "तलवार"
+   },
+   "place": [
+    {
+     "planet": "Ma",
+     "houses": [
+      1
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Wins over opponents.",
+    "hi": "शत्रु पर विजय।"
+   }
+  },
+  {
+   "code": "horse",
+   "name": {
+    "en": "Horse",
+    "hi": "घोड़ा"
+   },
+   "place": [
+    {
+     "planet": "Mo",
+     "houses": [
+      2
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Wealthy.",
+    "hi": "दौलतमंद।"
+   }
+  },
+  {
+   "code": "temple",
+   "name": {
+    "en": "Temple",
+    "hi": "मंदिर"
+   },
+   "place": [
+    {
+     "planet": "Ju",
+     "houses": [
+      2
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Devout, disciplined and gentle.",
+    "hi": "पूजापाठी, परहेज़गार और सात्विक।"
+   }
+  },
+  {
+   "code": "chaupar",
+   "name": {
+    "en": "Chaupar board",
+    "hi": "चौसर / चौपड़"
+   },
+   "place": [
+    {
+     "planet": "Sa",
+     "houses": [
+      6
+     ]
+    },
+    {
+     "planet": "Ke",
+     "houses": [
+      10
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "A skilled player of games and strategy.",
+    "hi": "माना हुआ खिलाड़ी।"
+   }
+  },
+  {
+   "code": "pen",
+   "name": {
+    "en": "Pen",
+    "hi": "कलम"
+   },
+   "place": [
+    {
+     "planet": "Me",
+     "houses": [
+      7
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "A master of writing and accounts.",
+    "hi": "कलम का धनी।"
+   }
+  },
+  {
+   "code": "ankush",
+   "name": {
+    "en": "Goad, ear-ring circle or ear-ring",
+    "hi": "अंकुश, कान का दायरा या कुंडल"
+   },
+   "place": [
+    {
+     "planet": "Ma",
+     "houses": [
+      1
+     ]
+    },
+    {
+     "planet": "Ju",
+     "houses": [
+      1
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "All three together: great wealth.",
+    "hi": "तीनों साथ हों तो बड़ा अमीर।"
+   }
+  },
+  {
+   "code": "pestle",
+   "name": {
+    "en": "Pestle",
+    "hi": "मूसल"
+   },
+   "place": [
+    {
+     "planet": "Me",
+     "houses": [
+      12
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Very careful with money.",
+    "hi": "पैसे में बहुत किफ़ायती।"
+   }
+  },
+  {
+   "code": "mortar",
+   "name": {
+    "en": "Mortar",
+    "hi": "ऊखल"
+   },
+   "place": [
+    {
+     "planet": "Ju",
+     "houses": [
+      7
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Money can stay tight.",
+    "hi": "पैसे की तंगी रह सकती है।"
+   }
+  },
+  {
+   "code": "sun-tree",
+   "name": {
+    "en": "Banyan or peepal on the Sun mount",
+    "hi": "सूर्य पर्वत पर बड़ या पीपल"
+   },
+   "place": [
+    {
+     "planet": "Su",
+     "houses": [
+      1,
+      4
+     ]
+    },
+    {
+     "planet": "Ju",
+     "houses": [
+      1,
+      4
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "High standing, respected by others.",
+    "hi": "राजा समान, दूसरों में मान।"
+   }
+  },
+  {
+   "code": "tree",
+   "name": {
+    "en": "Tree",
+    "hi": "वृक्ष"
+   },
+   "place": [
+    {
+     "planet": "Sa",
+     "houses": [
+      10
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "An owner of property.",
+    "hi": "जायदाद का स्वामी।"
+   }
+  },
+  {
+   "code": "seat",
+   "name": {
+    "en": "Seat (chowki)",
+    "hi": "चौकी"
+   },
+   "place": [
+    {
+     "planet": "Ma",
+     "houses": [
+      1
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Holds a seat of authority.",
+    "hi": "तख़्त का मालिक।"
+   }
+  },
+  {
+   "code": "chariot",
+   "name": {
+    "en": "Chariot",
+    "hi": "रथ-गाड़ी"
+   },
+   "place": [
+    {
+     "planet": "Su",
+     "houses": [
+      4
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "The comfort of good transport.",
+    "hi": "सवारी का सुख।"
+   }
+  },
+  {
+   "code": "scales",
+   "name": {
+    "en": "Scales",
+    "hi": "तराज़ू"
+   },
+   "place": [
+    {
+     "planet": "Me",
+     "houses": [
+      7,
+      12
+     ]
+    },
+    {
+     "planet": "Ve",
+     "houses": [
+      7,
+      12
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "A trader or agent.",
+    "hi": "व्यापारी या आढ़ती।"
+   }
+  },
+  {
+   "code": "palanquin",
+   "name": {
+    "en": "Palanquin",
+    "hi": "पालकी"
+   },
+   "place": [
+    {
+     "planet": "Ju",
+     "houses": [
+      9
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Much comfort.",
+    "hi": "बहुत आराम।"
+   }
+  },
+  {
+   "code": "eye",
+   "name": {
+    "en": "Eye",
+    "hi": "आँख"
+   },
+   "place": [
+    {
+     "planet": "Sa",
+     "houses": [
+      11
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "Wealthy; keep dealings honest.",
+    "hi": "धनी; लेन-देन ईमानदार रखें।"
+   }
+  },
+  {
+   "code": "nose",
+   "name": {
+    "en": "Nose",
+    "hi": "नाक"
+   },
+   "place": [
+    {
+     "planet": "Me",
+     "houses": [
+      12
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "A modest trader.",
+    "hi": "मामूली व्यापारी।"
+   }
+  },
+  {
+   "code": "trishul",
+   "name": {
+    "en": "Trident (trishul)",
+    "hi": "त्रिशूल"
+   },
+   "place": [
+    {
+     "planet": "Sa",
+     "houses": [
+      12
+     ]
+    }
+   ],
+   "meaning": {
+    "en": "A good life.",
+    "hi": "जीवन अच्छा।"
+   }
+  },
+  {
+   "code": "padma",
+   "name": {
+    "en": "Lotus (padma)",
+    "hi": "पद्म"
+   },
+   "place": [],
+   "meaning": {
+    "en": "Read by count: 1–4 high standing, 5–8 very high, 9 or more a spiritual life.",
+    "hi": "गिनती से: 1–4 बड़ा मान, 5–8 बहुत ऊँचा, 9 या अधिक तो योगी।"
+   }
+  },
+  {
+   "code": "mace",
+   "name": {
+    "en": "Mace",
+    "hi": "गदा"
+   },
+   "place": [],
+   "meaning": {
+    "en": "Authority; with 2–5, a seat of power; more than 5, deep spiritual knowledge.",
+    "hi": "हुकूमत; 2–5 हों तो सिंहासन; पाँच से ज़्यादा तो ब्रह्मज्ञानी।"
+   }
+  }
+ ],
+ "lines": [
+  {
+   "code": "fish",
+   "text": {
+    "en": "A fish-shaped line: Rahu in houses 3–6, Ketu in 9–12.",
+    "hi": "मछली रेखा: राहु खाना 3–6, केतु 9–12 में।"
+   }
+  },
+  {
+   "code": "crow",
+   "text": {
+    "en": "A crow-foot line: Rahu in houses 9–12, Ketu in 3–6.",
+    "hi": "कौआ रेखा: राहु खाना 9–12, केतु 3–6 में।"
+   }
+  }
+ ],
+ "candidates": [],
+ "best": null,
+ "verdict": null,
+ "readings": [],
+ "notes": [
+  {
+   "code": "cr-method",
+   "en": "Lal Kitab checks a chart against the life: try the lagna up to three signs either way and keep the one whose planets match your relatives and things.",
+   "hi": "लाल किताब कुंडली को जीवन से मिलाती है: लग्न को तीन राशि तक आगे-पीछे करके देखें और वही रखें जिसके ग्रह आपके रिश्तेदारों और चीज़ों से मेल खाएँ।",
+   "source": "AS p58"
+  },
+  {
+   "code": "cr-guide",
+   "en": "This is a guide only: the app never changes your birth chart from these answers.",
+   "hi": "यह केवल मार्गदर्शन है: इन जवाबों से ऐप आपकी जन्म कुंडली नहीं बदलता।",
+   "source": ""
+  },
+  {
+   "code": "cr-palm",
+   "en": "The book reads these marks on the right palm for men; marks on the right side and front of the body count as good, on the back or left side as weak.",
+   "hi": "किताब ये निशान पुरुष की दाईं हथेली पर देखती है; शरीर के दाएँ और सामने के निशान शुभ, पीठ या बाएँ के कमज़ोर।",
+   "source": "AS p62"
+  },
+  {
+   "code": "cr-rahu-ketu",
+   "en": "With neither line, the book keeps Rahu in 12 and Ketu in 6; that default is not used as evidence here.",
+   "hi": "कोई रेखा न हो तो किताब राहु को 12 और केतु को 6 में रखती है; यहाँ इसे सबूत नहीं माना गया।",
+   "source": "AS p62"
+  },
+  {
+   "code": "p7-pending",
+   "en": "The detailed palm signs for each planet’s house (counts of conch, chakra and lines on the fingers) need a trained palm reader and are not asked here.",
+   "hi": "हर ग्रह के खाने की बारीक हस्त निशानियाँ (उँगलियों पर शंख, चक्र और रेखाओं की गिनती) किसी जानकार हस्तरेखा विशेषज्ञ से ही देखी जा सकती हैं; यहाँ नहीं पूछी गईं।",
+   "source": "AS p59–61"
+  }
+ ]
+}

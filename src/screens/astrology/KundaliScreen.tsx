@@ -43,6 +43,11 @@ import {
   LalKitabView,
   LkReadingView,
   LkRemediesView,
+  LkVarshphalView,
+  LkLifeView,
+  LkCorrectionView,
+  LkMakaanView,
+  LkMindView,
   KundaliYogasPanel,
   PlanetRow,
   ProfileActions,
@@ -53,6 +58,13 @@ import { useKpReport } from '@/hooks/useKpReport';
 import { useLalKitab } from '@/hooks/useLalKitab';
 import { useLalKitabPredictions } from '@/hooks/useLalKitabPredictions';
 import { useLalKitabRemedies } from '@/hooks/useLalKitabRemedies';
+import { useLalKitabVarshphal } from '@/hooks/useLalKitabVarshphal';
+import { useLalKitabLife } from '@/hooks/useLalKitabLife';
+import { useLalKitabCorrection } from '@/hooks/useLalKitabCorrection';
+import { useLalKitabMakaan } from '@/hooks/useLalKitabMakaan';
+import { useLalKitabMind } from '@/hooks/useLalKitabMind';
+import { useLkCorrectionAnswers } from '@/hooks/useLkCorrectionAnswers';
+import { useLkMakaanAnswers } from '@/hooks/useLkMakaanAnswers';
 import { useLkRemedyTracker } from '@/hooks/useLkRemedyTracker';
 import { useOpenKundaliPdf } from '@/hooks/useOpenKundaliPdf';
 import { useProfileActions } from '@/hooks/useProfileActions';
@@ -84,6 +96,7 @@ import {
 } from '@/utils/kundaliMenu';
 import { KpSection, kpSectionOptions } from '@/utils/kpSections';
 import {
+  isLkLifeSection,
   isLkReadingSection,
   isLkRemedySection,
   LkSection,
@@ -141,6 +154,32 @@ export function KundaliScreen({
   const lalKitabRemedies = useLalKitabRemedies(
     route.params.profileId,
     system === 'lalKitab' && isLkRemedySection(lkSection),
+  );
+  const [lkAge, setLkAge] = useState<number | undefined>();
+  const lalKitabVarshphal = useLalKitabVarshphal(
+    route.params.profileId,
+    lkAge,
+    system === 'lalKitab' && lkSection === 'varshphal',
+  );
+  const lalKitabLife = useLalKitabLife(
+    route.params.profileId,
+    system === 'lalKitab' && isLkLifeSection(lkSection),
+  );
+  const lkMakaanForm = useLkMakaanAnswers();
+  const lalKitabMakaan = useLalKitabMakaan(
+    route.params.profileId,
+    lkMakaanForm.answers,
+    system === 'lalKitab' && lkSection === 'makaan',
+  );
+  const lkCorrectionForm = useLkCorrectionAnswers();
+  const lalKitabCorrection = useLalKitabCorrection(
+    route.params.profileId,
+    lkCorrectionForm.answers,
+    system === 'lalKitab' && lkSection === 'correction',
+  );
+  const lalKitabMind = useLalKitabMind(
+    route.params.profileId,
+    system === 'lalKitab' && lkSection === 'mind',
   );
   const lkTracker = useLkRemedyTracker(route.params.profileId);
   const openLalKitab = (section: LkSection) => {
@@ -292,7 +331,34 @@ export function KundaliScreen({
                   onChange={l => dispatch(setLanguage(l))}
                   color={C.main}
                 />
-                {isLkReadingSection(lkSection) ? (
+                {lkSection === 'varshphal' ? (
+                  <LkVarshphalView
+                    query={lalKitabVarshphal}
+                    lang={language}
+                    tracker={lkTracker}
+                    onAge={setLkAge}
+                  />
+                ) : lkSection === 'mind' ? (
+                  <LkMindView query={lalKitabMind} lang={language} />
+                ) : lkSection === 'correction' ? (
+                  <LkCorrectionView
+                    query={lalKitabCorrection}
+                    form={lkCorrectionForm}
+                    lang={language}
+                  />
+                ) : lkSection === 'makaan' ? (
+                  <LkMakaanView
+                    query={lalKitabMakaan}
+                    form={lkMakaanForm}
+                    lang={language}
+                  />
+                ) : isLkLifeSection(lkSection) ? (
+                  <LkLifeView
+                    query={lalKitabLife}
+                    section={lkSection}
+                    lang={language}
+                  />
+                ) : isLkReadingSection(lkSection) ? (
                   <LkReadingView
                     query={lalKitabReading}
                     section={lkSection}

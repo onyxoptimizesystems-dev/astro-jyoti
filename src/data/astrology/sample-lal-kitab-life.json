@@ -1,0 +1,315 @@
+{
+ "profileId": "bp_self",
+ "name": "Aarav Sharma",
+ "combos": [
+  {
+   "house": 1,
+   "planets": [
+    "Su",
+    "Me"
+   ],
+   "pairs": [
+    {
+     "planets": [
+      "Su",
+      "Me"
+     ],
+     "friendship": "friend",
+     "state": "good",
+     "title": {
+      "en": "The government pen",
+      "hi": "सरकारी क़लम"
+     },
+     "text": {
+      "en": "Skill with writing, numbers and astrology; office or ministerial work.",
+      "hi": "लिखने, हिसाब और ज्योतिष में हुनर; दफ़्तर या मंत्री जैसा काम।"
+     },
+     "houseLine": {
+      "side": "good",
+      "text": {
+       "en": "A minister-like adviser, good at mathematics and yoga; matters with authority settle in your favour.",
+       "hi": "मंत्री समान सलाहकार, गणित और योग में माहिर; राजदरबार के फ़ैसले हक़ में।"
+      }
+     },
+     "things": {
+      "en": "A green hill, red alum, white glass",
+      "hi": "हरा पहाड़, लाल फिटकरी, सफ़ेद शीशा"
+     },
+     "source": "AS p280–283"
+    }
+   ],
+   "note": null
+  },
+  {
+   "house": 3,
+   "planets": [
+    "Ju",
+    "Ra"
+   ],
+   "pairs": [
+    {
+     "planets": [
+      "Ju",
+      "Ra"
+     ],
+     "friendship": "equal",
+     "state": "good",
+     "title": {
+      "en": "An elephant in a fakir’s hut",
+      "hi": "फ़क़ीर की कुटिया में हाथी"
+     },
+     "text": {
+      "en": "A generous nature that can rise to office.",
+      "hi": "दरियादिल स्वभाव; ऊँचे पद तक पहुँच।"
+     },
+     "houseLine": {
+      "side": "good",
+      "text": {
+       "en": "A sharp, brave eye that keeps opponents away; the full result shows after 21–42.",
+       "hi": "आँख की होशियारी और वीरता शत्रु से बचाए; पूरा फल 21–42 के बाद।"
+      }
+     },
+     "things": null,
+     "source": "AS p272–275"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "rajYoga": {
+  "matched": [],
+  "total": 25,
+  "notes": [
+   {
+    "code": "raj-rule",
+    "en": "These are exact patterns, so most charts match none. That is normal and takes nothing away from the chart’s other strengths.",
+    "hi": "ये पक्के योग हैं, इसलिए ज़्यादातर कुंडलियों में कोई नहीं मिलता। यह सामान्य है और कुंडली की बाक़ी ताक़त कम नहीं होती।",
+    "source": "AS p351"
+   }
+  ]
+ },
+ "marriage": {
+  "years": [
+   18,
+   21,
+   22,
+   25,
+   30,
+   33,
+   34,
+   37,
+   42,
+   44,
+   45
+  ],
+  "lines": [
+   {
+    "code": "mar-venus",
+    "en": "Venus, the planet of the spouse, is in house 2 and is well placed.",
+    "hi": "जीवनसाथी का ग्रह शुक्र खाना 2 में है और अच्छा है।",
+    "source": "AS p390"
+   },
+   {
+    "code": "mar-how",
+    "en": "Favourable years are years of life whose yearly chart puts Venus or Mercury in house 1, 2, 7, 11 or 12, with no Sun, Moon or Rahu in 3 or 11.",
+    "hi": "शुभ साल वे हैं जिनकी वर्ष कुंडली में शुक्र या बुध खाना 1, 2, 7, 11 या 12 में हों, और खाना 3 या 11 में सूर्य, चंद्र या राहु न हो।",
+    "source": "AS p392"
+   }
+  ]
+ },
+ "children": {
+  "lines": [
+   {
+    "code": "ch-ju",
+    "en": "Jupiter, the planet of children, sits in house 3; its remedy and the family practices below give support.",
+    "hi": "संतान का ग्रह बृहस्पति खाना 3 में है; इसका उपाय और नीचे के पारिवारिक उपाय सहारा देते हैं।",
+    "source": "AS p408"
+   },
+   {
+    "code": "ch-h5",
+    "en": "House 5, the house of children, holds Moon.",
+    "hi": "संतान का खाना 5 में चंद्र हैं।",
+    "source": "AS p408"
+   },
+   {
+    "code": "ch-ke",
+    "en": "Ketu is well placed in house 9: raising children brings blessings.",
+    "hi": "केतु खाना 9 में अच्छा है: बच्चों की परवरिश से बरकत।",
+    "source": "AS p401"
+   },
+   {
+    "code": "ch-rule",
+    "en": "The app never predicts a child’s sex — the book itself forbids it.",
+    "hi": "ऐप बच्चे का लिंग कभी नहीं बताता — किताब खुद इसे मना करती है।",
+    "source": "AS p410"
+   }
+  ],
+  "practices": [
+   {
+    "en": "During pregnancy, tie a red thread on the mother’s arm; at the birth move it to the child and tie a new one for the mother — keep this up for 18 months.",
+    "hi": "गर्भ के समय माँ की बाँह पर लाल धागा; जन्म पर वह बच्चे को और माँ को नया — 18 महीने तक।"
+   },
+   {
+    "en": "Worship Ganesh.",
+    "hi": "गणेश पूजा करें।"
+   },
+   {
+    "en": "Set aside a share of each meal for a cow, a crow and a dog (gau-graas).",
+    "hi": "हर भोजन से गाय, कौए और कुत्ते का हिस्सा निकालें (गौ-ग्रास)।"
+   },
+   {
+    "en": "Before the birth, the mother touches a vessel of milk and sugar (khand), which is sent to a religious place and not taken back.",
+    "hi": "जन्म से पहले माँ दूध और खांड का बर्तन छुए, जो धर्म स्थान भेजा जाए और वापस न लिया जाए।"
+   }
+  ]
+ },
+ "wealth": {
+  "sources": [
+   {
+    "planet": "Ju",
+    "house": 3,
+    "source": {
+     "en": "brothers and sisters",
+     "hi": "भाई-बहन"
+    },
+    "weight": 100
+   },
+   {
+    "planet": "Su",
+    "house": 1,
+    "source": {
+     "en": "your own effort",
+     "hi": "अपनी मेहनत"
+    },
+    "weight": 91
+   },
+   {
+    "planet": "Mo",
+    "house": 5,
+    "source": {
+     "en": "children",
+     "hi": "संतान"
+    },
+    "weight": 82
+   },
+   {
+    "planet": "Ra",
+    "house": 3,
+    "source": {
+     "en": "brothers and sisters",
+     "hi": "भाई-बहन"
+    },
+    "weight": 73
+   },
+   {
+    "planet": "Ma",
+    "house": 11,
+    "source": {
+     "en": "your own earnings",
+     "hi": "अपनी कमाई"
+    },
+    "weight": 68
+   },
+   {
+    "planet": "Ve",
+    "house": 2,
+    "source": {
+     "en": "in-laws",
+     "hi": "ससुराल"
+    },
+    "weight": 55
+   },
+   {
+    "planet": "Ke",
+    "house": 9,
+    "source": {
+     "en": "parents and elders",
+     "hi": "माता-पिता और बड़े"
+    },
+    "weight": 45
+   },
+   {
+    "planet": "Me",
+    "house": 1,
+    "source": {
+     "en": "your own effort",
+     "hi": "अपनी मेहनत"
+    },
+    "weight": 27
+   },
+   {
+    "planet": "Sa",
+    "house": 7,
+    "source": {
+     "en": "your own effort",
+     "hi": "अपनी मेहनत"
+    },
+    "weight": 14
+   }
+  ],
+  "work": [
+   {
+    "planet": "Su",
+    "area": {
+     "en": "government accounts and administration",
+     "hi": "सरकारी हिसाब और प्रशासन"
+    }
+   },
+   {
+    "planet": "Mo",
+    "area": {
+     "en": "education and treasury",
+     "hi": "शिक्षा और खज़ाना"
+    }
+   },
+   {
+    "planet": "Ra",
+    "area": {
+     "en": "electrical work and security",
+     "hi": "बिजली का काम और सुरक्षा"
+    }
+   }
+  ],
+  "notes": [
+   {
+    "code": "wealth-weight",
+    "en": "Weights compare planets by the book’s income table; they are not amounts of money.",
+    "hi": "वज़न किताब की आय तालिका से ग्रहों की तुलना है; यह रकम नहीं है।",
+    "source": "AS p402–403"
+   }
+  ]
+ },
+ "health": {
+  "areas": [],
+  "practices": [
+   {
+    "en": "Once a month, make sweet rotis a few more than the people at home and feed them to animals.",
+    "hi": "महीने में एक बार, घर के लोगों से कुछ ज़्यादा मीठी रोटियाँ बनाकर जानवरों को खिलाएँ।"
+   },
+   {
+    "en": "Every 3 or 6 months, give a ripe yellow pumpkin at a religious place.",
+    "hi": "हर 3 या 6 महीने में पका पीला कद्दू धर्म स्थान में दें।"
+   },
+   {
+    "en": "For someone slow to recover: keep two copper coins at their head overnight and give them to a sanitation worker next morning, for 4 to 43 days.",
+    "hi": "जो जल्दी ठीक न हो: रात को सिरहाने दो ताँबे के सिक्के रखें और सुबह सफ़ाई कर्मचारी को दें, 4 से 43 दिन।"
+   }
+  ],
+  "notes": [
+   {
+    "code": "health-doctor",
+    "en": "These are areas to look after, not a diagnosis. For any health concern, see a doctor.",
+    "hi": "ये ध्यान रखने की बातें हैं, कोई निदान नहीं। सेहत की किसी भी चिंता में डॉक्टर से मिलें।",
+    "source": "AS p427–428"
+   }
+  ]
+ },
+ "notes": [
+  {
+   "code": "p5-house-lines",
+   "en": "Where the book gives no line for a pair in a house, each planet simply gives its own result for that house.",
+   "hi": "जिस खाने के लिए किताब में जोड़ी की पंक्ति नहीं, वहाँ दोनों ग्रह अपना-अपना फल देते हैं।",
+   "source": "AS p257–324"
+  }
+ ]
+}

@@ -15,7 +15,7 @@ const k = kundali as unknown as Kundali;
 describe('kundali chart picker', () => {
   it('offers the fixed charts first, then every varga but D1 and D9 once', () => {
     const values = chartChoices(k).map(c => c.value);
-    expect(values.slice(0, 8)).toEqual([
+    expect(values.slice(0, 7)).toEqual([
       'lagna',
       'moon',
       'D9',
@@ -23,11 +23,12 @@ describe('kundali chart picker', () => {
       TRANSIT_CHOICE,
       'karakamsha',
       'swamsa',
-      'lalKitab',
     ]);
     expect(values).not.toContain('D1');
+    // Lal Kitab is its own sub-module, never a Vedic chart.
+    expect(values).not.toContain('lalKitab');
     expect(values.filter(v => v === 'D9')).toHaveLength(1);
-    expect(values).toHaveLength(8 + 14);
+    expect(values).toHaveLength(7 + 14);
   });
 
   it('finds a chart for every choice except Gochar', () => {
@@ -81,7 +82,7 @@ describe('chart marks', () => {
 
   it('adds marks only to charts drawn from D1 positions', () => {
     expect(chartFor(k, 'lagna')?.marks).toBeDefined();
-    expect(chartFor(k, 'lalKitab')?.marks).toBeDefined();
+    expect(chartFor(k, 'moon')?.marks).toBeDefined();
     expect(chartFor(k, 'D9')?.marks).toBeUndefined();
   });
 });

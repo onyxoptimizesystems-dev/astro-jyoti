@@ -13,6 +13,11 @@ import type {
   LkChart,
   LkPredictions,
   LkRemedies,
+  LkLife,
+  LkCorrection,
+  LkMakaan,
+  LkMind,
+  LkVarshphal,
   Varshphal,
   ChatTurn,
   Milan,
@@ -31,6 +36,11 @@ import sampleKpHoraryJson from '@/data/astrology/sample-kp-horary.json';
 import sampleLalKitabJson from '@/data/astrology/sample-lal-kitab.json';
 import sampleLalKitabPredictionsJson from '@/data/astrology/sample-lal-kitab-predictions.json';
 import sampleLalKitabRemediesJson from '@/data/astrology/sample-lal-kitab-remedies.json';
+import sampleLalKitabLifeJson from '@/data/astrology/sample-lal-kitab-life.json';
+import sampleLalKitabMakaanJson from '@/data/astrology/sample-lal-kitab-makaan.json';
+import sampleLalKitabCorrectionJson from '@/data/astrology/sample-lal-kitab-correction.json';
+import sampleLalKitabMindJson from '@/data/astrology/sample-lal-kitab-mind.json';
+import sampleLalKitabVarshphalJson from '@/data/astrology/sample-lal-kitab-varshphal.json';
 import sampleVarshphalJson from '@/data/astrology/sample-varshphal.json';
 import samplePanchangJson from '@/data/astrology/sample-panchang.json';
 import sampleMilanJson from '@/data/astrology/sample-milan.json';
@@ -48,6 +58,12 @@ const sampleKp = sampleKpJson as unknown as KpChart;
 const sampleLalKitab = sampleLalKitabJson as unknown as LkChart;
 const sampleLalKitabPredictions = sampleLalKitabPredictionsJson as unknown as LkPredictions;
 const sampleLalKitabRemedies = sampleLalKitabRemediesJson as unknown as LkRemedies;
+const sampleLalKitabLife = sampleLalKitabLifeJson as unknown as LkLife;
+const sampleLalKitabMakaan = sampleLalKitabMakaanJson as unknown as LkMakaan;
+const sampleLalKitabMind = sampleLalKitabMindJson as unknown as LkMind;
+const sampleLalKitabCorrection =
+  sampleLalKitabCorrectionJson as unknown as LkCorrection;
+const sampleLalKitabVarshphal = sampleLalKitabVarshphalJson as unknown as LkVarshphal;
 const sampleKpPromises = sampleKpPromisesJson as unknown as KpPromises;
 const sampleKpTimelines = sampleKpTimelinesJson as unknown as Record<
   string,
@@ -245,6 +261,37 @@ export const astrologyRoutes = [
     if (!p)
       throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
     return { ...sampleLalKitabRemedies, profileId: p.id, name: p.name };
+  }),
+  route('GET', '/astrology/profiles/:id/lal-kitab/life', ({ params }) => {
+    const p = profiles.find(x => x.id === params.id);
+    if (!p)
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    return { ...sampleLalKitabLife, profileId: p.id, name: p.name };
+  }),
+  // The chart part only (no answers read), whatever the query asks.
+  route('GET', '/astrology/profiles/:id/lal-kitab/makaan', ({ params }) => {
+    const p = profiles.find(x => x.id === params.id);
+    if (!p)
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    return { ...sampleLalKitabMakaan, profileId: p.id, name: p.name };
+  }),
+  route('GET', '/astrology/profiles/:id/lal-kitab/mind', ({ params }) => {
+    if (!profiles.some(x => x.id === params.id))
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    return sampleLalKitabMind;
+  }),
+  // The questions and marks only (no answers scored), whatever the query asks.
+  route('GET', '/astrology/profiles/:id/lal-kitab/correction', ({ params }) => {
+    if (!profiles.some(x => x.id === params.id))
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    return sampleLalKitabCorrection;
+  }),
+  // One saved year (the year of life running at export time), whatever ?age= asks for.
+  route('GET', '/astrology/profiles/:id/lal-kitab/varshphal', ({ params }) => {
+    const p = profiles.find(x => x.id === params.id);
+    if (!p)
+      throw new MockHttpError(404, 'Birth profile not found', 'NOT_FOUND');
+    return { ...sampleLalKitabVarshphal, profileId: p.id, name: p.name };
   }),
   route('GET', '/astrology/profiles/:id/kp/promises', ({ params }) => {
     const p = profiles.find(x => x.id === params.id);

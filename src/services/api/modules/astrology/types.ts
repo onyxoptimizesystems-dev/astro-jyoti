@@ -1238,7 +1238,7 @@ export interface LkRinPitri {
 export interface LkFortune {
   planet: GrahaCode | null;
   house: number | null;
-  step: 'jupiter-saturn' | 'exalted' | 'fist' | 'fallback' | 'none';
+  step: 'exalted' | 'home' | 'fist' | 'fallback' | 'none';
   en: string;
   hi: string;
 }
@@ -1368,7 +1368,306 @@ export interface LkRemedies {
   rinPitri: LkRinRemedy[];
   marriage: LkNote[];
   forEveryone: { en: string[]; hi: string[] };
-  /** Lines for this chart held back until the owner decides. */
-  heldForReview: number;
+  /** Book remedies for this chart left out for safety or respect (animals, ingestion, cremation grounds…). */
+  omitted: number;
+  notes: LkNote[];
+}
+
+/** P4: a planet's place in the year chart. */
+export interface LkYearPlanet {
+  planet: GrahaCode;
+  birthHouse: number;
+  house: number;
+  tone: LkTone;
+}
+
+/** P4: Lal Kitab varshphal — one year of life (birthday to birthday), from the 120-year table. */
+export interface LkVarshphal {
+  profileId: string;
+  name: string;
+  /** Year of life shown, 1–120 (year 1 = birth to first birthday). */
+  age: number;
+  /** Year of life running today. */
+  currentAge: number;
+  /** ISO dates: this year runs from `from` up to the day before `to`. */
+  from: string;
+  to: string;
+  /** Birth house K → year house `houseMap[K - 1]`. */
+  houseMap: number[];
+  planets: LkYearPlanet[];
+  houses: { house: number; planets: GrahaCode[] }[];
+  ruler: { planet: GrahaCode; from: number; to: number; text: LkText };
+  peakMonth: {
+    month: number;
+    from: string;
+    to: string;
+    indian: LkText;
+    text: LkText;
+  };
+  fortune: LkFortune;
+  moonChart: { planet: GrahaCode; house: number }[];
+  deceit: { planets: GrahaCode[]; notes: LkNote[] };
+  mahadasha: {
+    immune: boolean;
+    reasons: LkNote[];
+    watch: { planet: GrahaCode; years: number; text: LkText }[];
+  };
+  travel: {
+    ketuHouse: number;
+    text: LkText;
+    avoid: { weekdays: number[]; days: LkText; direction: LkText } | null;
+    source: string;
+  };
+  tithi: LkNote;
+  remedies: { active: LkRemedyPick[]; quick: LkRemedyPick[]; notes: LkNote[] };
+  notes: LkNote[];
+}
+
+export interface LkVarshphalArgs {
+  profileId: string;
+  /** Year of life 1–120; omit for the one running now. */
+  age?: number;
+}
+
+/** P5: one pair of planets sharing a house, read in its good or troubled state. */
+export interface LkPairReading {
+  planets: [GrahaCode, GrahaCode];
+  friendship: 'friend' | 'enemy' | 'equal';
+  state: 'good' | 'troubled';
+  title: LkText;
+  text: LkText;
+  /** P5b: the book's line for this pair in this house; the other side when only that is given. */
+  houseLine: { side: 'good' | 'troubled'; text: LkText } | null;
+  things: LkText | null;
+  source: string;
+}
+
+/** P5b: a raj yoga from the book's table that the chart matches in full. */
+export interface LkRajYoga {
+  no: number;
+  houses: { house: number; planets: GrahaCode[] }[];
+  rest: number[] | null;
+}
+
+/** P5: planets sharing one house. */
+export interface LkCombo {
+  house: number;
+  planets: GrahaCode[];
+  pairs: LkPairReading[];
+  note: LkText | null;
+}
+
+/** P5: Lal Kitab combinations and life areas. */
+export interface LkLife {
+  profileId: string;
+  name: string;
+  combos: LkCombo[];
+  /** P5b: raj yogas matched; empty for most charts. */
+  rajYoga: { matched: LkRajYoga[]; total: number; notes: LkNote[] };
+  marriage: { years: number[]; lines: LkNote[] };
+  /** Gentle only: never a child's sex, never a childlessness verdict. */
+  children: { lines: LkNote[]; practices: LkText[] };
+  wealth: {
+    /** Strongest first; weight is relative (0–100), not money. */
+    sources: { planet: GrahaCode; house: number; source: LkText; weight: number }[];
+    work: { planet: GrahaCode; area: LkText }[];
+    notes: LkNote[];
+  };
+  /** Areas to look after for troubled planets — not medical advice. */
+  health: {
+    areas: { planet: GrahaCode; house: number; area: LkText }[];
+    practices: LkText[];
+    notes: LkNote[];
+  };
+  notes: LkNote[];
+}
+
+/* ---------- Lal Kitab P6 makaan (house) ---------- */
+
+export type LkDoorDir = 'east' | 'west' | 'north' | 'south';
+export type LkPlotShapeKind = 'regular' | 'bulge' | 'armless';
+
+export interface LkMakaanMeasure {
+  length: number;
+  width: number;
+  /** (length + width) × 3 − 1 */
+  value: number;
+  remainder: number;
+  good: boolean;
+  effect: LkText;
+}
+
+/** The eight directions of the home and its centre. */
+export type LkSeatDir =
+  | 'nw'
+  | 'n'
+  | 'ne'
+  | 'w'
+  | 'c'
+  | 'e'
+  | 'sw'
+  | 's'
+  | 'se';
+
+export interface LkMakaanSeat {
+  dir: LkSeatDir;
+  place: LkText;
+  ruler: GrahaCode;
+  houses: number[];
+  suits: LkText | null;
+  /** Allowed here although a hostile planet rules them. */
+  allows: LkText | null;
+  hostile: GrahaCode[];
+  planets: { code: GrahaCode; house: number; tone: LkTone }[];
+}
+
+export interface LkMakaanCourtyard {
+  house: number;
+  planets: GrahaCode[];
+  courtyard: number;
+  courtyardPlanets: GrahaCode[];
+  judges: { code: GrahaCode; house: number; tone: LkTone }[];
+  text: LkText;
+}
+
+export interface LkMakaan {
+  profileId: string;
+  name: string;
+  saturn: { house: number; text: LkText; note: LkText; source: string };
+  rooms: {
+    house: number;
+    side: 'right' | 'left';
+    planets: { code: GrahaCode; tone: LkTone }[];
+  }[];
+  roomNote: LkText;
+  /** Nine parts of the home, row by row with north at the top. */
+  seats: LkMakaanSeat[];
+  seatLines: LkNote[];
+  courtyards: LkMakaanCourtyard[];
+  chartLines: LkNote[];
+  checklistSource: string;
+  checklist: { code: string; planet: GrahaCode; text: LkText }[];
+  signs: {
+    planet: GrahaCode;
+    house: number;
+    tone: LkTone;
+    signs: LkText[];
+    text: LkText;
+  }[];
+  door: {
+    dir: LkDoorDir;
+    rank: number;
+    text: LkText;
+    remedy: LkText | null;
+  } | null;
+  plot: {
+    corners: number | null;
+    shape: LkPlotShapeKind;
+    good: boolean | null;
+    lines: LkText[];
+  } | null;
+  measures: LkMakaanMeasure[];
+  beams: {
+    count: number;
+    remainder: number;
+    text: LkText;
+    direction: LkText;
+  } | null;
+  practices: { text: LkText; source: string }[];
+  notes: LkNote[];
+}
+
+/** Answers about the house; every field optional. */
+export interface LkMakaanAnswers {
+  door?: LkDoorDir;
+  corners?: number;
+  shape?: LkPlotShapeKind;
+  beams?: number;
+  /** Room sizes in hand-lengths. */
+  rooms?: { length: number; width: number }[];
+  signs?: string[];
+}
+
+export interface LkMakaanArgs extends LkMakaanAnswers {
+  profileId: string;
+}
+
+/* ---------- Lal Kitab P7: chart check (palm and life) ---------- */
+
+export type LkLifeAnswer = 'good' | 'bad';
+export type LkPalmLine = 'fish' | 'crow';
+
+export interface LkCorrectionQuestion {
+  planet: GrahaCode;
+  areas: LkText;
+  signs: LkText | null;
+}
+
+export interface LkPalmMark {
+  code: string;
+  name: LkText;
+  place: { planet: GrahaCode; houses: number[] }[];
+  meaning: LkText;
+}
+
+export interface LkCorrectionCheck {
+  kind: 'life' | 'mark' | 'line';
+  code: string;
+  planet: GrahaCode;
+  house: number;
+  ok: boolean;
+}
+
+export interface LkCorrectionCandidate {
+  /** Signs the lagna is moved: + later, − earlier, 0 = the birth chart. */
+  shift: number;
+  matched: number;
+  checked: number;
+  houses: { planet: GrahaCode; house: number }[];
+  checks: LkCorrectionCheck[];
+}
+
+export interface LkCorrection {
+  source: string;
+  questions: LkCorrectionQuestion[];
+  marks: LkPalmMark[];
+  lines: { code: LkPalmLine; text: LkText }[];
+  candidates: LkCorrectionCandidate[];
+  best: number | null;
+  verdict: LkText | null;
+  readings: { code: string; name: LkText; meaning: LkText }[];
+  notes: LkNote[];
+}
+
+export interface LkCorrectionAnswers {
+  life: Partial<Record<GrahaCode, LkLifeAnswer>>;
+  marks: string[];
+  line?: LkPalmLine;
+}
+
+export interface LkCorrectionArgs extends LkCorrectionAnswers {
+  profileId: string;
+}
+
+/* ---------- Lal Kitab P8: mind profile (brain houses) ---------- */
+
+export interface LkMindQuality {
+  no: number;
+  house: number;
+  planets: GrahaCode[];
+  quality: LkText;
+  text: LkText;
+  strong: boolean;
+  result: boolean;
+}
+
+export interface LkMind {
+  source: string;
+  houses: {
+    house: number;
+    planets: GrahaCode[];
+    qualities: LkMindQuality[];
+  }[];
+  strong: LkMindQuality[];
   notes: LkNote[];
 }

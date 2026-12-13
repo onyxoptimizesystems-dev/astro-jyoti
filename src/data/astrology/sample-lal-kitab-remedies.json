@@ -231,28 +231,6 @@
   ],
   "rinPitri": [
     {
-      "planet": "Ju",
-      "house": 2,
-      "by": [
-        "Ve"
-      ],
-      "debt": {
-        "en": "Ancestral debt (pitri rin)",
-        "hi": "पितृ ऋण"
-      },
-      "steps": {
-        "en": [
-          "One coin from each member to a temple on one day",
-          "Or care for a temple or peepal within 16 steps of the door"
-        ],
-        "hi": [
-          "हर सदस्य से एक सिक्का, एक ही दिन मंदिर में",
-          "या घर के दरवाज़े से 16 कदम के भीतर पीपल/मंदिर की सेवा"
-        ]
-      },
-      "source": "AS p33–35; AS p35–38"
-    },
-    {
       "planet": "Ma",
       "house": 1,
       "by": [
@@ -324,6 +302,6 @@
       "घर में बार-बार बीमारी: पका पीला खोखला कद्दू हर 3–6 महीने धर्मस्थान में"
     ]
   },
-  "heldForReview": 0,
+  "omitted": 0,
   "notes": []
 }

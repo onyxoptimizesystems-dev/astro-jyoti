@@ -6,7 +6,6 @@ import type {
   Kundali,
   Varshphal,
 } from '@/services/api/modules/astrology/types';
-import { chartFor } from '../kundaliCharts';
 import {
   byRank,
   kpCuspRows,
@@ -58,17 +57,10 @@ describe('Varshphal', () => {
   });
 });
 
-describe('Shad Bala and Lal Kitab', () => {
+describe('Shad Bala', () => {
   it('ranks all seven grahas once and splits the total into six parts', () => {
     const ranked = byRank(k.shadbala.rows);
     expect(ranked.map(r => r.rank)).toEqual([1, 2, 3, 4, 5, 6, 7]);
     expect(shadbalaParts(ranked[0]).split(' · ')).toHaveLength(6);
-  });
-
-  it('draws the Lal Kitab chart with Mesha in house 1', () => {
-    const pick = chartFor(k, 'lalKitab');
-    expect(pick?.chart.houseSigns[0]).toBe(1);
-    const sun = pick?.chart.placements.find(p => p.code === 'Su');
-    expect(sun?.house).toBe(sun?.sign);
   });
 });
