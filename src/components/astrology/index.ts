@@ -49,3 +49,4 @@ export { LkMakaanView } from './LkMakaanView';
 export { LkTrackerCard } from './LkTrackerCard';
 export { LkCorrectionView } from './LkCorrectionView';
 export { LkMindView } from './LkMindView';
+export * from './LanguageSwitch';

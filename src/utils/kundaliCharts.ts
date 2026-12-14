@@ -9,6 +9,8 @@ import type {
   PlanetPosition,
 } from '@/services/api/modules/astrology/types';
 import type { DetailRow } from './astrology';
+import { bi, KundaliLang } from './kundaliYogas';
+import { vargaText, vedicName } from './vedicNames';
 
 export interface ChartChoice {
   value: string;
@@ -28,13 +30,14 @@ export type ChartMarks = Partial<Record<string, ChartMark>>;
 export const CHART_SYMBOLS: {
   symbol: string;
   label: string;
+  labelHi: string;
   has: (p: PlanetPosition) => boolean;
 }[] = [
-  { symbol: '*', label: 'Retrograde', has: p => p.retrograde },
-  { symbol: '^', label: 'Combust', has: p => p.combust },
-  { symbol: '□', label: 'Vargottama', has: p => p.vargottama },
-  { symbol: '↑', label: 'Exalted', has: p => p.dignity === 'exalted' },
-  { symbol: '↓', label: 'Debilitated', has: p => p.dignity === 'debilitated' },
+  { symbol: '*', label: 'Retrograde', labelHi: 'वक्री', has: p => p.retrograde },
+  { symbol: '^', label: 'Combust', labelHi: 'अस्त', has: p => p.combust },
+  { symbol: '□', label: 'Vargottama', labelHi: 'वर्गोत्तम', has: p => p.vargottama },
+  { symbol: '↑', label: 'Exalted', labelHi: 'उच्च', has: p => p.dignity === 'exalted' },
+  { symbol: '↓', label: 'Debilitated', labelHi: 'नीच', has: p => p.dignity === 'debilitated' },
 ];
 export const RETROGRADE_SYMBOL = CHART_SYMBOLS[0].symbol;
 
@@ -68,8 +71,11 @@ export const TRANSIT_CHOICE = 'transit';
 interface FixedChart {
   value: string;
   label: string;
+  labelHi: string;
   firstHouseLabel?: string;
+  firstHouseLabelHi?: string;
   caption?: string;
+  captionHi?: string;
   pick?: (k: Kundali) => ChartView | undefined;
   /** Placements are D1 positions, so degree and dignity marks apply. */
   d1?: boolean;
@@ -80,88 +86,136 @@ const FIXED: FixedChart[] = [
   {
     value: 'lagna',
     label: 'Lagna',
+    labelHi: 'लग्न',
     firstHouseLabel: 'LAGNA',
+    firstHouseLabelHi: 'लग्न',
     caption: 'D1 Rashi chart from the lagna',
+    captionHi:
+      'लग्न से D1 राशि चक्र',
     pick: k => k.charts.lagna,
     d1: true,
   },
   {
     value: 'moon',
     label: 'Chandra',
+    labelHi: 'चन्द्र',
     firstHouseLabel: 'CHANDRA',
+    firstHouseLabelHi: 'चन्द्र',
     caption: 'D1 placements counted from the Moon sign',
+    captionHi:
+      'D1 के ग्रह, चन्द्र राशि से गिने हुए',
     pick: k => k.charts.moon,
     d1: true,
   },
-  { value: 'D9', label: 'Navamsa' },
+  { value: 'D9', label: 'Navamsa', labelHi: 'नवांश' },
   {
     value: 'chalit',
     label: 'Chalit',
+    labelHi: 'चलित',
     firstHouseLabel: 'BHAVA 1',
+    firstHouseLabelHi: 'भाव 1',
     caption:
       'Bhava Chalit (Sripati): grahas placed by house cusps; each number is the sign of that bhava madhya',
+    captionHi:
+      'भाव चलित (श्रीपति): ग्रह भाव-सन्धि के अनुसार रखे हैं; हर अंक उस भाव मध्य की राशि है',
     pick: k => k.chalit,
     d1: true,
   },
-  { value: TRANSIT_CHOICE, label: 'Gochar' },
+  { value: TRANSIT_CHOICE, label: 'Gochar', labelHi: 'गोचर' },
   {
     value: 'karakamsha',
     label: 'Karakamsha',
+    labelHi: 'कारकांश',
     firstHouseLabel: 'KARAKAMSHA',
+    firstHouseLabelHi: 'कारकांश',
     caption: "D1 placements from the Atmakaraka's navamsa sign",
+    captionHi:
+      'आत्मकारक की नवांश राशि से D1 के ग्रह',
     pick: k => k.jaimini.karakamsha,
     d1: true,
   },
   {
     value: 'swamsa',
     label: 'Swamsa',
+    labelHi: 'स्वांश',
     firstHouseLabel: 'SWAMSA',
+    firstHouseLabelHi: 'स्वांश',
     caption: 'D9 placements from the Karakamsha sign',
+    captionHi:
+      'कारकांश राशि से D9 के ग्रह',
     pick: k => k.jaimini.swamsa,
   },
 ];
 
 /** Every chart the picker offers: the fixed ones, then D2 … D60 (D1 is the Lagna chart). */
-export function chartChoices(k: Pick<Kundali, 'vargas'>): ChartChoice[] {
-  const fixed = FIXED.map(f => ({ value: f.value, label: f.label }));
+export function chartChoices(
+  k: Pick<Kundali, 'vargas'>,
+  lang: KundaliLang = 'en',
+): ChartChoice[] {
+  const fixed = FIXED.map(f => ({
+    value: f.value,
+    label: bi(lang, f.label, f.labelHi),
+  }));
   const taken = new Set(['D1', ...fixed.map(f => f.value)]);
   return fixed.concat(
     k.vargas
       .filter(v => !taken.has(v.code))
-      .map(v => ({ value: v.code, label: `${v.code} ${v.name}` })),
+      .map(v => ({
+        value: v.code,
+        label: `${v.code} ${vargaText(v, lang).name}`,
+      })),
   );
 }
 
 /** The chart for a choice, or null for Gochar (drawn by its own panel) or an unknown value. */
-export function chartFor(k: Kundali, value: string): ChartPick | null {
+export function chartFor(
+  k: Kundali,
+  value: string,
+  lang: KundaliLang = 'en',
+): ChartPick | null {
   const fixed = FIXED.find(f => f.value === value);
   if (fixed?.pick) {
     const chart = fixed.pick(k);
     return chart
       ? {
           chart,
-          firstHouseLabel: fixed.firstHouseLabel ?? '',
-          caption: fixed.caption ?? '',
+          firstHouseLabel: bi(
+            lang,
+            fixed.firstHouseLabel ?? '',
+            fixed.firstHouseLabelHi,
+          ),
+          caption: bi(lang, fixed.caption ?? '', fixed.captionHi),
           marks: fixed.d1 ? chartMarks(k.planets) : undefined,
         }
       : null;
   }
   const varga = k.vargas.find(v => v.code === value);
   if (!varga) return null;
+  const text = vargaText(varga, lang);
   return {
     chart: varga.chart,
-    firstHouseLabel: `${varga.code} LAGNA`,
-    caption: `${varga.code} ${varga.name} — ${varga.signifies}`,
+    firstHouseLabel: `${varga.code} ${bi(lang, 'LAGNA', 'लग्न')}`,
+    caption: `${varga.code} ${text.name} — ${text.signifies}`,
   };
 }
 
 /** "Saturn 27°19′" rows for the chara karakas, Atmakaraka first. */
-export const karakaRows = (j: Jaimini): DetailRow[] => [
+export const karakaRows = (
+  j: Jaimini,
+  lang: KundaliLang = 'en',
+): DetailRow[] => [
   ...j.charaKarakas.map(c => ({
-    label: `${c.roleName} (${c.role})`,
-    value: `${c.grahaName} ${c.degree.slice(0, 6)}`,
+    label: bi(
+      lang,
+      `${c.roleName} (${c.role})`,
+      vedicName('charaKaraka', c.role, lang),
+    ),
+    value: `${vedicName('graha', c.grahaName, lang)} ${c.degree.slice(0, 6)}`,
   })),
-  { label: 'Karakamsha', value: j.karakamshaSign },
+  {
+    label: bi(lang, 'Karakamsha', 'कारकांश'),
+    value: vedicName('sign', j.karakamshaSign, lang),
+  },
 ];
 
 /** Sarvashtakavarga reading: 28+ bindus is a strong sign, under 25 a weak one. */

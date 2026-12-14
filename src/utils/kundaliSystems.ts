@@ -13,6 +13,8 @@ import type {
 } from '@/services/api/modules/astrology/types';
 import type { DetailRow } from './astrology';
 import { RETROGRADE_SYMBOL } from './kundaliCharts';
+import { bi, KundaliLang } from './kundaliYogas';
+import { vedicName } from './vedicNames';
 
 /** "Maka 11°18′" — sign abbreviation and degree to the minute. */
 const at = (sign: string, degree: string) =>
@@ -83,34 +85,63 @@ export const varshphalBounds = (v: Pick<Varshphal, 'year' | 'age'>) => ({
 });
 
 /** The five office-bearers, each with the reason it holds the office. */
-export const officerRows = (v: Varshphal): DetailRow[] =>
+export const officerRows = (
+  v: Varshphal,
+  lang: KundaliLang = 'en',
+): DetailRow[] =>
   v.officers.map(o => ({
-    label: o.role,
-    value: `${o.grahaName} · ${o.basis}`,
+    label: bi(lang, o.role, o.roleHi),
+    value: `${vedicName('graha', o.grahaName, lang)} · ${bi(
+      lang,
+      o.basis,
+      o.basisHi,
+    )}`,
   }));
 
 /** Solar return time, day or night, and the Muntha. */
-export const varshphalRows = (v: Varshphal): DetailRow[] => [
-  { label: 'Varsha pravesh', value: v.praveshLocal },
-  { label: 'Return by', value: v.dayReturn ? 'Day' : 'Night' },
-  { label: 'Completed years', value: String(v.age) },
-  {
-    label: 'Muntha',
-    value: `${v.muntha.sign}, house ${v.muntha.house} (lord ${v.muntha.lordName})`,
-  },
-];
+export function varshphalRows(
+  v: Varshphal,
+  lang: KundaliLang = 'en',
+): DetailRow[] {
+  const { sign, house, lordName } = v.muntha;
+  return [
+    { label: bi(lang, 'Varsha pravesh', 'वर्ष प्रवेश'), value: v.praveshLocal },
+    {
+      label: bi(lang, 'Return by', 'प्रवेश का समय'),
+      value: v.dayReturn ? bi(lang, 'Day', 'दिन') : bi(lang, 'Night', 'रात्रि'),
+    },
+    { label: bi(lang, 'Completed years', 'पूरे वर्ष'), value: String(v.age) },
+    {
+      label: bi(lang, 'Muntha', 'मुंथा'),
+      value: bi(
+        lang,
+        `${sign}, house ${house} (lord ${lordName})`,
+        `${vedicName('sign', sign, lang)}, भाव ${house} (स्वामी ${vedicName(
+          'graha',
+          lordName,
+          lang,
+        )})`,
+      ),
+    },
+  ];
+}
 
 /** "Sthana 3.26 · Dig 0.78 …" in rupas. */
-export function shadbalaParts(r: ShadbalaRow): string {
-  const parts: [string, number][] = [
-    ['Sthana', r.sthana],
-    ['Dig', r.dig],
-    ['Kala', r.kala],
-    ['Cheshta', r.cheshta],
-    ['Naisargika', r.naisargika],
-    ['Drik', r.drik],
+export function shadbalaParts(
+  r: ShadbalaRow,
+  lang: KundaliLang = 'en',
+): string {
+  const parts: [string, string, number][] = [
+    ['Sthana', 'स्थान', r.sthana],
+    ['Dig', 'दिक्', r.dig],
+    ['Kala', 'काल', r.kala],
+    ['Cheshta', 'चेष्टा', r.cheshta],
+    ['Naisargika', 'नैसर्गिक', r.naisargika],
+    ['Drik', 'दृक्', r.drik],
   ];
-  return parts.map(([k, v]) => `${k} ${(v / 60).toFixed(2)}`).join(' · ');
+  return parts
+    .map(([en, hi, v]) => `${bi(lang, en, hi)} ${(v / 60).toFixed(2)}`)
+    .join(' · ');
 }
 
 export const isStrong = (r: ShadbalaRow) => r.ratio >= 1;

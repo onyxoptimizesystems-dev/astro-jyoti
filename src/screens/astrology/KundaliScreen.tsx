@@ -39,6 +39,7 @@ import {
   FriendshipGrid,
   KundaliChart,
   KundaliDrawer,
+  LanguageSwitch,
   KpReportView,
   LalKitabView,
   LkReadingView,
@@ -54,6 +55,7 @@ import {
   ShadbalaList,
   TransitPanel,
 } from '@/components/astrology';
+import { useLanguage } from '@/hooks/useLanguage';
 import { useKpReport } from '@/hooks/useKpReport';
 import { useLalKitab } from '@/hooks/useLalKitab';
 import { useLalKitabPredictions } from '@/hooks/useLalKitabPredictions';
@@ -69,8 +71,6 @@ import { useLkRemedyTracker } from '@/hooks/useLkRemedyTracker';
 import { useOpenKundaliPdf } from '@/hooks/useOpenKundaliPdf';
 import { useProfileActions } from '@/hooks/useProfileActions';
 import { ROUTES } from '@/navigation/routes';
-import { useAppDispatch, useAppSelector } from '@/redux/hooks';
-import { setLanguage } from '@/redux/slices/appSlice';
 import type { MainScreenProps } from '@/navigation/types';
 import { Kundali, useGetKundaliQuery } from '@/services/api/modules/astrology';
 import {
@@ -102,20 +102,21 @@ import {
   LkSection,
   lkSectionOptions,
 } from '@/utils/lalKitab';
-import { KUNDALI_LANGS } from '@/utils/kundaliYogas';
-import { DISCLAIMER } from '@/utils/modules';
+import { bi, KundaliLang } from '@/utils/kundaliYogas';
+import { DISCLAIMER, DISCLAIMER_HI } from '@/utils/modules';
 import { colors, moduleColors, spacing } from '@/utils/theme';
+import { vedicName } from '@/utils/vedicNames';
 
 const C = moduleColors.astrology;
 type Tab = KundaliTab;
-const TABS = [
-  { value: 'chart', label: 'Chart' },
-  { value: 'planets', label: 'Planets' },
-  { value: 'yogas', label: 'Yogas' },
-  { value: 'dasha', label: 'Dasha' },
-  { value: 'details', label: 'Details' },
-  { value: 'predictions', label: 'Insights' },
-] as const;
+const TABS: { value: Tab; label: string; labelHi: string }[] = [
+  { value: 'chart', label: 'Chart', labelHi: 'कुंडली' },
+  { value: 'planets', label: 'Planets', labelHi: 'ग्रह' },
+  { value: 'yogas', label: 'Yogas', labelHi: 'योग' },
+  { value: 'dasha', label: 'Dasha', labelHi: 'दशा' },
+  { value: 'details', label: 'Details', labelHi: 'विवरण' },
+  { value: 'predictions', label: 'Insights', labelHi: 'फल' },
+];
 
 export function KundaliScreen({
   route,
@@ -129,8 +130,7 @@ export function KundaliScreen({
   const actions = useProfileActions(route.params.profileId, () =>
     navigation.goBack(),
   );
-  const language = useAppSelector(s => s.app.language);
-  const dispatch = useAppDispatch();
+  const [lang, setLang] = useLanguage();
   const [menuOpen, setMenuOpen] = useState(false);
   const [system, setSystem] = useState<KundaliSystem>('vedic');
   const [kpSection, setKpSection] = useState<KpSection>('chart');
@@ -225,7 +225,17 @@ export function KundaliScreen({
           eyebrow="जन्म कुंडली"
           title={k?.name ?? 'Kundali'}
           subtitle={
-            k ? `${k.lagnaSign} lagna · ${k.nakshatra} nakshatra` : undefined
+            k
+              ? bi(
+                  lang,
+                  `${k.lagnaSign} lagna · ${k.nakshatra} nakshatra`,
+                  `${vedicName('sign', k.lagnaSign, lang)} लग्न · ${vedicName(
+                    'nakshatra',
+                    k.nakshatra,
+                    lang,
+                  )} नक्षत्र`,
+                )
+              : undefined
           }
           from={C.dark}
           to={C.main}
@@ -263,27 +273,27 @@ export function KundaliScreen({
           <>
             <FadeInView style={styles.row}>
               <StatTile
-                label="Lagna"
-                value={data.lagnaSign}
+                label={bi(lang, 'Lagna', 'लग्न')}
+                value={vedicName('sign', data.lagnaSign, lang)}
                 icon={Sunrise}
                 color={C.main}
               />
               <StatTile
-                label="Moon sign"
-                value={data.moonSign}
+                label={bi(lang, 'Moon sign', 'चन्द्र राशि')}
+                value={vedicName('sign', data.moonSign, lang)}
                 icon={Moon}
                 color={C.main}
               />
               <StatTile
-                label="Nakshatra"
-                value={data.nakshatra}
+                label={bi(lang, 'Nakshatra', 'नक्षत्र')}
+                value={vedicName('nakshatra', data.nakshatra, lang)}
                 icon={Star}
                 color={C.main}
               />
             </FadeInView>
 
             <ChipGroup
-              options={systemOptions(language)}
+              options={systemOptions(lang)}
               value={system}
               onChange={setSystem}
               color={C.main}
@@ -292,22 +302,17 @@ export function KundaliScreen({
             {system === 'kp' && (
               <FadeInView style={styles.gap}>
                 <ChipGroup
-                  options={kpSectionOptions(language)}
+                  options={kpSectionOptions(lang)}
                   value={kpSection}
                   onChange={setKpSection}
                   color={C.main}
                   scroll
                 />
-                <SegmentedControl
-                  segments={KUNDALI_LANGS}
-                  value={language}
-                  onChange={l => dispatch(setLanguage(l))}
-                  color={C.main}
-                />
+                <LanguageSwitch />
                 <KpReportView
                   report={kp}
                   sections={[kpSection]}
-                  lang={language}
+                  lang={lang}
                   onRectify={() =>
                     navigation.navigate(ROUTES.KP_RECTIFY, { profileId })
                   }
@@ -319,63 +324,58 @@ export function KundaliScreen({
             {system === 'lalKitab' && (
               <FadeInView style={styles.gap}>
                 <ChipGroup
-                  options={lkSectionOptions(language)}
+                  options={lkSectionOptions(lang)}
                   value={lkSection}
                   onChange={setLkSection}
                   color={C.main}
                   scroll
                 />
-                <SegmentedControl
-                  segments={KUNDALI_LANGS}
-                  value={language}
-                  onChange={l => dispatch(setLanguage(l))}
-                  color={C.main}
-                />
+                <LanguageSwitch />
                 {lkSection === 'varshphal' ? (
                   <LkVarshphalView
                     query={lalKitabVarshphal}
-                    lang={language}
+                    lang={lang}
                     tracker={lkTracker}
                     onAge={setLkAge}
                   />
                 ) : lkSection === 'mind' ? (
-                  <LkMindView query={lalKitabMind} lang={language} />
+                  <LkMindView query={lalKitabMind} lang={lang} />
                 ) : lkSection === 'correction' ? (
                   <LkCorrectionView
                     query={lalKitabCorrection}
                     form={lkCorrectionForm}
-                    lang={language}
+                    lang={lang}
                   />
                 ) : lkSection === 'makaan' ? (
                   <LkMakaanView
                     query={lalKitabMakaan}
                     form={lkMakaanForm}
-                    lang={language}
+                    lang={lang}
                   />
                 ) : isLkLifeSection(lkSection) ? (
                   <LkLifeView
                     query={lalKitabLife}
                     section={lkSection}
-                    lang={language}
+                    lang={lang}
                   />
                 ) : isLkReadingSection(lkSection) ? (
                   <LkReadingView
                     query={lalKitabReading}
                     section={lkSection}
-                    lang={language}
+                    lang={lang}
                   />
                 ) : isLkRemedySection(lkSection) ? (
                   <LkRemediesView
                     query={lalKitabRemedies}
                     section={lkSection}
-                    lang={language}
+                    lang={lang}
                     tracker={lkTracker}
                   />
                 ) : (
                   <LalKitabView
                     query={lalKitab}
                     section={lkSection}
-                    lang={language}
+                    lang={lang}
                   />
                 )}
               </FadeInView>
@@ -384,40 +384,44 @@ export function KundaliScreen({
             {system === 'vedic' && (
               <>
                 <SegmentedControl
-                  segments={TABS}
+                  segments={TABS.map(t => ({
+                    value: t.value,
+                    label: bi(lang, t.label, t.labelHi),
+                  }))}
                   value={tab}
                   onChange={setTab}
                   color={C.main}
                 />
+                <LanguageSwitch />
 
                 {tab === 'chart' && (
                   <FadeInView style={styles.gap}>
                     <ChipGroup
-                      options={chartChoices(data)}
+                      options={chartChoices(data, lang)}
                       value={chartKey}
                       onChange={setChartKey}
                       color={C.main}
                       scroll
                     />
                     {chartKey === TRANSIT_CHOICE ? (
-                      <TransitPanel profileId={data.profileId} />
+                      <TransitPanel profileId={data.profileId} lang={lang} />
                     ) : (
-                      <ChartCard data={data} chartKey={chartKey} />
+                      <ChartCard data={data} chartKey={chartKey} lang={lang} />
                     )}
                     {chartKey === 'chalit' && (
                       <Card>
                         <SectionHeader
-                          title="Bhava madhya and sandhi"
-                          subtitle="Where each house starts, peaks and ends"
+                          title={bi(lang, 'Bhava madhya and sandhi', 'भाव मध्य और सन्धि')}
+                          subtitle={bi(lang, 'Where each house starts, peaks and ends', 'हर भाव कहाँ से शुरू, कहाँ मध्य और कहाँ समाप्त')}
                         />
-                        <BhavaTable bhavas={data.bhavas} />
+                        <BhavaTable bhavas={data.bhavas} lang={lang} />
                       </Card>
                     )}
                     <Card>
-                      <SectionHeader title="More systems" />
+                      <SectionHeader title={bi(lang, 'More systems', 'अन्य पद्धतियाँ')} />
                       <ListItem
-                        title="KP chart"
-                        subtitle="Placidus cusps, star and sub lords, significators"
+                        title={bi(lang, 'KP chart', 'केपी कुंडली')}
+                        subtitle={bi(lang, 'Placidus cusps, star and sub lords, significators', 'प्लेसिडस भाव, नक्षत्र और उप-स्वामी, कारक ग्रह')}
                         icon={Target}
                         iconColor={C.main}
                         iconBackground={C.light}
@@ -425,8 +429,8 @@ export function KundaliScreen({
                       />
                       <Divider inset={52} />
                       <ListItem
-                        title="Varshphal"
-                        subtitle="Annual chart from each birthday, Muntha, office-bearers"
+                        title={bi(lang, 'Varshphal', 'वर्षफल')}
+                        subtitle={bi(lang, 'Annual chart from each birthday, Muntha, office-bearers', 'हर जन्मदिन से वर्ष कुंडली, मुंथा, पंचाधिकारी')}
                         icon={CalendarDays}
                         iconColor={C.main}
                         iconBackground={C.light}
@@ -438,6 +442,7 @@ export function KundaliScreen({
                       />
                       <Divider inset={52} />
                       <ReportActions
+                        lang={lang}
                         onChat={openChat}
                         onPdf={pdf.open}
                         pdfLoading={pdf.isLoading}
@@ -452,36 +457,42 @@ export function KundaliScreen({
                       {data.planets.map((p, i) => (
                         <View key={p.code}>
                           {i > 0 && <Divider inset={52} />}
-                          <PlanetRow planet={p} />
+                          <PlanetRow planet={p} lang={lang} />
                         </View>
                       ))}
                     </Card>
                     <Card>
-                      <SectionHeader title="Planet friendship" />
-                      <FriendshipGrid friendship={data.friendship} />
+                      <SectionHeader title={bi(lang, 'Planet friendship', 'ग्रह मैत्री')} />
+                      <FriendshipGrid friendship={data.friendship} lang={lang} />
                     </Card>
                     <Card>
                       <SectionHeader
-                        title="Chara karakas"
-                        subtitle="Jaimini: ranked by degree within the sign"
+                        title={bi(lang, 'Chara karakas', 'चर कारक')}
+                        subtitle={bi(lang, 'Jaimini: ranked by degree within the sign', 'जैमिनी: राशि में अंश के क्रम से')}
                       />
-                      <DetailList rows={karakaRows(data.jaimini)} />
+                      <DetailList rows={karakaRows(data.jaimini, lang)} />
                     </Card>
                     <Card>
                       <SectionHeader
-                        title="Ashtakavarga"
-                        subtitle="Bindus each graha gives every sign"
+                        title={bi(lang, 'Ashtakavarga', 'अष्टकवर्ग')}
+                        subtitle={bi(lang, 'Bindus each graha gives every sign', 'हर ग्रह द्वारा हर राशि को दिए बिंदु')}
                       />
-                      <AshtakavargaTable ashtakavarga={data.ashtakavarga} />
+                      <AshtakavargaTable
+                        ashtakavarga={data.ashtakavarga}
+                        lang={lang}
+                      />
                     </Card>
                     <Card>
                       <SectionHeader
-                        title="Shad Bala"
-                        subtitle="Six-fold strength against each graha's required rupas"
+                        title={bi(lang, 'Shad Bala', 'षड्बल')}
+                        subtitle={bi(lang, 'Six-fold strength against each graha’s required rupas', 'छह प्रकार का बल, हर ग्रह के आवश्यक रूपों की तुलना में')}
                       />
-                      <ShadbalaList shadbala={data.shadbala} />
+                      <ShadbalaList shadbala={data.shadbala} lang={lang} />
                     </Card>
-                    {data.shadbala.notes.map(n => (
+                    {(lang === 'hi'
+                      ? data.shadbala.notesHi
+                      : data.shadbala.notes
+                    ).map(n => (
                       <InfoNote key={n} text={n} />
                     ))}
                   </FadeInView>
@@ -491,8 +502,7 @@ export function KundaliScreen({
                   <FadeInView>
                     <KundaliYogasPanel
                       kundali={data}
-                      initialLang={language}
-                      color={C.main}
+                      lang={lang}
                     />
                   </FadeInView>
                 )}
@@ -501,24 +511,24 @@ export function KundaliScreen({
                   <FadeInView style={styles.gap}>
                     <Card>
                       <SectionHeader
-                        title="Panchang at birth"
-                        subtitle="The Hindu day starts at sunrise"
+                        title={bi(lang, 'Panchang at birth', 'जन्म का पंचांग')}
+                        subtitle={bi(lang, 'The Hindu day starts at sunrise', 'हिन्दू दिन सूर्योदय से शुरू होता है')}
                       />
-                      <DetailList rows={panchangRows(data.panchang)} />
+                      <DetailList rows={panchangRows(data.panchang, lang)} />
                     </Card>
                     <Card>
                       <SectionHeader
-                        title="Avakhada chakra"
-                        subtitle="From the Moon's sign and nakshatra"
+                        title={bi(lang, 'Avakhada chakra', 'अवकहड़ा चक्र')}
+                        subtitle={bi(lang, 'From the Moon’s sign and nakshatra', 'चन्द्र की राशि और नक्षत्र से')}
                       />
-                      <DetailList rows={avakhadaRows(data.avakhada)} />
+                      <DetailList rows={avakhadaRows(data.avakhada, lang)} />
                     </Card>
                     <Card>
                       <SectionHeader
-                        title="Ghatak chakra"
-                        subtitle="Times to avoid for important beginnings; traditions differ on some columns"
+                        title={bi(lang, 'Ghatak chakra', 'घातक चक्र')}
+                        subtitle={bi(lang, 'Times to avoid for important beginnings; traditions differ on some columns', 'महत्वपूर्ण शुरुआत के लिए टालने योग्य समय; कुछ स्तम्भों पर परम्पराओं में भेद है')}
                       />
-                      <DetailList rows={ghatakRows(data.ghatak)} />
+                      <DetailList rows={ghatakRows(data.ghatak, lang)} />
                     </Card>
                   </FadeInView>
                 )}
@@ -527,8 +537,7 @@ export function KundaliScreen({
                   <FadeInView>
                     <KundaliDashaPanel
                       kundali={data}
-                      initialLang={language}
-                      color={C.main}
+                      lang={lang}
                     />
                   </FadeInView>
                 )}
@@ -538,6 +547,7 @@ export function KundaliScreen({
                     <FadeInView>
                       <Card>
                         <ReportActions
+                        lang={lang}
                           onChat={openChat}
                           onPdf={pdf.open}
                           pdfLoading={pdf.isLoading}
@@ -548,8 +558,8 @@ export function KundaliScreen({
                       <Card>
                         <EmptyState
                           icon={Sparkles}
-                          title="No readings yet"
-                          message="Career, marriage, health and finance readings from your chart will appear here."
+                          title={bi(lang, 'No readings yet', 'अभी कोई फल नहीं')}
+                          message={bi(lang, 'Career, marriage, health and finance readings from your chart will appear here.', 'आपकी कुंडली से करियर, विवाह, स्वास्थ्य और धन के फल यहाँ दिखेंगे।')}
                           color={C.main}
                         />
                       </Card>
@@ -557,7 +567,7 @@ export function KundaliScreen({
                       <FadeInView index={1}>
                         <KundaliReadingsPanel
                           kundali={data}
-                          initialLang={language}
+                          lang={lang}
                           color={C.main}
                         />
                       </FadeInView>
@@ -567,7 +577,7 @@ export function KundaliScreen({
               </>
             )}
 
-            <InfoNote text={DISCLAIMER} />
+            <InfoNote text={bi(lang, DISCLAIMER, DISCLAIMER_HI)} />
           </>
         )}
       </QueryView>
@@ -576,10 +586,10 @@ export function KundaliScreen({
           visible={menuOpen}
           onClose={() => setMenuOpen(false)}
           name={k.name}
-          birth={actions.profile && birthLine(actions.profile.birthDateTime)}
+          birth={actions.profile && birthLine(actions.profile.birthDateTime, lang)}
           place={actions.profile && placeLine(actions.profile)}
-          lang={language}
-          onLangChange={l => dispatch(setLanguage(l))}
+          lang={lang}
+          onLangChange={setLang}
           activeId={activeMenuId({ system, tab, chartKey, kpSection, lkSection })}
           onSelect={runMenu}
         />
@@ -590,10 +600,12 @@ export function KundaliScreen({
 
 /** AI chat and PDF report links, shown on the Chart and Insights tabs. */
 function ReportActions({
+  lang,
   onChat,
   onPdf,
   pdfLoading,
 }: {
+  lang: KundaliLang;
   onChat: () => void;
   onPdf: () => void;
   pdfLoading: boolean;
@@ -601,8 +613,8 @@ function ReportActions({
   return (
     <>
       <ListItem
-        title="Ask about your chart"
-        subtitle="AI guide that answers from your planets and dashas"
+        title={bi(lang, 'Ask about your chart', 'अपनी कुंडली के बारे में पूछें')}
+        subtitle={bi(lang, 'AI guide that answers from your planets and dashas', 'AI मार्गदर्शक, जो आपके ग्रहों और दशाओं से उत्तर देता है')}
         icon={MessageCircle}
         iconColor={C.main}
         iconBackground={C.light}
@@ -610,8 +622,12 @@ function ReportActions({
       />
       <Divider inset={52} />
       <ListItem
-        title={pdfLoading ? 'Preparing PDF…' : 'Kundali PDF report'}
-        subtitle="Charts, planets, dasha, yogas, doshas and readings — open or share"
+        title={
+          pdfLoading
+            ? bi(lang, 'Preparing PDF…', 'PDF बन रही है…')
+            : bi(lang, 'Kundali PDF report', 'कुंडली PDF रिपोर्ट')
+        }
+        subtitle={bi(lang, 'Charts, planets, dasha, yogas, doshas and readings — open or share', 'कुंडलियाँ, ग्रह, दशा, योग, दोष और फल — खोलें या साझा करें')}
         icon={FileText}
         iconColor={C.main}
         iconBackground={C.light}
@@ -622,8 +638,16 @@ function ReportActions({
 }
 
 /** The selected birth or divisional chart with its caption. */
-function ChartCard({ data, chartKey }: { data: Kundali; chartKey: string }) {
-  const pick = chartFor(data, chartKey);
+function ChartCard({
+  data,
+  chartKey,
+  lang,
+}: {
+  data: Kundali;
+  chartKey: string;
+  lang: KundaliLang;
+}) {
+  const pick = chartFor(data, chartKey, lang);
   if (!pick) return null;
   return (
     <Card style={styles.center}>
@@ -631,14 +655,24 @@ function ChartCard({ data, chartKey }: { data: Kundali; chartKey: string }) {
         chart={pick.chart}
         firstHouseLabel={pick.firstHouseLabel}
         marks={pick.marks}
+        lang={lang}
       />
-      <ChartLegend full={!!pick.marks} />
+      <ChartLegend full={!!pick.marks} lang={lang} />
       <AppText variant="caption" color={colors.textMuted} align="center">
-        {pick.caption} · {pick.chart.ascSignName} in house 1 · North Indian
-        style · big numbers are signs (1 = Mesha)
+        {pick.caption} ·{' '}
+        {bi(
+          lang,
+          `${pick.chart.ascSignName} in house 1 · North Indian style · big numbers are signs (1 = Mesha)`,
+          `भाव 1 में ${vedicName(
+            'sign',
+            pick.chart.ascSignName,
+            lang,
+          )} · उत्तर भारतीय शैली · बड़े अंक राशियाँ हैं (1 = मेष)`,
+        )}
       </AppText>
       <AppText variant="caption" color={colors.textMuted} align="center">
-        Lahiri ayanamsa {formatDegrees(data.ayanamsa)}
+        {bi(lang, 'Lahiri ayanamsa', 'लाहिड़ी अयनांश')}{' '}
+        {formatDegrees(data.ayanamsa)}
       </AppText>
     </Card>
   );

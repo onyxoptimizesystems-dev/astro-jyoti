@@ -3,19 +3,29 @@ import { StyleSheet, View } from 'react-native';
 import { AppText, SegmentedControl } from '@/components/common';
 import type { Friendship, Relation } from '@/services/api/modules/astrology';
 import { RELATIONS } from '@/utils/astrology';
+import { bi, KundaliLang } from '@/utils/kundaliYogas';
 import { colors, moduleColors, radius, spacing } from '@/utils/theme';
+import { grahaCode } from '@/utils/vedicNames';
 
 type Kind = keyof Omit<Friendship, 'grahas'>;
-const KINDS = [
-  { value: 'compound', label: 'Five-fold' },
-  { value: 'natural', label: 'Natural' },
-  { value: 'temporary', label: 'Temporary' },
-] as const;
-const CAPTIONS: Record<Kind, string> = {
-  compound: 'Natural and temporary friendship combined (Panchadha maitri).',
-  natural: 'Fixed friendships between the grahas (Naisargika).',
-  temporary:
-    'From this chart: grahas 2, 3, 4, 10, 11 and 12 signs away are friends (Tatkalika).',
+const KINDS: { value: Kind; label: string; labelHi: string }[] = [
+  { value: 'compound', label: 'Five-fold', labelHi: 'पंचधा' },
+  { value: 'natural', label: 'Natural', labelHi: 'नैसर्गिक' },
+  { value: 'temporary', label: 'Temporary', labelHi: 'तात्कालिक' },
+];
+const CAPTIONS: Record<Kind, { en: string; hi: string }> = {
+  compound: {
+    en: 'Natural and temporary friendship combined (Panchadha maitri).',
+    hi: 'नैसर्गिक और तात्कालिक मैत्री मिलाकर (पंचधा मैत्री)।',
+  },
+  natural: {
+    en: 'Fixed friendships between the grahas (Naisargika).',
+    hi: 'ग्रहों की स्थायी मित्रता (नैसर्गिक)।',
+  },
+  temporary: {
+    en: 'From this chart: grahas 2, 3, 4, 10, 11 and 12 signs away are friends (Tatkalika).',
+    hi: 'इस कुंडली से: जो ग्रह 2, 3, 4, 10, 11 या 12वीं राशि में हैं, वे मित्र हैं (तात्कालिक)।',
+  },
 };
 
 const CELL: Record<Relation, { bg: string; fg: string }> = {
@@ -27,15 +37,26 @@ const CELL: Record<Relation, { bg: string; fg: string }> = {
 };
 
 /** 7×7 grid: how the row graha regards the column graha. */
-export function FriendshipGrid({ friendship }: { friendship: Friendship }) {
+export function FriendshipGrid({
+  friendship,
+  lang = 'en',
+}: {
+  friendship: Friendship;
+  lang?: KundaliLang;
+}) {
   const [kind, setKind] = useState<Kind>('compound');
   const C = moduleColors.astrology;
   const grid = friendship[kind];
+  const code = (g: string) => grahaCode(g, lang);
+  const segments = KINDS.map(k => ({
+    value: k.value,
+    label: bi(lang, k.label, k.labelHi),
+  }));
 
   return (
     <View style={styles.gap}>
       <SegmentedControl
-        segments={KINDS}
+        segments={segments}
         value={kind}
         onChange={setKind}
         color={C.main}
@@ -46,7 +67,7 @@ export function FriendshipGrid({ friendship }: { friendship: Friendship }) {
           {friendship.grahas.map(g => (
             <View key={g} style={styles.cell}>
               <AppText variant="caption" color={C.dark}>
-                {g}
+                {code(g)}
               </AppText>
             </View>
           ))}
@@ -55,7 +76,7 @@ export function FriendshipGrid({ friendship }: { friendship: Friendship }) {
           <View key={g} style={styles.row}>
             <View style={styles.cell}>
               <AppText variant="caption" color={C.dark}>
-                {g}
+                {code(g)}
               </AppText>
             </View>
             {grid[r].map((rel, c) => (
@@ -64,7 +85,13 @@ export function FriendshipGrid({ friendship }: { friendship: Friendship }) {
                 style={[styles.cell, styles.box, rel && fills[rel]]}
                 accessibilityLabel={
                   rel
-                    ? `${g} to ${friendship.grahas[c]}: ${RELATIONS[rel].label}`
+                    ? bi(
+                        lang,
+                        `${g} to ${friendship.grahas[c]}: ${RELATIONS[rel].label}`,
+                        `${code(g)} – ${code(friendship.grahas[c])}: ${
+                          RELATIONS[rel].labelHi
+                        }`,
+                      )
                     : undefined
                 }
               >
@@ -72,7 +99,9 @@ export function FriendshipGrid({ friendship }: { friendship: Friendship }) {
                   variant="caption"
                   color={rel ? CELL[rel].fg : colors.textMuted}
                 >
-                  {rel ? RELATIONS[rel].short : '·'}
+                  {rel
+                    ? bi(lang, RELATIONS[rel].short, RELATIONS[rel].shortHi)
+                    : '·'}
                 </AppText>
               </View>
             ))}
@@ -86,13 +115,19 @@ export function FriendshipGrid({ friendship }: { friendship: Friendship }) {
             <View key={rel} style={styles.legendItem}>
               <View style={[styles.swatch, fills[rel]]} />
               <AppText variant="caption" color={colors.textMuted}>
-                {RELATIONS[rel].short} {RELATIONS[rel].label}
+                {bi(lang, RELATIONS[rel].short, RELATIONS[rel].shortHi)}{' '}
+                {bi(lang, RELATIONS[rel].label, RELATIONS[rel].labelHi)}
               </AppText>
             </View>
           ))}
       </View>
       <AppText variant="caption" color={colors.textMuted}>
-        Row graha's view of the column graha. {CAPTIONS[kind]}
+        {bi(
+          lang,
+          "Row graha's view of the column graha.",
+          'पंक्ति का ग्रह स्तम्भ के ग्रह को कैसे देखता है।',
+        )}{' '}
+        {bi(lang, CAPTIONS[kind].en, CAPTIONS[kind].hi)}
       </AppText>
     </View>
   );

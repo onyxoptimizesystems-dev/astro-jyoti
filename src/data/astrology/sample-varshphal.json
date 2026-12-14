@@ -264,39 +264,54 @@
   "officers": [
    {
     "role": "Muntha lord",
+    "roleHi": "मुंथा स्वामी",
     "graha": "Sa",
     "grahaName": "Saturn",
-    "basis": "Lord of Kumbha"
+    "basis": "Lord of Kumbha",
+    "basisHi": "कुम्भ का स्वामी"
    },
    {
     "role": "Birth lagna lord",
+    "roleHi": "जन्म लग्नेश",
     "graha": "Su",
     "grahaName": "Sun",
-    "basis": "Lord of Simha"
+    "basis": "Lord of Simha",
+    "basisHi": "सिंह का स्वामी"
    },
    {
     "role": "Year lagna lord",
+    "roleHi": "वर्ष लग्नेश",
     "graha": "Ma",
     "grahaName": "Mars",
-    "basis": "Lord of Mesha"
+    "basis": "Lord of Mesha",
+    "basisHi": "मेष का स्वामी"
    },
    {
     "role": "Tri-rashi lord",
+    "roleHi": "त्रिराशि स्वामी",
     "graha": "Ju",
     "grahaName": "Jupiter",
-    "basis": "Mesha lagna, night return"
+    "basis": "Mesha lagna, night return",
+    "basisHi": "मेष लग्न, रात्रि का वर्ष प्रवेश"
    },
    {
     "role": "Ratri lord",
+    "roleHi": "रात्रि स्वामी",
     "graha": "Ju",
     "grahaName": "Jupiter",
-    "basis": "Lord of the Moon's sign, Dhanu"
+    "basis": "Lord of the Moon's sign, Dhanu",
+    "basisHi": "चन्द्र की राशि धनु का स्वामी"
    }
   ],
   "notes": [
    "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
    "Muntha moves one sign a year from the birth lagna.",
    "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ],
+  "notesHi": [
+   "वर्ष निरयन सौर प्रत्यावर्तन से शुरू होता है: जब सूर्य अपने जन्म के भोगांश (लाहिड़ी) पर लौटता है।",
+   "मुंथा जन्म लग्न से हर वर्ष एक राशि आगे बढ़ती है।",
+   "पाँचों पदाधिकारी दिए गए हैं; उनमें से वर्ष का स्वामी (वर्षेश) चुनना, मुद्दा दशा और सहम अभी नहीं जोड़े गए हैं।"
   ]
  },
  {
@@ -564,39 +579,54 @@
   "officers": [
    {
     "role": "Muntha lord",
+    "roleHi": "मुंथा स्वामी",
     "graha": "Ju",
     "grahaName": "Jupiter",
-    "basis": "Lord of Meena"
+    "basis": "Lord of Meena",
+    "basisHi": "मीन का स्वामी"
    },
    {
     "role": "Birth lagna lord",
+    "roleHi": "जन्म लग्नेश",
     "graha": "Su",
     "grahaName": "Sun",
-    "basis": "Lord of Simha"
+    "basis": "Lord of Simha",
+    "basisHi": "सिंह का स्वामी"
    },
    {
     "role": "Year lagna lord",
+    "roleHi": "वर्ष लग्नेश",
     "graha": "Mo",
     "grahaName": "Moon",
-    "basis": "Lord of Karka"
+    "basis": "Lord of Karka",
+    "basisHi": "कर्क का स्वामी"
    },
    {
     "role": "Tri-rashi lord",
+    "roleHi": "त्रिराशि स्वामी",
     "graha": "Ma",
     "grahaName": "Mars",
-    "basis": "Karka lagna, night return"
+    "basis": "Karka lagna, night return",
+    "basisHi": "कर्क लग्न, रात्रि का वर्ष प्रवेश"
    },
    {
     "role": "Ratri lord",
+    "roleHi": "रात्रि स्वामी",
     "graha": "Ve",
     "grahaName": "Venus",
-    "basis": "Lord of the Moon's sign, Vrishabha"
+    "basis": "Lord of the Moon's sign, Vrishabha",
+    "basisHi": "चन्द्र की राशि वृषभ का स्वामी"
    }
   ],
   "notes": [
    "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
    "Muntha moves one sign a year from the birth lagna.",
    "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ],
+  "notesHi": [
+   "वर्ष निरयन सौर प्रत्यावर्तन से शुरू होता है: जब सूर्य अपने जन्म के भोगांश (लाहिड़ी) पर लौटता है।",
+   "मुंथा जन्म लग्न से हर वर्ष एक राशि आगे बढ़ती है।",
+   "पाँचों पदाधिकारी दिए गए हैं; उनमें से वर्ष का स्वामी (वर्षेश) चुनना, मुद्दा दशा और सहम अभी नहीं जोड़े गए हैं।"
   ]
  },
  {
@@ -864,39 +894,54 @@
   "officers": [
    {
     "role": "Muntha lord",
+    "roleHi": "मुंथा स्वामी",
     "graha": "Ma",
     "grahaName": "Mars",
-    "basis": "Lord of Mesha"
+    "basis": "Lord of Mesha",
+    "basisHi": "मेष का स्वामी"
    },
    {
     "role": "Birth lagna lord",
+    "roleHi": "जन्म लग्नेश",
     "graha": "Su",
     "grahaName": "Sun",
-    "basis": "Lord of Simha"
+    "basis": "Lord of Simha",
+    "basisHi": "सिंह का स्वामी"
    },
    {
     "role": "Year lagna lord",
+    "roleHi": "वर्ष लग्नेश",
     "graha": "Ve",
     "grahaName": "Venus",
-    "basis": "Lord of Tula"
+    "basis": "Lord of Tula",
+    "basisHi": "तुला का स्वामी"
    },
    {
     "role": "Tri-rashi lord",
+    "roleHi": "त्रिराशि स्वामी",
     "graha": "Me",
     "grahaName": "Mercury",
-    "basis": "Tula lagna, day return"
+    "basis": "Tula lagna, day return",
+    "basisHi": "तुला लग्न, दिन का वर्ष प्रवेश"
    },
    {
     "role": "Din lord",
+    "roleHi": "दिन स्वामी",
     "graha": "Su",
     "grahaName": "Sun",
-    "basis": "Lord of the Sun's sign, Simha"
+    "basis": "Lord of the Sun's sign, Simha",
+    "basisHi": "सूर्य की राशि सिंह का स्वामी"
    }
   ],
   "notes": [
    "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
    "Muntha moves one sign a year from the birth lagna.",
    "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ],
+  "notesHi": [
+   "वर्ष निरयन सौर प्रत्यावर्तन से शुरू होता है: जब सूर्य अपने जन्म के भोगांश (लाहिड़ी) पर लौटता है।",
+   "मुंथा जन्म लग्न से हर वर्ष एक राशि आगे बढ़ती है।",
+   "पाँचों पदाधिकारी दिए गए हैं; उनमें से वर्ष का स्वामी (वर्षेश) चुनना, मुद्दा दशा और सहम अभी नहीं जोड़े गए हैं।"
   ]
  },
  {
@@ -1164,39 +1209,54 @@
   "officers": [
    {
     "role": "Muntha lord",
+    "roleHi": "मुंथा स्वामी",
     "graha": "Ve",
     "grahaName": "Venus",
-    "basis": "Lord of Vrishabha"
+    "basis": "Lord of Vrishabha",
+    "basisHi": "वृषभ का स्वामी"
    },
    {
     "role": "Birth lagna lord",
+    "roleHi": "जन्म लग्नेश",
     "graha": "Su",
     "grahaName": "Sun",
-    "basis": "Lord of Simha"
+    "basis": "Lord of Simha",
+    "basisHi": "सिंह का स्वामी"
    },
    {
     "role": "Year lagna lord",
+    "roleHi": "वर्ष लग्नेश",
     "graha": "Sa",
     "grahaName": "Saturn",
-    "basis": "Lord of Makara"
+    "basis": "Lord of Makara",
+    "basisHi": "मकर का स्वामी"
    },
    {
     "role": "Tri-rashi lord",
+    "roleHi": "त्रिराशि स्वामी",
     "graha": "Ma",
     "grahaName": "Mars",
-    "basis": "Makara lagna, day return"
+    "basis": "Makara lagna, day return",
+    "basisHi": "मकर लग्न, दिन का वर्ष प्रवेश"
    },
    {
     "role": "Din lord",
+    "roleHi": "दिन स्वामी",
     "graha": "Su",
     "grahaName": "Sun",
-    "basis": "Lord of the Sun's sign, Simha"
+    "basis": "Lord of the Sun's sign, Simha",
+    "basisHi": "सूर्य की राशि सिंह का स्वामी"
    }
   ],
   "notes": [
    "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
    "Muntha moves one sign a year from the birth lagna.",
    "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ],
+  "notesHi": [
+   "वर्ष निरयन सौर प्रत्यावर्तन से शुरू होता है: जब सूर्य अपने जन्म के भोगांश (लाहिड़ी) पर लौटता है।",
+   "मुंथा जन्म लग्न से हर वर्ष एक राशि आगे बढ़ती है।",
+   "पाँचों पदाधिकारी दिए गए हैं; उनमें से वर्ष का स्वामी (वर्षेश) चुनना, मुद्दा दशा और सहम अभी नहीं जोड़े गए हैं।"
   ]
  },
  {
@@ -1464,39 +1524,54 @@
   "officers": [
    {
     "role": "Muntha lord",
+    "roleHi": "मुंथा स्वामी",
     "graha": "Me",
     "grahaName": "Mercury",
-    "basis": "Lord of Mithuna"
+    "basis": "Lord of Mithuna",
+    "basisHi": "मिथुन का स्वामी"
    },
    {
     "role": "Birth lagna lord",
+    "roleHi": "जन्म लग्नेश",
     "graha": "Su",
     "grahaName": "Sun",
-    "basis": "Lord of Simha"
+    "basis": "Lord of Simha",
+    "basisHi": "सिंह का स्वामी"
    },
    {
     "role": "Year lagna lord",
+    "roleHi": "वर्ष लग्नेश",
     "graha": "Ve",
     "grahaName": "Venus",
-    "basis": "Lord of Vrishabha"
+    "basis": "Lord of Vrishabha",
+    "basisHi": "वृषभ का स्वामी"
    },
    {
     "role": "Tri-rashi lord",
+    "roleHi": "त्रिराशि स्वामी",
     "graha": "Mo",
     "grahaName": "Moon",
-    "basis": "Vrishabha lagna, night return"
+    "basis": "Vrishabha lagna, night return",
+    "basisHi": "वृषभ लग्न, रात्रि का वर्ष प्रवेश"
    },
    {
     "role": "Ratri lord",
+    "roleHi": "रात्रि स्वामी",
     "graha": "Me",
     "grahaName": "Mercury",
-    "basis": "Lord of the Moon's sign, Mithuna"
+    "basis": "Lord of the Moon's sign, Mithuna",
+    "basisHi": "चन्द्र की राशि मिथुन का स्वामी"
    }
   ],
   "notes": [
    "The year starts at the sidereal solar return: the Sun back at its birth longitude (Lahiri).",
    "Muntha moves one sign a year from the birth lagna.",
    "The five office-bearers are listed; picking the year lord (Varshesh) from them, Mudda dasha and Sahams are not computed yet."
+  ],
+  "notesHi": [
+   "वर्ष निरयन सौर प्रत्यावर्तन से शुरू होता है: जब सूर्य अपने जन्म के भोगांश (लाहिड़ी) पर लौटता है।",
+   "मुंथा जन्म लग्न से हर वर्ष एक राशि आगे बढ़ती है।",
+   "पाँचों पदाधिकारी दिए गए हैं; उनमें से वर्ष का स्वामी (वर्षेश) चुनना, मुद्दा दशा और सहम अभी नहीं जोड़े गए हैं।"
   ]
  }
 ]

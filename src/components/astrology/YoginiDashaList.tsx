@@ -39,7 +39,7 @@ export function YoginiDashaList({
               {bi(lang, ' yr', ' वर्ष')}
             </AppText>
             <AppText variant="caption" color={colors.textMuted}>
-              {formatDate(y.start)} – {formatDate(y.end)}
+              {formatDate(y.start, lang)} – {formatDate(y.end, lang)}
               {y === periods[0] ? bi(lang, ' (balance)', ' (शेष)') : ''}
             </AppText>
           </View>
@@ -53,7 +53,7 @@ export function YoginiDashaList({
                 {bi(lang, y.yogini, y.yoginiHi)} / {bi(lang, ad.yogini, ad.yoginiHi)}
               </AppText>
               <AppText variant="caption" color={colors.textMuted}>
-                {untilLabel(formatDate(ad.end), lang)}
+                {untilLabel(formatDate(ad.end, lang), lang)}
               </AppText>
             </View>
           ))}

@@ -7,6 +7,9 @@ import { FocusAwareStatusBar } from './FocusAwareStatusBar';
 import { GradientBackground } from './GradientBackground';
 import { Header } from './Header';
 
+/** Hindi letters reach higher than Latin ones; the h1 line height cuts off their tops. */
+const DEVANAGARI = /[\u0900-\u097F]/;
+
 interface HeroHeaderProps {
   title: string;
   subtitle?: string;
@@ -46,7 +49,11 @@ export function HeroHeader({
             {eyebrow}
           </AppText>
         )}
-        <AppText variant="h1" color={colors.textOnDark}>
+        <AppText
+          variant="h1"
+          color={colors.textOnDark}
+          style={DEVANAGARI.test(title) && styles.titleHi}
+        >
           {title}
         </AppText>
         {subtitle && (
@@ -69,4 +76,5 @@ const styles = StyleSheet.create({
   },
   art: { position: 'absolute', right: -30, top: 10, opacity: 0.9 },
   body: { paddingHorizontal: SCREEN_PADDING, gap: spacing.xs, paddingTop: spacing.sm },
+  titleHi: { lineHeight: 42 },
 });

@@ -1,4 +1,5 @@
 /** Pure helpers for the kundali Yogas tab: language pick, sorting, badges, source and period lines. */
+import namesHi from '@/data/astrology/names-hi.json';
 import type {
   Dosha,
   DoshaStatus,
@@ -80,10 +81,11 @@ export function yogaSummary(yogas: KundaliYoga[], lang: KundaliLang): string {
 /** "Book, chapter · to confirm" line under a yoga or dosha. */
 export function sourceLine(s: KundaliSource, lang: KundaliLang): string {
   const where = [
-    s.book,
-    s.chapter,
-    s.verse && `v. ${s.verse}`,
-    s.page && `p. ${s.page}`,
+    bi(lang, s.book, (namesHi.book as Record<string, string>)[s.book]),
+    s.chapter &&
+      bi(lang, s.chapter, (namesHi.chapter as Record<string, string>)[s.chapter]),
+    s.verse && `${bi(lang, 'v.', 'श्लोक')} ${s.verse}`,
+    s.page && `${bi(lang, 'p.', 'पृष्ठ')} ${s.page}`,
   ]
     .filter(Boolean)
     .join(', ');

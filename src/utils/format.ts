@@ -15,18 +15,38 @@ const MONTHS = [
   'Dec',
 ];
 
-/** "1 Dec 2026" */
-export const formatDate = (iso: string): string => {
+const MONTHS_HI = [
+  'जनवरी',
+  'फ़रवरी',
+  'मार्च',
+  'अप्रैल',
+  'मई',
+  'जून',
+  'जुलाई',
+  'अगस्त',
+  'सितंबर',
+  'अक्टूबर',
+  'नवंबर',
+  'दिसंबर',
+];
+
+/** "1 Dec 2026", or "1 दिसंबर 2026" in Hindi. */
+export const formatDate = (iso: string, lang: 'en' | 'hi' = 'en'): string => {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return '';
-  return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+  const months = lang === 'hi' ? MONTHS_HI : MONTHS;
+  return `${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear()}`;
 };
 
 /** Calendar day "2026-12-03" → "3 Dec 2026", the same in every time zone. */
-export const formatCalendarDate = (date: string): string => {
+export const formatCalendarDate = (
+  date: string,
+  lang: 'en' | 'hi' = 'en',
+): string => {
+  const months = lang === 'hi' ? MONTHS_HI : MONTHS;
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date);
   if (!m) return '';
-  return `${Number(m[3])} ${MONTHS[Number(m[2]) - 1] ?? ''} ${m[1]}`;
+  return `${Number(m[3])} ${months[Number(m[2]) - 1] ?? ''} ${m[1]}`;
 };
 
 /** "1 Dec, 14:05" */

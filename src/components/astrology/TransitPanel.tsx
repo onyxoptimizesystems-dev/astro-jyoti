@@ -9,12 +9,21 @@ import {
 } from '@/components/common';
 import { useGetTransitQuery } from '@/services/api/modules/astrology';
 import { transitLine } from '@/utils/astrology';
+import { formatDate } from '@/utils/format';
+import { bi, KundaliLang } from '@/utils/kundaliYogas';
 import { colors, moduleColors, radius, spacing } from '@/utils/theme';
+import { grahaCode, vedicName } from '@/utils/vedicNames';
 import { ChartLegend } from './ChartLegend';
 import { KundaliChart } from './KundaliChart';
 
 /** Gochar for one profile: today's grahas drawn in the natal houses, with a row per graha. */
-export function TransitPanel({ profileId }: { profileId: string }) {
+export function TransitPanel({
+  profileId,
+  lang = 'en',
+}: {
+  profileId: string;
+  lang?: KundaliLang;
+}) {
   const query = useGetTransitQuery({ profileId });
   const C = moduleColors.astrology;
 
@@ -23,12 +32,27 @@ export function TransitPanel({ profileId }: { profileId: string }) {
       {t => (
         <View style={styles.gap}>
           <Card style={styles.center}>
-            <KundaliChart chart={t.chart} firstHouseLabel="NATAL LAGNA" />
-            <ChartLegend />
+            <KundaliChart chart={t.chart} firstHouseLabel={bi(lang, 'NATAL LAGNA', 'जन्म लग्न')}
+              lang={lang}
+            />
+            <ChartLegend lang={lang} />
             <AppText variant="caption" color={colors.textMuted} align="center">
-              Grahas on {t.date} in your houses · {t.natalLagnaSign} lagna in
-              house 1 · Moon sign {t.natalMoonSign} · numbers are signs (1 =
-              Mesha)
+              {bi(
+                lang,
+                `Grahas on ${t.date} in your houses · ${t.natalLagnaSign} lagna in house 1 · Moon sign ${t.natalMoonSign} · numbers are signs (1 = Mesha)`,
+                `${formatDate(
+                  t.date,
+                  lang,
+                )} के ग्रह आपके भावों में · भाव 1 में ${vedicName(
+                  'sign',
+                  t.natalLagnaSign,
+                  lang,
+                )} लग्न · चन्द्र राशि ${vedicName(
+                  'sign',
+                  t.natalMoonSign,
+                  lang,
+                )} · अंक राशियाँ हैं (1 = मेष)`,
+              )}
             </AppText>
           </Card>
           <Card>
@@ -38,16 +62,16 @@ export function TransitPanel({ profileId }: { profileId: string }) {
                 <View style={styles.row}>
                   <View style={[styles.code, { backgroundColor: C.light }]}>
                     <AppText variant="bodyStrong" color={C.dark}>
-                      {p.code}
+                      {grahaCode(p.code, lang)}
                     </AppText>
                   </View>
                   <View style={styles.flex}>
                     <AppText variant="bodyStrong">
-                      {p.name}
-                      {p.retrograde ? ' (R)' : ''}
+                      {vedicName('graha', p.name, lang)}
+                      {p.retrograde ? bi(lang, ' (R)', ' (वक्री)') : ''}
                     </AppText>
                     <AppText variant="caption" color={colors.textMuted}>
-                      {transitLine(p)}
+                      {transitLine(p, lang)}
                     </AppText>
                   </View>
                 </View>

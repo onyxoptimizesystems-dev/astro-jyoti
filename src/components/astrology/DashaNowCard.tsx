@@ -63,7 +63,7 @@ export function DashaNowCard({ kundali: k, lang }: { kundali: K; lang: KundaliLa
               {tone && <Badge label={bi(lang, tone.en, tone.hi)} tone={tone.tone} />}
             </View>
             <AppText variant="caption" color={colors.textMuted}>
-              {untilLabel(formatDate(l.end), lang)}
+              {untilLabel(formatDate(l.end, lang), lang)}
             </AppText>
             {lm && (
               <AppText variant="small" color={colors.textSecondary}>
@@ -96,7 +96,7 @@ export function DashaNowCard({ kundali: k, lang }: { kundali: K; lang: KundaliLa
             </AppText>
           </View>
           <AppText variant="caption" color={colors.textMuted}>
-            {untilLabel(formatDate((yoginiAntar ?? yogini).end), lang)}
+            {untilLabel(formatDate((yoginiAntar ?? yogini).end, lang), lang)}
           </AppText>
         </View>
       )}

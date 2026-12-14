@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { StyleSheet, View } from 'react-native';
 import {
   AppText,
@@ -6,11 +6,10 @@ import {
   FadeInView,
   InfoNote,
   SectionHeader,
-  SegmentedControl,
 } from '@/components/common';
 import type { Kundali } from '@/services/api/modules/astrology';
 import { houseSourceLines, occupiedSummary } from '@/utils/houseReadings';
-import { bi, KUNDALI_LANGS, KundaliLang, sourceLine } from '@/utils/kundaliYogas';
+import { bi, KundaliLang, sourceLine } from '@/utils/kundaliYogas';
 import { colors, spacing } from '@/utils/theme';
 import { HouseReadingCard } from './HouseReadingCard';
 import { PredictionCard } from './PredictionCard';
@@ -20,27 +19,20 @@ interface KundaliReadingsPanelProps {
     Kundali,
     'predictions' | 'predictionNotes' | 'predictionNotesHi' | 'houseReadings'
   >;
-  initialLang: KundaliLang;
+  lang: KundaliLang;
   color: string;
 }
 
 /** The Insights tab: life-area readings, then house by house (bhava phal), English or Hindi. */
 export function KundaliReadingsPanel({
   kundali: k,
-  initialLang,
+  lang,
   color,
 }: KundaliReadingsPanelProps) {
-  const [lang, setLang] = useState<KundaliLang>(initialLang);
   const r = k.houseReadings;
   const areaSource = k.predictions[0]?.citation;
   return (
     <View style={styles.gap}>
-      <SegmentedControl
-        segments={KUNDALI_LANGS}
-        value={lang}
-        onChange={setLang}
-        color={color}
-      />
       <SectionHeader
         title={bi(lang, 'Life areas', 'जीवन के क्षेत्र')}
         subtitle={bi(

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { StyleSheet, View } from 'react-native';
 import {
   AppText,
@@ -7,12 +7,10 @@ import {
   FadeInView,
   InfoNote,
   SectionHeader,
-  SegmentedControl,
 } from '@/components/common';
 import type { Kundali } from '@/services/api/modules/astrology';
 import {
   bi,
-  KUNDALI_LANGS,
   KundaliLang,
   sortDoshas,
   sortYogas,
@@ -26,26 +24,17 @@ import { YogaCard } from './YogaCard';
 
 interface KundaliYogasPanelProps {
   kundali: Pick<Kundali, 'yogas' | 'doshas' | 'yogaNotes' | 'remedies'>;
-  initialLang: KundaliLang;
-  color: string;
+  lang: KundaliLang;
 }
 
 /** The Yogas tab: classical yogas, doshas and remedies, English or Hindi, each with its book source. */
 export function KundaliYogasPanel({
   kundali: k,
-  initialLang,
-  color,
+  lang,
 }: KundaliYogasPanelProps) {
-  const [lang, setLang] = useState<KundaliLang>(initialLang);
   const doshas = sortDoshas(k.doshas);
   return (
     <View style={styles.gap}>
-      <SegmentedControl
-        segments={KUNDALI_LANGS}
-        value={lang}
-        onChange={setLang}
-        color={color}
-      />
       <SectionHeader
         title={bi(lang, 'Yogas', 'योग')}
         subtitle={yogaSummary(k.yogas, lang)}

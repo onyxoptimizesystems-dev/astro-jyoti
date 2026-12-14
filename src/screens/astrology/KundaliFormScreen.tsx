@@ -27,7 +27,9 @@ import {
   Skeleton,
   SkeletonList,
 } from '@/components/common';
+import { LanguageSwitch } from '@/components/astrology';
 import { useDebouncedValue } from '@/hooks/useDebouncedValue';
+import { useLanguage } from '@/hooks/useLanguage';
 import { Mandala } from '@/images';
 import { ROUTES } from '@/navigation/routes';
 import type { MainScreenProps } from '@/navigation/types';
@@ -41,24 +43,37 @@ import {
 } from '@/services/api/modules/astrology';
 import { placeDescription, placeLabel } from '@/utils/astrology';
 import { capitalize, formatDate } from '@/utils/format';
+import { bi, KundaliLang } from '@/utils/kundaliYogas';
 import { profileChanges, splitBirthDateTime } from '@/utils/selfChart';
 import { colors, moduleColors, spacing } from '@/utils/theme';
 
 const C = moduleColors.astrology;
 
 const RELATIONS = [
-  { value: 'self', label: 'Self' },
-  { value: 'spouse', label: 'Spouse' },
-  { value: 'child', label: 'Child' },
-  { value: 'parent', label: 'Parent' },
-  { value: 'other', label: 'Other' },
+  { value: 'self', label: 'Self', labelHi: 'स्वयं' },
+  { value: 'spouse', label: 'Spouse', labelHi: 'जीवनसाथी' },
+  { value: 'child', label: 'Child', labelHi: 'संतान' },
+  { value: 'parent', label: 'Parent', labelHi: 'माता-पिता' },
+  { value: 'other', label: 'Other', labelHi: 'अन्य' },
 ] as const;
 
 const GENDERS = [
-  { value: 'male', label: 'Male' },
-  { value: 'female', label: 'Female' },
-  { value: 'other', label: 'Other' },
+  { value: 'male', label: 'Male', labelHi: 'पुरुष' },
+  { value: 'female', label: 'Female', labelHi: 'महिला' },
+  { value: 'other', label: 'Other', labelHi: 'अन्य' },
 ] as const;
+
+/** Chip options in the chosen language. */
+const inLang = <T extends string>(
+  list: readonly { value: T; label: string; labelHi: string }[],
+  lang: KundaliLang,
+) => list.map(o => ({ value: o.value, label: bi(lang, o.label, o.labelHi) }));
+
+const relationLabel = (p: BirthProfile, lang: KundaliLang) => {
+  if (p.isSelf) return bi(lang, 'Your chart', 'आपकी कुंडली');
+  const r = RELATIONS.find(x => x.value === p.relation);
+  return r ? bi(lang, r.label, r.labelHi) : capitalize(p.relation);
+};
 
 /** "17/08/1994" + "06:40" → local wall-clock time; the server applies the birthplace timezone. */
 const toIso = (date: string, time: string): string | null => {
@@ -90,6 +105,7 @@ export function KundaliFormScreen({
   navigation,
   route,
 }: MainScreenProps<typeof ROUTES.KUNDALI_FORM>) {
+  const [lang] = useLanguage();
   const profiles = useGetBirthProfilesQuery();
   const editId = route.params?.profileId;
   const editing = editId
@@ -168,12 +184,24 @@ export function KundaliFormScreen({
       keyboard
       header={
         <HeroHeader
-          eyebrow="जन्म कुंडली"
-          title={editId ? 'Edit birth details' : 'Janam Kundali'}
+          eyebrow={bi(lang, 'जन्म कुंडली', 'Janam Kundali')}
+          title={
+            editId
+              ? bi(lang, 'Edit birth details', 'जन्म विवरण बदलें')
+              : bi(lang, 'Janam Kundali', 'जन्म कुंडली')
+          }
           subtitle={
             editId
-              ? 'A new date, time or place redraws the whole chart.'
-              : 'Birth chart, planets, dasha and predictions.'
+              ? bi(
+                  lang,
+                  'A new date, time or place redraws the whole chart.',
+                  'नई तिथि, समय या स्थान से पूरी कुंडली फिर बनती है।',
+                )
+              : bi(
+                  lang,
+                  'Birth chart, planets, dasha and predictions.',
+                  'जन्म कुंडली, ग्रह, दशा और फल।',
+                )
           }
           from={C.dark}
           to={C.main}
@@ -182,7 +210,11 @@ export function KundaliFormScreen({
       }
       footer={
         <Button
-          title={editId ? 'Save changes' : 'Make my kundali'}
+          title={
+            editId
+              ? bi(lang, 'Save changes', 'बदलाव सहेजें')
+              : bi(lang, 'Make my kundali', 'मेरी कुंडली बनाएँ')
+          }
           icon={Sparkles}
           color={C.main}
           onPress={submit}
@@ -191,6 +223,7 @@ export function KundaliFormScreen({
         />
       }
     >
+      <LanguageSwitch />
       <QueryView
         query={profiles}
         skeleton={<SkeletonList count={1} />}
@@ -199,7 +232,7 @@ export function KundaliFormScreen({
       >
         {items => (
           <FadeInView>
-            <SectionHeader title="Saved profiles" />
+            <SectionHeader title={bi(lang, 'Saved profiles', 'सहेजी गई कुंडलियाँ')} />
             <Card>
               {items.map((p, i) => (
                 <View key={p.id}>
@@ -209,9 +242,10 @@ export function KundaliFormScreen({
                     iconColor={C.main}
                     iconBackground={C.light}
                     title={p.name}
-                    subtitle={`${
-                      p.isSelf ? 'Your chart' : capitalize(p.relation)
-                    } · ${formatDate(p.birthDateTime)} · ${p.place}`}
+                    subtitle={`${relationLabel(p, lang)} · ${formatDate(
+                      p.birthDateTime,
+                      lang,
+                    )} · ${p.place}`}
                     onPress={() =>
                       navigation.navigate(ROUTES.KUNDALI, { profileId: p.id })
                     }
@@ -225,8 +259,8 @@ export function KundaliFormScreen({
                   icon={HeartHandshake}
                   iconColor={C.main}
                   iconBackground={C.light}
-                  title="Kundli Milan"
-                  subtitle="Match two saved profiles · 36-guna score"
+                  title={bi(lang, 'Kundli Milan', 'कुंडली मिलान')}
+                  subtitle={bi(lang, 'Match two saved profiles · 36-guna score', 'दो सहेजी कुंडलियों का मिलान · 36 गुण')}
                   onPress={() => navigation.navigate(ROUTES.KUNDLI_MILAN)}
                 />
               </Card>
@@ -237,26 +271,30 @@ export function KundaliFormScreen({
 
       <FadeInView index={1} style={styles.form}>
         <SectionHeader
-          title={editId ? 'Birth details' : 'New birth details'}
-          subtitle="Exact birth time gives the most accurate chart"
+          title={
+            editId
+              ? bi(lang, 'Birth details', 'जन्म विवरण')
+              : bi(lang, 'New birth details', 'नया जन्म विवरण')
+          }
+          subtitle={bi(lang, 'Exact birth time gives the most accurate chart', 'सही जन्म समय से सबसे सटीक कुंडली बनती है')}
         />
         <Input
-          label="Name"
+          label={bi(lang, 'Name', 'नाम')}
           icon={UserRound}
           value={name}
           onChangeText={setName}
           autoCapitalize="words"
-          placeholder="Full name"
+          placeholder={bi(lang, 'Full name', 'पूरा नाम')}
         />
         <ChipGroup
-          options={RELATIONS}
+          options={inLang(RELATIONS, lang)}
           value={relation}
           onChange={setRelation}
           color={C.main}
           scroll
         />
         <ChipGroup
-          options={GENDERS}
+          options={inLang(GENDERS, lang)}
           value={gender}
           onChange={setGender}
           color={C.main}
@@ -264,7 +302,7 @@ export function KundaliFormScreen({
         <View style={styles.row}>
           <View style={styles.flex}>
             <Input
-              label="Date of birth"
+              label={bi(lang, 'Date of birth', 'जन्म तिथि')}
               icon={CalendarDays}
               value={date}
               onChangeText={v => setDate(maskDate(v))}
@@ -272,14 +310,14 @@ export function KundaliFormScreen({
               keyboardType="number-pad"
               error={
                 date.length === 10 && !toIso(date, '00:00')
-                  ? 'Check the date'
+                  ? bi(lang, 'Check the date', 'तिथि जाँचें')
                   : undefined
               }
             />
           </View>
           <View style={styles.time}>
             <Input
-              label="Time (24h)"
+              label={bi(lang, 'Time (24h)', 'समय (24 घंटे)')}
               icon={Clock}
               value={time}
               onChangeText={v => setTime(maskTime(v))}
@@ -290,7 +328,7 @@ export function KundaliFormScreen({
         </View>
 
         <Input
-          label="Birthplace"
+          label={bi(lang, 'Birthplace', 'जन्म स्थान')}
           icon={MapPin}
           value={place ? placeLabel(place) : keptPlace ?? placeQuery}
           onChangeText={v => {
@@ -298,7 +336,7 @@ export function KundaliFormScreen({
             setKeptPlace(null);
             setPlaceQuery(v);
           }}
-          placeholder="Search city, town or village"
+          placeholder={bi(lang, 'Search city, town or village', 'शहर, कस्बा या गाँव खोजें')}
           autoCorrect={false}
           autoCapitalize="words"
         />
@@ -309,7 +347,7 @@ export function KundaliFormScreen({
             isEmpty={d => d.length === 0}
             empty={
               <AppText variant="small" color={colors.textMuted}>
-                No places found
+                {bi(lang, 'No places found', 'कोई स्थान नहीं मिला')}
               </AppText>
             }
           >
@@ -320,7 +358,7 @@ export function KundaliFormScreen({
                     key={p.id}
                     icon={MapPin}
                     title={p.name}
-                    description={placeDescription(p)}
+                    description={placeDescription(p, lang)}
                     onPress={() => setPlace(p)}
                     color={C.main}
                   />
@@ -330,15 +368,16 @@ export function KundaliFormScreen({
           </QueryView>
         )}
         <AppText variant="caption" color={colors.textMuted}>
-          Village not listed? Pick the nearest town — a few km barely changes
-          the chart. Places © GeoNames (CC BY 4.0)
+          {bi(lang, 'Village not listed? Pick the nearest town — a few km barely changes the chart.', 'गाँव सूची में नहीं है? पास का कस्बा चुनें — कुछ किमी से कुंडली में लगभग फ़र्क़ नहीं पड़ता।')}{' '}
+          Places © GeoNames (CC BY 4.0)
         </AppText>
       </FadeInView>
 
       {error && (
         <InfoNote
           tone="warning"
-          text={errorMessage(error) ?? 'Could not save the details'}
+          text={errorMessage(error) ??
+            bi(lang, 'Could not save the details', 'विवरण सहेजा नहीं जा सका')}
         />
       )}
     </Screen>

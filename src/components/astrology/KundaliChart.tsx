@@ -6,7 +6,9 @@ import type {
   ChartView,
 } from '@/services/api/modules/astrology';
 import { ChartMarks, RETROGRADE_SYMBOL } from '@/utils/kundaliCharts';
+import { bi, KundaliLang } from '@/utils/kundaliYogas';
 import { colors, moduleColors } from '@/utils/theme';
+import { grahaCode } from '@/utils/vedicNames';
 
 interface KundaliChartProps {
   chart: Pick<ChartView, 'houseSigns' | 'placements'>;
@@ -18,6 +20,8 @@ interface KundaliChartProps {
    * entry the lagna is drawn as "La" in house 1. Without marks only retrograde (*) is shown.
    */
   marks?: ChartMarks;
+  /** Hindi draws the graha codes as सू, चं … */
+  lang?: KundaliLang;
 }
 
 /** Text sizes: roomy houses use the larger planet font, crowded ones the smaller. */
@@ -31,6 +35,8 @@ const FONT = {
   crowdedFrom: 4,
 };
 const LINE = { normal: 18, crowded: 15 };
+/** Extra height per entry in Hindi: matras hang below the letter, onto the next degree. */
+const MATRA = { normal: 5, crowded: 3 };
 /** Rough glyph width as a share of the font size, to keep labels off the border. */
 const CHAR_WIDTH = 0.62;
 /** Gap kept between a label and the chart border, px. */
@@ -82,6 +88,7 @@ export function KundaliChart({
   firstHouseLabel = 'LAGNA',
   size = 320,
   marks,
+  lang = 'en',
 }: KundaliChartProps) {
   const a = moduleColors.astrology;
   const s = size;
@@ -103,7 +110,11 @@ export function KundaliChart({
 
   return (
     <View
-      accessibilityLabel={`North Indian chart, ${firstHouseLabel.toLowerCase()} in house 1`}
+      accessibilityLabel={bi(
+        lang,
+        `North Indian chart, ${firstHouseLabel.toLowerCase()} in house 1`,
+        `उत्तर भारतीय कुंडली, भाव 1 में ${firstHouseLabel}`,
+      )}
     >
       <Svg width={s} height={s}>
         <Rect
@@ -155,12 +166,20 @@ export function KundaliChart({
                 const mark = marks?.[p.code];
                 // With a degree above each name, every entry needs more height.
                 const line = mark
-                  ? fontSize + FONT.degree
+                  ? fontSize +
+                    FONT.degree +
+                    (lang === 'hi'
+                      ? crowded
+                        ? MATRA.crowded
+                        : MATRA.normal
+                      : 0)
                   : crowded
                   ? LINE.crowded
                   : LINE.normal;
                 const label =
-                  (p.code === 'As' ? 'La' : p.code) +
+                  (p.code === 'As' && lang === 'en'
+                    ? 'La'
+                    : grahaCode(p.code, lang)) +
                   (mark?.symbols ?? (p.retrograde ? RETROGRADE_SYMBOL : ''));
                 // Keep the label inside the square (side houses sit near the edge).
                 const half = (label.length * fontSize * CHAR_WIDTH) / 2;

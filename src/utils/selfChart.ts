@@ -38,7 +38,7 @@ export function dashaLine(
   const last = levels[levels.length - 1];
   return {
     chain: levels.map(l => lordName(k.dashaMeanings, l.lord, lang)).join(' › '),
-    until: untilLabel(formatDate(last.end), lang),
+    until: untilLabel(formatDate(last.end, lang), lang),
   };
 }
 

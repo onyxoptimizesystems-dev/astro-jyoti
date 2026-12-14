@@ -532,6 +532,7 @@ export interface ShadbalaRow {
 export interface Shadbala {
   rows: ShadbalaRow[];
   notes: string[];
+  notesHi: string[];
 }
 
 export type GrahaCode = Exclude<PlanetCode, 'As'>;
@@ -725,9 +726,11 @@ export interface KpChart {
 /** One of the five Tajika office-bearers of the year. */
 export interface VarshphalOfficer {
   role: string;
+  roleHi: string;
   graha: GrahaCode;
   grahaName: string;
   basis: string;
+  basisHi: string;
 }
 
 export interface Muntha {
@@ -757,6 +760,7 @@ export interface Varshphal {
   chart: ChartView;
   officers: VarshphalOfficer[];
   notes: string[];
+  notesHi: string[];
 }
 
 /* ── Kundli Milan (GET /astrology/milan) ── */
@@ -795,21 +799,28 @@ export interface MilanPerson {
 export interface Koota {
   key: KootaKey;
   name: string;
+  nameHi: string;
   meaning: string;
+  meaningHi: string;
   max: number;
   points: number;
   /** The compared value for each person. */
   boy: string;
   girl: string;
+  boyHi: string;
+  girlHi: string;
   note: string;
+  noteHi: string;
 }
 
 export interface MilanDosha {
   name: string;
+  nameHi: string;
   present: boolean;
   /** Present but reduced by a classical exception. */
   cancelled: boolean;
   note: string;
+  noteHi: string;
 }
 
 export interface Milan {
@@ -818,9 +829,16 @@ export interface Milan {
   kootas: Koota[];
   total: number;
   max: number;
-  verdict: { band: MilanBand; label: string; text: string };
+  verdict: {
+    band: MilanBand;
+    label: string;
+    labelHi: string;
+    text: string;
+    textHi: string;
+  };
   doshas: MilanDosha[];
   notes: string[];
+  notesHi: string[];
 }
 
 export interface MilanArgs {

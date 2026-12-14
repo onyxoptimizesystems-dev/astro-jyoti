@@ -178,6 +178,9 @@ describe('kundaliMenu', () => {
     expect(coordLabel(32.2833, 75.65)).toBe('32°17′N 75°39′E');
     expect(coordLabel(-33.87, -151.21)).toBe('33°52′S 151°13′W');
     expect(birthLine('1981-12-23T09:40:00')).toBe('23 Dec 1981 · 09:40');
+    expect(birthLine('1981-12-23T09:40:00', 'hi')).toBe(
+      '23 दिसंबर 1981 · 09:40',
+    );
     expect(
       placeLine({
         place: 'Pathankot',

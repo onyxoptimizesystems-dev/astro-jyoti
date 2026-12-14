@@ -3,8 +3,11 @@ import { StyleSheet, View } from 'react-native';
 import { ChevronDown, ChevronRight } from 'lucide-react-native';
 import { AppText, Badge, PressableScale } from '@/components/common';
 import type { DashaPeriod } from '@/services/api/modules/astrology';
+import { untilLabel } from '@/utils/dashaNow';
 import { formatDate } from '@/utils/format';
+import { bi, KundaliLang } from '@/utils/kundaliYogas';
 import { colors, moduleColors, radius, spacing } from '@/utils/theme';
+import { vedicName } from '@/utils/vedicNames';
 
 const keyOf = (d: { planet: string; start: string }) => `${d.planet}${d.start}`;
 
@@ -13,7 +16,15 @@ const keyOf = (d: { planet: string; start: string }) => `${d.planet}${d.start}`;
  * starts open). Pratyantars come only for the running mahadasha: the running antardasha starts
  * open and the others in that mahadasha open on tap.
  */
-export function DashaTimeline({ dashas }: { dashas: DashaPeriod[] }) {
+export function DashaTimeline({
+  dashas,
+  lang = 'en',
+}: {
+  dashas: DashaPeriod[];
+  lang?: KundaliLang;
+}) {
+  const name = (planet: string) => vedicName('graha', planet, lang);
+  const date = (iso: string) => formatDate(iso, lang);
   const a = moduleColors.astrology;
   const current = dashas.find(d => d.current);
   const [open, setOpen] = useState<string | null>(
@@ -46,17 +57,21 @@ export function DashaTimeline({ dashas }: { dashas: DashaPeriod[] }) {
                 onPress={() => setOpen(expanded ? null : key)}
                 accessibilityRole="button"
                 accessibilityState={{ expanded }}
-                accessibilityLabel={`${d.planet} mahadasha, ${formatDate(
-                  d.start,
-                )} to ${formatDate(d.end)}`}
+                accessibilityLabel={bi(
+                  lang,
+                  `${d.planet} mahadasha, ${date(d.start)} to ${date(d.end)}`,
+                  `${name(d.planet)} महादशा, ${date(d.start)} से ${date(
+                    d.end,
+                  )} तक`,
+                )}
               >
                 <View style={styles.row}>
                   <AppText variant="bodyStrong" style={styles.flex}>
-                    {d.planet} Mahadasha
+                    {name(d.planet)} {bi(lang, 'Mahadasha', 'महादशा')}
                   </AppText>
                   {d.current && (
                     <Badge
-                      label="Now"
+                      label={bi(lang, 'Now', 'अभी')}
                       color={colors.textOnDark}
                       background={a.main}
                     />
@@ -64,8 +79,10 @@ export function DashaTimeline({ dashas }: { dashas: DashaPeriod[] }) {
                   <Chevron size={18} color={colors.textMuted} />
                 </View>
                 <AppText variant="caption" color={colors.textMuted}>
-                  {formatDate(d.start)} – {formatDate(d.end)}
-                  {i === 0 ? ' · balance at birth' : ''}
+                  {date(d.start)} – {date(d.end)}
+                  {i === 0
+                    ? bi(lang, ' · balance at birth', ' · जन्म के समय शेष')
+                    : ''}
                 </AppText>
               </PressableScale>
               {expanded && (
@@ -86,11 +103,11 @@ export function DashaTimeline({ dashas }: { dashas: DashaPeriod[] }) {
                           weight={ad.current ? '700' : '400'}
                           color={ad.current ? a.dark : colors.textSecondary}
                         >
-                          {d.planet} / {ad.planet}
+                          {name(d.planet)} / {name(ad.planet)}
                           {pts.length > 0 ? (adOpen ? '  ▾' : '  ▸') : ''}
                         </AppText>
                         <AppText variant="caption" color={colors.textMuted}>
-                          until {formatDate(ad.end)}
+                          {untilLabel(date(ad.end), lang)}
                         </AppText>
                       </View>
                     );
@@ -103,9 +120,17 @@ export function DashaTimeline({ dashas }: { dashas: DashaPeriod[] }) {
                             }
                             accessibilityRole="button"
                             accessibilityState={{ expanded: adOpen }}
-                            accessibilityLabel={`${d.planet} ${ad.planet} antardasha until ${formatDate(
-                              ad.end,
-                            )}, show pratyantars`}
+                            accessibilityLabel={bi(
+                              lang,
+                              `${d.planet} ${ad.planet} antardasha until ${date(
+                                ad.end,
+                              )}, show pratyantars`,
+                              `${name(d.planet)} ${name(
+                                ad.planet,
+                              )} अन्तर्दशा ${date(
+                                ad.end,
+                              )} तक, प्रत्यन्तर दिखाएँ`,
+                            )}
                           >
                             {row}
                           </PressableScale>
@@ -127,10 +152,10 @@ export function DashaTimeline({ dashas }: { dashas: DashaPeriod[] }) {
                                 weight={pd.current ? '700' : '400'}
                                 color={pd.current ? a.dark : colors.textMuted}
                               >
-                                {ad.planet} / {pd.planet}
+                                {name(ad.planet)} / {name(pd.planet)}
                               </AppText>
                               <AppText variant="caption" color={colors.textMuted}>
-                                until {formatDate(pd.end)}
+                                {untilLabel(date(pd.end), lang)}
                               </AppText>
                             </View>
                           ))}

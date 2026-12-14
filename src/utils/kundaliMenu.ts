@@ -307,9 +307,12 @@ export const coordLabel = (latitude: number, longitude: number): string =>
   `${dms(latitude, 'N', 'S')} ${dms(longitude, 'E', 'W')}`;
 
 /** "1981-12-23T09:40:00" → "23 Dec 1981 · 09:40" (wall-clock time at the birthplace). */
-export function birthLine(birthDateTime: string): string {
+export function birthLine(
+  birthDateTime: string,
+  lang: Language = 'en',
+): string {
   const [date, time = ''] = birthDateTime.split('T');
-  const day = formatCalendarDate(date ?? '');
+  const day = formatCalendarDate(date ?? '', lang);
   const hm = time.slice(0, 5);
   return [day, hm].filter(Boolean).join(' · ');
 }

@@ -1,14 +1,13 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { StyleSheet, View } from 'react-native';
 import {
   Card,
   InfoNote,
   SectionHeader,
-  SegmentedControl,
 } from '@/components/common';
 import type { Kundali } from '@/services/api/modules/astrology';
 import { lordName } from '@/utils/dashaNow';
-import { bi, KUNDALI_LANGS, KundaliLang } from '@/utils/kundaliYogas';
+import { bi, KundaliLang } from '@/utils/kundaliYogas';
 import { spacing } from '@/utils/theme';
 import { DashaNowCard } from './DashaNowCard';
 import { DashaTimeline } from './DashaTimeline';
@@ -16,25 +15,16 @@ import { YoginiDashaList } from './YoginiDashaList';
 
 interface KundaliDashaPanelProps {
   kundali: Pick<Kundali, 'dashas' | 'yogini' | 'planets' | 'dashaMeanings'>;
-  initialLang: KundaliLang;
-  color: string;
+  lang: KundaliLang;
 }
 
 /** The Dasha tab: what is running now with its reading, the Vimshottari timeline and Yogini dasha. */
 export function KundaliDashaPanel({
   kundali: k,
-  initialLang,
-  color,
+  lang,
 }: KundaliDashaPanelProps) {
-  const [lang, setLang] = useState<KundaliLang>(initialLang);
   return (
     <View style={styles.gap}>
-      <SegmentedControl
-        segments={KUNDALI_LANGS}
-        value={lang}
-        onChange={setLang}
-        color={color}
-      />
       <DashaNowCard kundali={k} lang={lang} />
       <Card>
         <SectionHeader
@@ -45,7 +35,7 @@ export function KundaliDashaPanel({
             'प्रत्यन्तर चल रही महादशा के लिए दिखाए गए हैं',
           )}
         />
-        <DashaTimeline dashas={k.dashas} />
+        <DashaTimeline dashas={k.dashas} lang={lang} />
       </Card>
       <Card>
         <SectionHeader

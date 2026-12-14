@@ -5,6 +5,8 @@ import type {
   MilanBand,
   MilanDosha,
 } from '@/services/api/modules/astrology/types';
+import { bi, KundaliLang } from './kundaliYogas';
+import { vedicName } from './vedicNames';
 
 /** Badge tone per verdict band. */
 export const MILAN_BAND_TONE: Record<
@@ -44,32 +46,49 @@ export const formatGuna = (n: number): string =>
   Number.isInteger(n) ? String(n) : n.toFixed(1);
 
 /** Side-by-side traits for the comparison table: [label, boy, girl]. */
-export function personRows(m: Milan): string[][] {
-  const { boy: b, girl: g } = m;
-  return [
-    ['Moon sign', b.moonSign, g.moonSign],
+export function personRows(m: Milan, lang: KundaliLang = 'en'): string[][] {
+  type P = Milan['boy'];
+  const fields: [string, string, (p: P) => string][] = [
+    ['Moon sign', 'चन्द्र राशि', p => vedicName('sign', p.moonSign, lang)],
     [
       'Nakshatra',
-      `${b.nakshatra} ${b.nakshatraPada}`,
-      `${g.nakshatra} ${g.nakshatraPada}`,
+      'नक्षत्र',
+      p => `${vedicName('nakshatra', p.nakshatra, lang)} ${p.nakshatraPada}`,
     ],
-    ['Sign lord', b.moonSignLord, g.moonSignLord],
-    ['Varna', b.varna, g.varna],
-    ['Vashya', b.vashya, g.vashya],
-    ['Yoni', b.yoni, g.yoni],
-    ['Gana', b.gana, g.gana],
-    ['Nadi', b.nadi, g.nadi],
-    ['Manglik', b.manglik ? 'Yes' : 'No', g.manglik ? 'Yes' : 'No'],
+    [
+      'Sign lord',
+      'राशि स्वामी',
+      p => vedicName('graha', p.moonSignLord, lang),
+    ],
+    ['Varna', 'वर्ण', p => vedicName('varna', p.varna, lang)],
+    ['Vashya', 'वश्य', p => vedicName('vashya', p.vashya, lang)],
+    ['Yoni', 'योनि', p => vedicName('yoni', p.yoni, lang)],
+    ['Gana', 'गण', p => vedicName('gana', p.gana, lang)],
+    ['Nadi', 'नाड़ी', p => vedicName('nadi', p.nadi, lang)],
+    [
+      'Manglik',
+      'मांगलिक',
+      p => (p.manglik ? bi(lang, 'Yes', 'हाँ') : bi(lang, 'No', 'नहीं')),
+    ],
   ];
+  return fields.map(([en, hi, get]) => [
+    bi(lang, en, hi),
+    get(m.boy),
+    get(m.girl),
+  ]);
 }
 
-export function doshaStatus(d: MilanDosha): {
+export function doshaStatus(
+  d: Pick<MilanDosha, 'present' | 'cancelled'>,
+  lang: KundaliLang = 'en',
+): {
   label: string;
   tone: 'success' | 'warning' | 'danger';
 } {
-  if (!d.present) return { label: 'Clear', tone: 'success' };
-  if (d.cancelled) return { label: 'Cancelled', tone: 'warning' };
-  return { label: 'Present', tone: 'danger' };
+  if (!d.present) return { label: bi(lang, 'Clear', 'नहीं है'), tone: 'success' };
+  if (d.cancelled)
+    return { label: bi(lang, 'Cancelled', 'परिहार'), tone: 'warning' };
+  return { label: bi(lang, 'Present', 'उपस्थित'), tone: 'danger' };
 }
 
 /** How well one koota scored: full or most points, part, or none to little. */

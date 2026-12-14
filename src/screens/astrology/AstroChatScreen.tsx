@@ -11,20 +11,32 @@ import {
   InfoNote,
   Screen,
 } from '@/components/common';
-import { ChatBubble } from '@/components/astrology';
+import { ChatBubble, LanguageSwitch } from '@/components/astrology';
 import { useAstroChat } from '@/hooks/useAstroChat';
+import { useLanguage } from '@/hooks/useLanguage';
 import { ROUTES } from '@/navigation/routes';
 import type { MainScreenProps } from '@/navigation/types';
-import { CHAT_LIMITS, CHAT_SUGGESTIONS } from '@/utils/astroChat';
+import {
+  CHAT_LIMITS,
+  CHAT_SUGGESTIONS,
+  CHAT_SUGGESTIONS_HI,
+} from '@/utils/astroChat';
+import { bi } from '@/utils/kundaliYogas';
 import { colors, moduleColors, SCREEN_PADDING, spacing } from '@/utils/theme';
 
 const C = moduleColors.astrology;
-const SUGGESTIONS = CHAT_SUGGESTIONS.map(s => ({ value: s, label: s }));
+const chips = (list: readonly string[]) =>
+  list.map(s => ({ value: s, label: s }));
+const SUGGESTIONS = {
+  en: chips(CHAT_SUGGESTIONS),
+  hi: chips(CHAT_SUGGESTIONS_HI),
+};
 
 export function AstroChatScreen({
   route,
 }: MainScreenProps<typeof ROUTES.ASTRO_CHAT>) {
   const { profileId, name } = route.params;
+  const [lang] = useLanguage();
   const { messages, send, isLoading } = useAstroChat(profileId);
   const [draft, setDraft] = useState('');
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
@@ -37,7 +49,12 @@ export function AstroChatScreen({
 
   return (
     <Screen
-      header={<Header title="Ask about your chart" subtitle={name} />}
+      header={
+        <Header
+          title={bi(lang, 'Ask about your chart', 'अपनी कुंडली के बारे में पूछें')}
+          subtitle={name}
+        />
+      }
       scroll={false}
       padded={false}
       keyboard
@@ -47,7 +64,7 @@ export function AstroChatScreen({
             <Input
               value={draft}
               onChangeText={setDraft}
-              placeholder="Ask about career, marriage, dasha…"
+              placeholder={bi(lang, 'Ask about career, marriage, dasha…', 'करियर, विवाह, दशा के बारे में पूछें…')}
               maxLength={CHAT_LIMITS.maxCharsPerTurn}
               multiline
               style={styles.input}
@@ -55,7 +72,7 @@ export function AstroChatScreen({
           </View>
           <IconButton
             icon={Send}
-            accessibilityLabel="Send question"
+            accessibilityLabel={bi(lang, 'Send question', 'प्रश्न भेजें')}
             onPress={() => submit(draft)}
             disabled={!draft.trim() || isLoading}
             color={colors.textOnDark}
@@ -75,19 +92,20 @@ export function AstroChatScreen({
       >
         {messages.length === 0 ? (
           <>
+            <LanguageSwitch />
             <EmptyState
               icon={Sparkles}
-              title="Your Jyotish guide"
-              message="Answers are based on your computed kundali — planets, dashas, Shad Bala and the life-area readings."
+              title={bi(lang, 'Your Jyotish guide', 'आपका ज्योतिष मार्गदर्शक')}
+              message={bi(lang, 'Answers are based on your computed kundali — planets, dashas, Shad Bala and the life-area readings.', 'उत्तर आपकी गणना की गई कुंडली पर आधारित हैं — ग्रह, दशा, षड्बल और जीवन-क्षेत्र के फल।')}
               color={C.main}
             />
             <ChipGroup
-              options={SUGGESTIONS}
+              options={SUGGESTIONS[lang]}
               value={null}
               onChange={submit}
               color={C.main}
             />
-            <InfoNote text="Answers come from an AI model and describe tendencies, not certainties. Don't rely on them for medical, legal or financial decisions." />
+            <InfoNote text={bi(lang, 'Answers come from an AI model and describe tendencies, not certainties. Don’t rely on them for medical, legal or financial decisions.', 'उत्तर एक AI मॉडल से आते हैं और प्रवृत्तियाँ बताते हैं, निश्चित बात नहीं। चिकित्सा, कानूनी या आर्थिक निर्णय इन पर न लें।')} />
           </>
         ) : (
           messages.map(m => (
@@ -96,7 +114,7 @@ export function AstroChatScreen({
         )}
         {isLoading && (
           <AppText variant="caption" color={colors.textMuted}>
-            Reading your chart…
+            {bi(lang, 'Reading your chart…', 'आपकी कुंडली पढ़ रहे हैं…')}
           </AppText>
         )}
       </ScrollView>

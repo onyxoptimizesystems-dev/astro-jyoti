@@ -7,6 +7,13 @@ import type {
 /** Mirrors the backend's CHAT_LIMITS. */
 export const CHAT_LIMITS = { maxTurns: 20, maxCharsPerTurn: 1500 };
 
+export const CHAT_SUGGESTIONS_HI = [
+  'मेरी चल रही दशा क्या फल देगी?',
+  'मेरा करियर कैसा रहेगा?',
+  'विवाह के लिए अच्छा समय कब है?',
+  'मेरी कुंडली में सबसे बली ग्रह कौन सा है?',
+] as const;
+
 export const CHAT_SUGGESTIONS = [
   'What does my running dasha bring?',
   'How is my career looking?',
@@ -32,8 +39,8 @@ export function chatPayload(history: ChatTurn[], question: string): ChatTurn[] {
 }
 
 const AREA_WORDS: Record<PredictionArea, string[]> = {
-  career: ['career', 'job', 'work', 'business', 'promotion'],
-  marriage: ['marriage', 'spouse', 'partner', 'relationship', 'love', 'shaadi'],
+  career: ['career', 'job', 'work', 'business', 'promotion', 'करियर', 'नौकरी'],
+  marriage: ['marriage', 'spouse', 'partner', 'relationship', 'love', 'shaadi', 'विवाह', 'शादी'],
   health: ['health', 'illness', 'body', 'fitness'],
   finance: ['money', 'finance', 'wealth', 'income', 'savings'],
   education: ['study', 'education', 'exam', 'learning', 'college'],
