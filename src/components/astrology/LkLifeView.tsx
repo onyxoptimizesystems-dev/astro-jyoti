@@ -54,24 +54,15 @@ interface PartProps {
   lang: KundaliLang;
 }
 
+/** Shown only when the chart has one; no line about charts that don't. */
 function RajYoga({ l, lang }: PartProps) {
+  if (!l.rajYoga.matched.length) return null;
   return (
     <LkLinesCard
       title={bi(lang, 'Raj yoga', 'राजयोग')}
-      subtitle={bi(
-        lang,
-        `Checked against ${l.rajYoga.total} charts in the book · AS p351`,
-        `किताब के ${l.rajYoga.total} टेवों से मिलान · AS p351`,
-      )}
+      subtitle="AS p351"
       lines={l.rajYoga.matched.map(y => lkRajYogaLine(y, lang))}
-      empty={[
-        bi(
-          lang,
-          'This chart matches none of them.',
-          'यह टेवा इनमें से किसी से नहीं मिलता।',
-        ),
-        ...l.rajYoga.notes.map(n => bi(lang, n.en, n.hi)),
-      ].join(' ')}
+      empty=""
     />
   );
 }

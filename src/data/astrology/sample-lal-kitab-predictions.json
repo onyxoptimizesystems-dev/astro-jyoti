@@ -232,6 +232,12 @@
           "en": "Mars, good (children)",
           "hi": "मंगल नेक (संतान)",
           "source": "AS p49–50"
+        },
+        {
+          "code": "sathi",
+          "en": "Partner (sathi) of Saturn: they sit in each other’s houses and do not harm each other.",
+          "hi": "शनि का साथी: एक-दूसरे के घर में, आपस में नुकसान नहीं।",
+          "source": "AS p12"
         }
       ],
       "timing": {
@@ -292,6 +298,12 @@
           "code": "sathi",
           "en": "Partner (sathi) of Mars: they sit in each other’s houses and do not harm each other.",
           "hi": "मंगल का साथी: एक-दूसरे के घर में, आपस में नुकसान नहीं।",
+          "source": "AS p12"
+        },
+        {
+          "code": "sathi",
+          "en": "Partner (sathi) of Ketu: they sit in each other’s houses and do not harm each other.",
+          "hi": "केतु का साथी: एक-दूसरे के घर में, आपस में नुकसान नहीं।",
           "source": "AS p12"
         },
         {
@@ -393,6 +405,12 @@
           "source": "AS p10"
         },
         {
+          "code": "sathi",
+          "en": "Partner (sathi) of Mercury: they sit in each other’s houses and do not harm each other.",
+          "hi": "बुध का साथी: एक-दूसरे के घर में, आपस में नुकसान नहीं।",
+          "source": "AS p12"
+        },
+        {
           "code": "enemy-earlier",
           "en": "Enemies in earlier houses — Sun (1), Moon (5): their friction falls on this planet.",
           "hi": "पहले घरों में शत्रु — सूर्य (1), चंद्र (5): उनकी टक्कर इस ग्रह पर।",
@@ -489,6 +507,12 @@
           "en": "This result is fixed (grahphal): remedies do not change it, they only ease how it is felt.",
           "hi": "यह फल पक्का है (ग्रहफल): उपाय इसे बदलते नहीं, सिर्फ़ असर हल्का करते हैं।",
           "source": "AS p10"
+        },
+        {
+          "code": "sathi",
+          "en": "Partner (sathi) of Jupiter: they sit in each other’s houses and do not harm each other.",
+          "hi": "बृहस्पति का साथी: एक-दूसरे के घर में, आपस में नुकसान नहीं।",
+          "source": "AS p12"
         },
         {
           "code": "enemy-earlier",

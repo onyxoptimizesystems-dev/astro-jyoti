@@ -229,7 +229,7 @@ function RinPitri({ r, lang }: { r: LkRemedies; lang: KundaliLang }) {
       )}
       {r.rinPitri.map(d => (
         <LkLinesCard
-          key={d.planet}
+          key={`${d.planet}-${d.house}`}
           title={`${lkText(d.debt, lang)} · ${grahaName(d.planet, lang)}`}
           subtitle={bi(
             lang,
