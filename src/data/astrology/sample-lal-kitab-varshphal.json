@@ -234,13 +234,13 @@
     "code": "ra3",
     "en": "Rahu is in house 3.",
     "hi": "राहु खाना 3 में है।",
-    "source": "AS p38"
+    "source": "AS p39, p41"
    },
    {
     "code": "mo-good",
     "en": "The Moon is well placed.",
     "hi": "चंद्र अच्छा है।",
-    "source": "AS p38"
+    "source": "AS p39, p41"
    }
   ],
   "watch": []
